@@ -1,0 +1,28 @@
+# AECI Conversational Agent - Python 3.12 (Windows). Exact versions tested: requirements.lock.txt
+# PyTorch CPU build is installed first from the PyTorch index (see setup.ps1); the GPU is not needed.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchaudio==2.11.1
+torchlibrosa==0.1.0          # STFT/log-mel front end of the PANNs Cnn14 network
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+librosa==1.0.0
+soxr==1.1.0
+sounddevice==0.5.6           # microphone / speaker (PortAudio is bundled on Windows)
+faster-whisper==1.2.1        # speech recognition, CPU int8
+ctranslate2==4.8.5
+silero-vad==6.2.3            # voice activity detection (ONNX)
+onnxruntime==1.31.1
+pyttsx3==2.99                # Windows SAPI5 text-to-speech (offline)
+pywin32==312
+streamlit==1.67.0
+altair==6.3.0
+pandas==3.1.1
+PyYAML==6.0.3
+pytest==9.2.0
+# service recommender V2 LoRA (reused; versions it was trained with)
+transformers==4.57.6
+peft==0.21.0
+accelerate==1.15.0
+psutil>=5.9          # optional: memory read-out in the dashboard

@@ -1,0 +1,27 @@
+# Copy this file to local.yaml (same folder) to turn the bridge to the older AECI project ON.
+# Start the bridge first (bridge\run_bridge.bat, in the OLDER environment). Delete local.yaml to turn it off again.
+bridge:
+  enabled: true
+  # The OLDER AECI chooses every spoken question (~30 s per turn; a holding line is spoken meanwhile).
+  # Set to false (or delete this line) to go back to the agent's own questions with the older analysis shown in panel F.
+  drive: true
+
+# Speech recognition: medium.en (already downloaded) with beam search (beam_size 5, was greedy 1).
+# LATER, for better accuracy on Indian-accented English: change the model line to  model: large-v3-turbo
+# and add the line  download_root: D:/aeci_models/whisper  (~1.6 GB downloaded once to D:, C: is nearly full).
+# Keep download_root OFF while using medium.en: medium.en is already in the normal cache on C:.
+asr:
+  model: medium.en
+  beam_size: 5
+
+# The agent's OWN CPU copy of the service LoRA (float32, ~6 GB RAM, ~25 s per run) is off while the bridge runs:
+# the bridge already runs the same LoRA on the GPU and shows it in panel F. Rule-based recommendations stay on.
+# Delete these 3 lines to turn it back on.
+services:
+  model:
+    enabled: false
+
+# Push-to-talk: hold T in the dashboard while speaking, release to send. Delete these 3 lines for automatic turn detection.
+audio:
+  push_to_talk:
+    enabled: true

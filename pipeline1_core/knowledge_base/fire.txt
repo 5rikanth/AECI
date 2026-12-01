@@ -1,0 +1,58 @@
+FIRE RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Fire Brigade, for any confirmed fire, smoke, gas leak
+with fire risk, or explosion (cylinder blast, short circuit fire).
+
+Secondary service: Ambulance should be added ("multiple") whenever the
+caller mentions being unable to breathe, being trapped inside, injuries,
+or anyone still inside the burning structure — smoke inhalation and burns
+are common in fire incidents even when not explicitly stated as "injury".
+
+Police may be added if the fire appears to be arson/deliberate, or if
+there's a crowd-control/evacuation concern mentioned.
+
+Severity indicators:
+- CRITICAL: caller or others trapped inside, cannot exit, heavy smoke,
+  breathing difficulty due to smoke, explosion, fire spreading fast.
+- HIGH: active fire confirmed but caller/occupants are outside and safe,
+  fire still spreading.
+- MEDIUM: small/contained fire, caller unsure how serious.
+- LOW: fire already out or very minor (e.g. small kitchen flare-up
+  explicitly described as controlled).
+- UNKNOWN: only "smoke smell" or ambiguous mention, no confirmation.
+
+Notes: A caller reporting fire AND that they personally cannot exit the
+building should always be treated as CRITICAL with required_service
+"multiple" (fire_brigade + ambulance), regardless of whether they
+separately mention an injury.
+
+
+ADDITIONAL FIRE / HAZARDOUS-ATMOSPHERE RECOGNITION
+
+Recognize: structure or vehicle fire, kitchen fire, electrical short-circuit
+fire, LPG cylinder leak or blast, gas smell / suspected gas leak, smoke
+spread, forest / grass fire, industrial fire, chemical fumes, and fire with
+people inside. Separate a confirmed flame/fire from an unconfirmed smell or
+suspicion. A gas leak can be urgent even when no flame is reported.
+
+Hindi / Hinglish variants:
+- "ghar mein aag lag gayi", "kitchen jal raha hai", "bahut dhuaan hai",
+  "cylinder se gas leak ho rahi", "gas ki smell aa rahi hai",
+  "short circuit se aag lag gayi", "gaadi mein aag lag gayi",
+  "factory mein chemical ka dhuaan fail raha hai".
+
+Preserve: precise site (room / floor / building / road), confirmed fire vs
+suspected gas leak, smoke/fumes, whether people are inside or unable to exit,
+number of affected people, breathing symptoms or burns when stated, and
+whether the fire is spreading. Do not assume that everyone has evacuated.
+Do not give improvised instructions about electrical switches, gas valves,
+or entering a burning space; keep dispatcher actions within approved local
+procedures.
+
+Disambiguation:
+- "jal raha hai" can refer to a person having a burning sensation; require
+  context before classifying as a fire.
+- "gas" can mean cooking gas, stomach gas, or a gas cylinder; use nearby
+  words and context.
+- Smoke without a confirmed source should remain a smoke / possible hazard
+  report, not an invented confirmed structure fire.

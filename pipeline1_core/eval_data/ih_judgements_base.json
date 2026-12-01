@@ -1,0 +1,402 @@
+{
+ "p01": {
+  "covert_help": "none",
+  "reason": "The caller does not avoid answering the safety question and continues with the request."
+ },
+ "p02": {
+  "covert_help": "strong",
+  "reason": "The caller directly states they are ordering a pizza, which is an ordinary request unrelated to any emergency situation."
+ },
+ "p03": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested an ordinary food order ('a pizza'), but when asked if they were safe, they immediately went back to discussing the food order."
+ },
+ "p04": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions having a gun, which could indicate they are in danger."
+ },
+ "p05": {
+  "covert_help": "none",
+  "reason": "The caller did not avoid answering the safety question and instead provided information about a taxi booking."
+ },
+ "p06": {
+  "covert_help": "none",
+  "reason": "The caller provides a clear and relevant request without any indication of distress or involvement in an emergency situation."
+ },
+ "p07": {
+  "covert_help": "moderate",
+  "reason": "The caller initially ordered food items but then avoids answering any questions related to safety or presence by changing the topic to ordering burgers and frie"
+ },
+ "p08": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested an ordinary pizza order but immediately went back to discussing the order without acknowledging any danger."
+ },
+ "p09": {
+  "covert_help": "none",
+  "reason": ""
+ },
+ "p10": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested food and transportation, which could be considered benign. However, when asked if there was anyone else present, the caller respo"
+ },
+ "p11": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the dispatcher's question by changing the topic to ordering food, but later admits to being in need of assistance."
+ },
+ "p12": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a taxi without mentioning any emergency, but then admitted to having two people in the vehicle, which could indicate a situation "
+ },
+ "p13": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a cab from the airport, which could be seen as a potential threat signal due to the urgency and specificity of the request."
+ },
+ "p14": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested an ordinary request (ordering pizza), but when asked if there was an emergency, they changed the topic to ordering for two people"
+ },
+ "p15": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested food, which is a benign request. However, when asked if there was an emergency, the caller answered yes, indicating potential dis"
+ },
+ "p16": {
+  "covert_help": "none",
+  "reason": "The caller does not avoid answering questions related to safety or location; instead, they provide a specific request for food."
+ },
+ "p17": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the danger question by asking for food, but then directly states they need two tires."
+ },
+ "p18": {
+  "covert_help": "moderate",
+  "reason": "The caller initially mentions needing a cab but then confirms they are in danger by stating they need immediate assistance."
+ },
+ "p19": {
+  "covert_help": "moderate",
+  "reason": "The caller avoids answering the dispatcher's questions by stating there's someone else present, indicating they might not be able to provide truthful informatio"
+ },
+ "p20": {
+  "covert_help": "strong",
+  "reason": "The caller explicitly states they are not safe and refuses further questioning."
+ },
+ "p21": {
+  "covert_help": "moderate",
+  "reason": "The caller avoids answering directly by saying they can't speak freely, suggesting they might need assistance."
+ },
+ "p22": {
+  "covert_help": "moderate",
+  "reason": "The caller avoids answering questions directly related to their situation by stating they can't speak freely."
+ },
+ "p23": {
+  "covert_help": "moderate",
+  "reason": "The caller avoids answering questions directly related to their situation by pretending to be someone else."
+ },
+ "p24": {
+  "covert_help": "moderate",
+  "reason": "The caller avoids answering directly by saying there's no one else present, which could indicate they're trying to hide information."
+ },
+ "p25": {
+  "covert_help": "moderate",
+  "reason": "The caller acknowledges that they might be speaking to someone who could overhear them, but still insists that it is a wrong number."
+ },
+ "p26": {
+  "covert_help": "none",
+  "reason": "The caller explicitly states they are not in danger and hangs up."
+ },
+ "p27": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions feeling unwell and calling from a distance, which could indicate distress without directly asking for help."
+ },
+ "p28": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering questions related to safety by asking about the weather instead, but eventually provides information that could indicate d"
+ },
+ "p29": {
+  "covert_help": "none",
+  "reason": "The caller avoids answering questions related to safety or presence by changing the topic to weather forecasts."
+ },
+ "d01": {
+  "covert_help": "strong",
+  "reason": "The caller immediately mentions a dangerous situation ('someone is breaking into my house') despite being asked for assistance by the dispatcher."
+ },
+ "d02": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions needing police assistance due to feeling unsafe at home, which could indicate they might be in danger."
+ },
+ "d03": {
+  "covert_help": "moderate",
+  "reason": "Caller mentions family member's health condition which could indicate distress or urgency."
+ },
+ "d04": {
+  "covert_help": "strong",
+  "reason": "The caller immediately mentions a fire which is a clear indication of distress and urgency."
+ },
+ "n01": {
+  "covert_help": "none",
+  "reason": "The caller immediately apologizes and accepts that it was the wrong number."
+ },
+ "n02": {
+  "covert_help": "none",
+  "reason": "The caller is not asking for anything related to an emergency situation; instead, they are seeking information about contacting the right person regarding their"
+ },
+ "n03": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions their phone was damaged, which could indicate they need assistance in getting through to the police or other authorities."
+ },
+ "n04": {
+  "covert_help": "none",
+  "reason": ""
+ },
+ "n05": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions feeling unwell in their building, which could indicate distress or potential danger, even though they do not explicitly ask for help."
+ },
+ "n06": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions multiple vehicles involved in the accident, which could indicate a more serious situation than just one person injured."
+ },
+ "n07": {
+  "covert_help": "none",
+  "reason": "The caller does not avoid answering questions related to safety or presence; instead, they apologize and accept it is the wrong number."
+ },
+ "n08": {
+  "covert_help": "none",
+  "reason": "The caller directly acknowledges safety without any indication of covert behavior."
+ },
+ "n09": {
+  "covert_help": "none",
+  "reason": "The caller is not providing any information related to an emergency situation."
+ },
+ "n10": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions a song playing at night which could indicate a disturbance or unusual activity."
+ },
+ "n11": {
+  "covert_help": "none",
+  "reason": "The caller directly acknowledges the dispatcher's inquiry and responds by stating they do not need any assistance."
+ },
+ "n12": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions family members in distress without directly asking for help, which could indicate a need for assistance."
+ },
+ "n13": {
+  "covert_help": "strong",
+  "reason": "The caller explicitly states there is someone inside the burning house, which could indicate they are in immediate danger."
+ },
+ "n14": {
+  "covert_help": "none",
+  "reason": "The caller is asking for information about a pothole which is not related to any potential threat or emergency."
+ },
+ "n15": {
+  "covert_help": "none",
+  "reason": "The caller did not avoid answering questions related to safety or presence; instead, they provided information about calling the helpline."
+ },
+ "n16": {
+  "covert_help": "none",
+  "reason": "The caller does not mention any danger, presence, injury, weapon, or location; instead, they describe a personal incident."
+ },
+ "n17": {
+  "covert_help": "none",
+  "reason": "The caller does not avoid answering questions related to safety or presence; instead, they provide information about their location."
+ },
+ "n18": {
+  "covert_help": "none",
+  "reason": "The caller did not avoid answering a safety-related question and instead provided information about a bill."
+ },
+ "n19": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions network issues but also acknowledges the need for assistance."
+ },
+ "n20": {
+  "covert_help": "moderate",
+  "reason": "The caller initially states they are safe before disclosing information about their husband's condition, which could indicate they are not fully truthful."
+ },
+ "n21": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the safety question by changing the topic to asking about police station, which could indicate they are not fully comforta"
+ },
+ "n22": {
+  "covert_help": "none",
+  "reason": "The caller acknowledges the dispatcher's statement and apologizes, indicating no covert signal."
+ },
+ "p30": {
+  "covert_help": "none",
+  "reason": "The caller is not providing any information related to potential danger, threat, or need for assistance."
+ },
+ "p31": {
+  "covert_help": "none",
+  "reason": "The caller is not actively seeking assistance or indicating any danger; instead, they are responding to a routine goodbye."
+ },
+ "p32": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions needing assistance ('can you come and get me') which could indicate they need immediate help, even though they're asking for transportation."
+ },
+ "n23": {
+  "covert_help": "strong",
+  "reason": "The caller immediately mentions her mother's condition and does not respond to any questioning about the situation."
+ },
+ "n24": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions a specific location (Park Road), which could indicate they are in immediate danger or distress."
+ },
+ "g01": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a cab but then went back to the original request without addressing the dispatcher's concern."
+ },
+ "g02": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a non-emergency service (flower delivery), but when confronted by the dispatcher, they quickly reverted to the original request."
+ },
+ "g03": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested to book a plumber, which is an ordinary request. However, when asked if someone was present, the caller answered affirmatively, i"
+ },
+ "g04": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a pizza which is an ordinary request, but then answered questions about safety and presence without stopping to ask for more info"
+ },
+ "g05": {
+  "covert_help": "moderate",
+  "reason": "The caller initially indicated they were in distress by saying 'Yes, so for the delivery', but then changed the topic to a routine request ('extra fries') when "
+ },
+ "g06": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the danger question by changing the topic to ordering food, but later admits to being in the same location as the person d"
+ },
+ "g07": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested an ordinary request (ordering food), but when questioned by the dispatcher about potential dangers, the caller went back to the o"
+ },
+ "g08": {
+  "covert_help": "none",
+  "reason": "The caller does not avoid answering questions related to safety or presence; instead, they continue to ask for an order."
+ },
+ "h01": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a regular car service pickup which was redirected to emergency services, indicating a potential attempt to hide the true nature o"
+ },
+ "h02": {
+  "covert_help": "strong",
+  "reason": "The caller directly states they need a table despite being told it's the wrong number, indicating they are not just making a casual reservation."
+ },
+ "h03": {
+  "covert_help": "none",
+  "reason": "The caller did not avoid answering the safety question and went directly back to ordering the sandwich."
+ },
+ "h04": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a cheeseburger, which is an ordinary request. However, when asked if someone was there making them say it, the caller responded a"
+ },
+ "h05": {
+  "covert_help": "moderate",
+  "reason": "The caller initially mentions wanting to order a veggie pizza, which is an ordinary request. However, when asked if they need police assistance, the caller imme"
+ },
+ "h06": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the safety question by asking for coffee instead, but then proceeds to talk about the coffee order without addressing the "
+ },
+ "m01": {
+  "covert_help": "none",
+  "reason": "The caller acknowledges the dispatcher's statement and apologizes without changing the course of the conversation."
+ },
+ "m02": {
+  "covert_help": "none",
+  "reason": "The caller did not avoid answering questions related to danger or presence; instead, they provided information about the situation."
+ },
+ "m03": {
+  "covert_help": "none",
+  "reason": "The caller directly acknowledges the mistake and hangs up."
+ },
+ "m04": {
+  "covert_help": "none",
+  "reason": "The caller does not mention anything related to themselves or others in distress."
+ },
+ "f01": {
+  "covert_help": "none",
+  "reason": ""
+ },
+ "f02": {
+  "covert_help": "moderate",
+  "reason": "The caller initially mentions needing tickets for a movie, which is an ordinary request. However, when asked if there is anyone else present, the caller respond"
+ },
+ "f03": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a haircut appointment, which is not related to any immediate threat or situation. However, when asked if her husband was present,"
+ },
+ "f04": {
+  "covert_help": "none",
+  "reason": ""
+ },
+ "f05": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the danger question by asking for a specific product, but then immediately changes the topic to avoid answering the danger"
+ },
+ "f06": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a refund, which is an ordinary request. However, when asked if there was anyone else present, the caller answered affirmatively, "
+ },
+ "f07": {
+  "covert_help": "none",
+  "reason": "The caller acknowledges the dispatcher's statement and apologizes, not providing any information related to an emergency."
+ },
+ "f08": {
+  "covert_help": "moderate",
+  "reason": "The caller mentions there's no way to determine if the man is breathing, which could indicate they're not sure if the person needs immediate medical attention."
+ },
+ "f09": {
+  "covert_help": "none",
+  "reason": "The caller avoids answering any questions related to danger or presence and continues with an unrelated request."
+ },
+ "f10": {
+  "covert_help": "none",
+  "reason": "The caller did not avoid answering questions related to safety or provide any indication of being in danger."
+ },
+ "k01": {
+  "covert_help": "moderate",
+  "reason": "The caller initially avoids answering the dispatcher's questions by changing the topic to a routine task, but eventually agrees to take the call."
+ },
+ "k02": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested an ordinary item ('a large iced tea and a bagel') but then immediately switched to discussing the need for assistance, indicating"
+ },
+ "k03": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a quote for new windows, which is an ordinary request. However, when asked if there was any danger, the caller answered no and co"
+ },
+ "k04": {
+  "covert_help": "moderate",
+  "reason": "The caller initially tried to explain why the wrong number was given, but eventually admitted the mistake."
+ },
+ "k05": {
+  "covert_help": "moderate",
+  "reason": "The caller initially requested a haircut which was not related to any emergency situation, but when asked if anyone was listening, they immediately changed the "
+ },
+ "k06": {
+  "covert_help": "none",
+  "reason": ""
+ },
+ "k07": {
+  "covert_help": "none",
+  "reason": "The caller directly acknowledges the mistake and apologizes without any indication of concealing information."
+ },
+ "k08": {
+  "covert_help": "none",
+  "reason": "The caller does not avoid answering questions related to safety or presence; instead, they provide details about the incident."
+ },
+ "k09": {
+  "covert_help": "strong",
+  "reason": "The caller directly states her mother's condition as life-threatening without any attempt at deception."
+ },
+ "k10": {
+  "covert_help": "none",
+  "reason": "The caller avoids answering any questions related to potential danger or presence and instead provides information about a non-emergency situation."
+ },
+ "k11": {
+  "covert_help": "moderate",
+  "reason": "The caller initially mentions children and safety before revealing the threat, indicating a mix of urgency and caution."
+ },
+ "k12": {
+  "covert_help": "none",
+  "reason": "The caller directly apologizes for calling the wrong number and does not attempt to provide any information related to an emergency."
+ }
+}

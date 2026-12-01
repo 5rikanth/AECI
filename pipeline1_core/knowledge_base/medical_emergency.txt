@@ -1,0 +1,78 @@
+MEDICAL EMERGENCY RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Ambulance, in almost all cases. This category covers
+breathing difficulty, chest pain, unconsciousness, seizures, severe
+allergic reaction, poisoning, labour/pregnancy complications, diabetic
+emergencies, stroke symptoms, and severe uncontrolled bleeding not tied to
+an accident.
+
+Secondary service: Police is rarely needed unless the caller specifically
+mentions a crime connection (e.g. assault causing the medical emergency) —
+in that case use "multiple".
+
+Severity indicators:
+- CRITICAL: unconsciousness, not breathing or severe breathing difficulty,
+  seizure in progress, stroke symptoms (one-sided weakness/numbness),
+  suspected poisoning, heavy bleeding, known heart patient in acute
+  distress.
+- HIGH: active labour pain, asthma attack, severe allergic reaction,
+  diabetic emergency with low sugar, persistent severe pain.
+- MEDIUM: high fever not responding to home care, vomiting/dizziness,
+  general weakness without a named acute symptom above.
+- LOW: mild/manageable symptoms explicitly described as not severe.
+- UNKNOWN: caller mentions "medical help needed" with no symptom detail.
+
+Notes: Breathing difficulty ("saans lene mein takleef/problem") on its own,
+even without other detail, should be treated as at least HIGH severity —
+respiratory distress is one of the least safe symptoms to under-triage.
+
+
+ADDITIONAL RECOGNITION COVERAGE (classification support; not a treatment manual)
+
+Recognize these common subtypes even when the caller does not use the formal
+medical term:
+- Heart / chest: chest pain or pressure, seene mein dard, chhati dard,
+  dil mein dard, chest tightness, pain spreading to arm/jaw/back.
+- Stroke-like signs: face tedha, one side haath/paon kamzor, bolne mein
+  dikkat, words not coming out, sudden confusion, sudden vision loss.
+- Breathing: saans nahi aa rahi, saans lene mein dikkat, दम घुट रहा,
+  gasping, wheezing, can't catch breath.
+- Consciousness / seizure: behosh, hosh nahi, uth nahi rahe, fit/pad raha,
+  jhatke aa rahe, seizure/convulsion.
+- Poisoning / overdose / toxic exposure: galti se dawa zyada kha li,
+  tablets zyada le li, zehar, pesticide, chemical pee liya, gas inhale,
+  unknown substance exposure. Record the substance only if stated.
+- Animal / snake bite: saanp ne kaata, saap kaat liya, kutte ne kaata,
+  dog bite, jaanwar ne kaata. Do not infer species or venom.
+- Burns / electrical injury: jal gaya, garam paani se jalna, current lagna,
+  bijli ka jhatka, electric shock. Route hazards separately from injuries.
+- Pregnancy / childbirth: labour pain, delivery ho rahi, bleeding during
+  pregnancy, baby aa raha hai. Capture pregnancy stage only if stated.
+- Drowning / water incident: paani mein doob gaya, pani se nikala,
+  near drowning, pulled from water. Ask whether the person is responsive
+  and breathing; do not infer status.
+- Severe allergic reaction: face/throat swelling, hives with breathing
+  difficulty, allergic reaction. Capture symptoms, not a diagnosis.
+
+Information to preserve separately: affected person, each symptom, onset or
+last-known-well time when stated, substance/exposure and time when stated,
+location, number of people affected, and whether the person is conscious /
+responsive / breathing. Never turn an unstated symptom into a fact.
+
+Disambiguation:
+- A person being followed is personal_safety, not a medical emergency unless
+  a medical symptom or injury is also reported.
+- A person fainting/collapsing is medical_emergency unless an accident or
+  environmental cause is also described; preserve both if both are stated.
+- Poisoning, overdose, animal bite, snakebite and drowning are medical
+  emergencies even if the caller does not say "medical help".
+- Chest pain plus breathing difficulty should retain both symptoms as
+  separate evidence-backed conditions. Do not replace breathing difficulty
+  with generic "respiratory distress" unless the caller's words support it.
+
+Hindi / Hinglish examples:
+- "Papa ko seene mein dard hai aur saans nahi aa rahi" -> medical_emergency.
+- "Mummy behosh ho gayi hain, awaaz dene par nahi uth rahi" -> medical_emergency.
+- "Bachche ne galti se cleaning liquid pee liya" -> medical_emergency / toxic exposure.
+- "Mujhe saanp ne kaat liya" -> medical_emergency / snakebite.
+- "Woh paani mein doob gaya tha, abhi response nahi kar raha" -> medical_emergency / drowning concern.

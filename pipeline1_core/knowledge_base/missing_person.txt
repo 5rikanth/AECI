@@ -1,0 +1,47 @@
+MISSING PERSON RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Police, for reports of a person (child, elderly relative,
+family member, friend) who has not returned or cannot be located after an
+expected time.
+
+Severity indicators:
+- CRITICAL: missing child, missing elderly person with a medical
+  condition, or missing person last seen in a dangerous situation.
+- HIGH: missing for an unusually long time relative to normal routine,
+  or caller expresses strong concern for safety.
+- MEDIUM: missing for a shorter/ambiguous duration, caller unsure if
+  it's actually unusual.
+- LOW: rarely applies to this category.
+- UNKNOWN: no duration or context given about how unusual the absence is.
+
+Notes: A missing child or missing elderly relative should default to at
+least HIGH severity even with minimal detail — age/vulnerability is
+itself a severity signal, not something to wait for further evidence on.
+required_service is normally "police"; use "unknown" only if the
+transcript is too vague to confirm this is actually a missing-person
+report versus, e.g., someone simply being late.
+
+
+ADDITIONAL MISSING / VULNERABLE PERSON RECOGNITION
+
+Include a child who is lost, separated, missing from home/school/public place,
+not returned when expected, possibly abducted, or found without a known
+caregiver. Also include elderly people with dementia/confusion, people with
+cognitive or communication support needs, and people whose absence is
+unusual and raises a safety concern.
+
+Hindi / Hinglish variants:
+- "bachcha kho gaya", "mera beta nahi mil raha", "beti laapata hai",
+  "ghar wapas nahi aaya", "subah se phone nahi lag raha",
+  "dadaji ghar se nikle aur laut ke nahi aaye", "school se bachcha nahi mila".
+
+Capture: person's age / approximate age, name if volunteered, clothing and
+identifying description, last-seen time and exact place, direction of travel,
+companions / vehicle only if stated, medical or cognitive vulnerabilities,
+communication needs, and caller relationship. Distinguish a missing report
+from a person who is simply late when the caller says there is no concern.
+
+For a missing child, use the relevant child-protection / police procedure;
+do not invent a waiting period or tell the caller to wait before reporting.
+The WCD / TrackChild SOP is child-specific; adult missing-person procedures
+must follow local police / PSAP policy.

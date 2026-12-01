@@ -1,0 +1,59 @@
+PERSONAL SAFETY / THREAT RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Police, for being followed, stalked, threatened,
+harassed, or feeling generally unsafe due to another person's behavior,
+where no injury or property crime has occurred yet.
+
+Ambulance should be added only if the caller mentions an actual physical
+injury already sustained.
+
+Severity indicators:
+- CRITICAL: caller says someone is trying to grab/attack them right now,
+  or a weapon is mentioned.
+- HIGH: active following/stalking in progress, explicit threats made,
+  caller sounds scared and is currently in the situation ("abhi",
+  "right now", present tense).
+- MEDIUM: caller describes a threat that already ended, or vague unease
+  without a specific ongoing action.
+- LOW: caller mentions discomfort but explicitly says they are now safe.
+- UNKNOWN: no severity cue at all.
+
+Notes: An active "being followed right now" or "someone is stalking me"
+report, by itself, should default to at least HIGH severity even with no
+other detail — the ongoing/ present-tense nature of the threat is itself
+the severity signal. Do not default this category to UNKNOWN severity
+just because no injury is mentioned; personal-safety threats are urgent
+by nature when described as currently happening.
+
+
+ADDITIONAL PERSONAL SAFETY / INDIRECT-COMMUNICATION RECOGNITION
+
+Include active following, stalking, unwanted monitoring, threats, coercion,
+being prevented from leaving, a person waiting outside, forced entry, being
+followed in a vehicle, or a caller who may not be able to speak openly.
+Capture whether the behavior is happening now, where it is occurring, whether
+the other person is nearby / present, whether weapons or physical contact are
+actually mentioned, and whether the caller can answer safely.
+
+Possible indirect / coded communication patterns (context is essential):
+- The caller redirects a dispatcher safety question into an unrelated social
+  exchange, repeatedly asks a named person to come to a location, or provides
+  an address as though speaking to a friend.
+- The caller says "normal baat karo", "phone mat kaatna", "jaldi aa jaana",
+  "main bahar nahi aa sakta/sakti", or uses an ordinary pretext after a
+  dispatcher asks whether they can speak freely.
+- The caller gives yes/no or minimal replies after a safety question, or
+  avoids answering a direct question while continuing an apparent conversation
+  with someone else.
+
+These are contextual indicators, not proof. A pizza / taxi / ordinary social
+conversation alone is not a covert help request. Silence, hesitation, accent,
+emotion, or speaking style alone is not proof of danger. The system must
+preserve exact transcript evidence and return uncertain / dispatcher review
+when context is insufficient.
+
+Hindi / Hinglish variants:
+- "koi mera peecha kar raha hai", "woh mere aaspaas hai",
+  "main khulkar baat nahi kar sakti", "koi meri baat sun raha hai",
+  "bas normal baat karo", "main bahar nahi aa paunga/paungi",
+  "tum ghar aa jao", "phone mat kaatna".

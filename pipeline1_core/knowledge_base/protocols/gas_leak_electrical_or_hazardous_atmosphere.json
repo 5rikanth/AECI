@@ -1,0 +1,60 @@
+{
+  "category": "fire",
+  "subtype": "gas_leak_electrical_or_hazardous_atmosphere",
+  "protocol_id": "FIRE-02",
+  "title": "Gas Leak, Electrical Hazard and Dangerous Fumes",
+  "summary": "Distinguish a suspected gas leak, electrical hazard, smoke or chemical fumes from a confirmed open fire and preserve the location and people exposed.",
+  "trigger_keywords": [
+    "gas leak",
+    "lpg leak",
+    "cylinder leaking",
+    "smell of gas",
+    "gas smell",
+    "electric shock",
+    "current shock",
+    "short circuit",
+    "sparking wire",
+    "chemical fumes",
+    "toxic fumes",
+    "gas cylinder blast"
+  ],
+  "recognition_criteria": [
+    "Caller reports a gas leak / gas smell, LPG cylinder leak, electrical sparking / shock, or hazardous fumes.",
+    "A confirmed fire / explosion is a separate additional hazard if also reported.",
+    "A smell or suspected leak should not be upgraded to confirmed fire without evidence."
+  ],
+  "core_call_data": [
+    "Exact building / room / floor / site",
+    "Type of suspected hazard and whether confirmed",
+    "Whether people are inside or exposed",
+    "Symptoms such as breathing difficulty, burns or collapse, if stated",
+    "Presence of active flame, explosion, smoke or electrical shock, if stated"
+  ],
+  "dispatcher_actions": [
+    "Preserve the suspected hazard type and exposure information for trained responders.",
+    "Do not generate improvised advice about operating switches, valves, wiring or entering the area.",
+    "Use local fire / emergency response procedures and maintain dispatcher oversight."
+  ],
+  "caveats": [
+    "This is an identification and information-capture aid, not a technical gas, electrical or fire response manual.",
+    "Local fire-service and utility isolation procedures vary."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S2",
+      "title": "Civil Defence Services — Rescue Services",
+      "publisher": "National Disaster Response Force, Government of India",
+      "url": "https://ndrf.mha.gov.in/en/civil-defence-services.html",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "The India-facing service framework is grounded in ERSS-112 and Government fire/rescue service context. Technical response steps are intentionally not specified."
+}

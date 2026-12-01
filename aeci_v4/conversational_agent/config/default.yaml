@@ -1,0 +1,120 @@
+# AECI Conversational Agent - default configuration.
+# Copy to config/local.yaml and edit; local.yaml overrides this file.
+
+audio:
+  capture_sr: 32000          # acoustic detection needs 32 kHz (16 kHz input lost glass-breaking cues in the original project)
+  asr_sr: 16000
+  input_device: null         # null = system default; or an index/name from `python -m aeci_agent.cli devices`
+  output_device: null
+  block_s: 0.1               # capture callback block
+  record_sessions: true
+  push_to_talk:              # live microphone only: hold a key in the dashboard to talk (instead of automatic turn detection)
+    enabled: false
+    key: t
+    port: 8766               # local endpoint the dashboard page uses to report the key (127.0.0.1 only)
+    pre_roll_s: 0.3          # audio kept from just before the key press (first syllable)
+    post_roll_s: 0.3         # audio kept after the key release (last syllable)
+    min_s: 0.3               # shorter holds are ignored
+    max_s: 60.0              # longer holds are sent in parts
+    stale_s: 1.5             # auto-release if the page stops reporting the key (closed tab, lost focus)
+
+acoustic:
+  enabled: true
+  device: cpu                # cpu | cuda  (cuda needs a CUDA build of PyTorch; ~300 MB VRAM)
+  panns_checkpoint: ~/panns_data/Cnn14_mAP=0.431.pth
+  labels_csv: ~/panns_data/class_labels_indices.csv
+  window_s: 2.0              # PANNs analysis window
+  hop_s: 0.5                 # live analysis hop
+  dsp_cues: true             # model-free detectors (impulse train, tonal alarm, siren sweep)
+  vocal_effort: true         # scream/shout vs loud speech features
+  suppress_while_speaking: true   # ignore model events caused by our own TTS playback (speaker -> mic leakage)
+
+vad:
+  threshold: 0.5
+  min_speech_s: 0.3
+  end_of_turn_silence_s: 0.9
+  max_utterance_s: 15.0
+
+asr:
+  enabled: true
+  engine: faster-whisper     # faster-whisper | none
+  model: small.en
+  device: cpu
+  compute_type: int8
+  language: en
+  min_avg_logprob: -1.0      # below -> "didn't catch that"
+  max_no_speech_prob: 0.6
+  # beam search width (1 = greedy: fastest, least accurate; Whisper's own default is 5)
+  beam_size: 5
+  # used if `model` cannot load (no internet for its first download, no disk space): speech recognition stays on
+  fallback_model: null
+  # where new Whisper models are downloaded (null = the usual cache on C:)
+  download_root: null
+  # Optional vocabulary hint for Whisper (helps with words like "break-in" heard as "break out"). OFF by default:
+  # on silent or noisy clips Whisper can echo prompt words, and a hallucinated "police" would count as a request.
+  # Measure on your recordings before turning it on, e.g.
+  # initial_prompt: "Emergency call. Break-in, robber, thief, gun, knife, fire, smoke, ambulance, police, injured."
+  initial_prompt: null
+
+tts:
+  enabled: true
+  engine: sapi               # sapi (Windows, offline) | none (print only)
+  voice: Zira
+  rate: 175
+  barge_in: true             # caller speech interrupts the agent
+
+dialogue:
+  # Silence policy: seconds of caller silence after the agent finishes speaking
+  silence_reprompt_s: 8.0
+  silence_yesno_hint_s: 16.0     # "if you can't talk, say yes or make any sound"
+  silence_review_s: 30.0         # mark for human review (never assumed safe)
+  max_reprompts: 3
+  greeting: "Emergency assistance. I am listening. Tell me what is happening."
+
+reasoning:
+  emergency_threshold: 0.6       # combined score for 'likely emergency'
+  clarify_threshold: 0.3         # combined score that triggers a clarification question
+
+storage:
+  sessions_dir: sessions
+
+services:
+  # primary: model -> the trained V2 LoRA decides (its result from the agent's own copy below, or from the bridge,
+  #   which runs the same LoRA on the GPU). Rule cards are shown until it answers and as a fallback; a rules safety net
+  #   may ADD a service on hard evidence (caller asked, gunshot/alarm sound, weapon, not breathing, injuries, fire,
+  #   trapped) but never removes the model's choice. Independent test: LoRA 47/60 vs rules 38/60.
+  # primary: rules -> the earlier behaviour (rules decide, the LoRA is only a second opinion).
+  primary: model
+  # Rule-based recommendations are always computed. The reused V2 LoRA (Qwen2.5-1.5B + adapter):
+  model:
+    enabled: true
+    adapter_path: D:\Final_year_project\claude_finetune\service_recommender_v2_lora
+    dtype: float32            # float32: ~6 GB RAM, ~25 s per run on this CPU; bfloat16: ~3 GB RAM but ~6x slower
+    threads: 8
+
+bridge:
+  # Optional link to the OLDER AECI project's intelligence (run bridge\run_bridge.bat in the older environment first).
+  # DISPLAY ONLY: the older assessment is shown beside the agent's own; it does not choose questions or change the
+  # agent's classification. If the bridge is off, slow or down the agent behaves exactly as before.
+  enabled: false
+  # drive: true -> the OLDER AECI chooses every spoken question (~30 s per turn on a 6 GB laptop GPU; a holding line
+  # is spoken meanwhile). The agent's own rules then only fill in when the older system is unavailable for a turn.
+  drive: false
+  url: http://127.0.0.1:8765
+  connect_timeout_s: 2.0
+  turn_timeout_s: 90.0         # background thread; the live conversation never waits for it
+  retries: 1                   # same sequence number again, so a turn is never added twice
+  min_asr_confidence: 0.35     # lower-confidence ASR text is not sent (the older session counts text as verified)
+  max_failures: 3              # consecutive failures before "down" (rules only) until the bridge answers /health again
+  retry_after_s: 10.0
+  send_agent_kinds: [greeting, question, completion]
+  # Voice distress from the older project's acoustic + distress code (fast speech, whispered speech, loudness jumps,
+  # screaming / crying sounds). Each caller utterance's audio goes to the bridge on its own thread; CPU only, display only.
+  distress: true
+  distress_min_s: 0.4          # shorter clips are not assessed
+  distress_max_s: 30.0         # longer clips are cut to this
+  distress_queue: 8            # if the analysis falls this far behind, new clips are skipped (and shown as skipped)
+
+scoring:
+  # Incident credibility (fitted logistic regression) starts from this share of genuine calls before any evidence.
+  credibility_prior: 0.5

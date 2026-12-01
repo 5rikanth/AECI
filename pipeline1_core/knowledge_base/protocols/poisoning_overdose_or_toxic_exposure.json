@@ -1,0 +1,62 @@
+{
+  "category": "medical",
+  "subtype": "poisoning_overdose_or_toxic_exposure",
+  "protocol_id": "MED-POI-01",
+  "title": "Suspected Poisoning, Overdose and Toxic Exposure",
+  "summary": "Identify ingestion, overdose, inhalation, skin/eye exposure or unknown toxic substance contact without guessing the substance or giving treatment instructions.",
+  "trigger_keywords": [
+    "poisoning",
+    "overdose",
+    "poison",
+    "pesticide",
+    "chemical ingestion",
+    "cleaning liquid",
+    "too many tablets",
+    "medicine overdose",
+    "drug overdose",
+    "toxic fumes",
+    "chemical exposure",
+    "inhaled gas",
+    "swallowed chemical"
+  ],
+  "recognition_criteria": [
+    "Caller reports that a person swallowed, inhaled, injected or contacted a potentially harmful substance.",
+    "The substance may be unknown; unknown substance must remain unknown.",
+    "A suspected overdose is reportable even if symptoms have not yet been described."
+  ],
+  "core_call_data": [
+    "Substance / product name exactly as stated, or unknown",
+    "Estimated amount only if caller states it",
+    "Route of exposure: swallowed, inhaled, skin/eye contact or injection, if stated",
+    "Approximate time of exposure",
+    "Affected person age band and symptoms, if stated",
+    "Container / product label availability if volunteered"
+  ],
+  "dispatcher_actions": [
+    "Treat a suspected poisoning / overdose as a medical emergency for dispatcher review.",
+    "Capture the substance, exposure route, time and symptoms without inventing details.",
+    "Use the applicable poison-information / emergency medical service workflow; do not generate home remedies or induce-vomiting instructions."
+  ],
+  "caveats": [
+    "NCDC publishes a list of Poison Information Centres; contacts and operational availability should be verified at runtime before being shown.",
+    "This file is for recognition and information extraction, not toxicology treatment."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "List of Poison Information Centers",
+      "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+      "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/NBPCT.php",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "NCDC source confirms the national poison-information-centre network and NPIC listing. Recognition fields are conservative information-capture fields; treatment advice is intentionally excluded."
+}

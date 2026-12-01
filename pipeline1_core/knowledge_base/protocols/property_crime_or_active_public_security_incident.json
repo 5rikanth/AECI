@@ -1,0 +1,57 @@
+{
+  "category": "police_security",
+  "subtype": "property_crime_or_active_public_security_incident",
+  "protocol_id": "POL-01",
+  "title": "Theft, Robbery, Break-In, Weapon and Public Violence",
+  "summary": "Differentiate active property crime and public-security incidents from personal-safety following and domestic violence.",
+  "trigger_keywords": [
+    "theft",
+    "robbery",
+    "snatching",
+    "burglary",
+    "break-in",
+    "broke into house",
+    "weapon",
+    "gun",
+    "knife",
+    "public fight",
+    "assault",
+    "vandalism",
+    "trespassing",
+    "shoplifting",
+    "chain snatching"
+  ],
+  "recognition_criteria": [
+    "A property crime or break-in is reported, whether in progress or discovered after the event.",
+    "A weapon is included only if the caller explicitly reports seeing or being threatened with one.",
+    "Public violence or assault can require both police and ambulance when injury is reported."
+  ],
+  "core_call_data": [
+    "Exact incident location",
+    "Whether offender(s) remain at scene",
+    "What was taken / damaged or what action is occurring",
+    "Weapon details only if explicitly stated",
+    "Injuries, affected people and medical assistance need",
+    "Suspect description / direction / vehicle only if caller states it"
+  ],
+  "dispatcher_actions": [
+    "Preserve ongoing vs completed status and any explicit weapon / injury information.",
+    "Do not encourage a caller to approach, follow or confront a suspect.",
+    "Use the local police / ERSS workflow; do not invent jurisdiction-specific helpline numbers."
+  ],
+  "caveats": [
+    "Local police procedures and terminology vary. This file is not a legal classification engine.",
+    "Do not classify a vague suspicious feeling as a confirmed crime."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Service context grounded in the MHA ERSS-112 emergency-response framework. Incident classification is a conservative evidence schema, not a police SOP."
+}

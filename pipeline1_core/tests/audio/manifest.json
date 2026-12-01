@@ -1,0 +1,216 @@
+[
+  {
+    "case": "A",
+    "description": "speech only (EN + Hinglish)",
+    "expected_groups": [],
+    "source": "real",
+    "file": "A_speech_only.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "B",
+    "description": "speech + siren 6 dB under speech, 5-10 s",
+    "expected_groups": [
+      "siren"
+    ],
+    "event_window": [
+      5.0,
+      10.0
+    ],
+    "source": "real (ESC-50 siren)",
+    "file": "B_speech_siren.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "C",
+    "description": "speech + glass breaking at 9 s",
+    "expected_groups": [
+      "glass/breaking"
+    ],
+    "event_window": [
+      9.0,
+      10.0
+    ],
+    "source": "real (ESC-50 glass_breaking)",
+    "file": "C_speech_glass.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "D",
+    "description": "speech + raised/saturated second voice (shouting PROXY)",
+    "expected_groups": [
+      "shout"
+    ],
+    "event_window": [
+      6.0,
+      9.0
+    ],
+    "source": "proxy (processed real speech)",
+    "proxy": true,
+    "file": "D_speech_shout_proxy.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "E1",
+    "description": "speech + alarm (ESC-50 clock_alarm) 3-7 s",
+    "expected_groups": [
+      "alarm"
+    ],
+    "event_window": [
+      3.0,
+      7.0
+    ],
+    "source": "real (ESC-50 clock_alarm)",
+    "file": "E1_speech_alarm_clock.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "E2",
+    "description": "speech + synthetic 3.1 kHz smoke-alarm beeps 8-14 s",
+    "expected_groups": [
+      "alarm"
+    ],
+    "event_window": [
+      8.0,
+      14.0
+    ],
+    "source": "synthetic",
+    "file": "E2_speech_smoke_alarm_synth.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "F",
+    "description": "speech + continuous rain noise (10 dB SNR)",
+    "expected_groups": [],
+    "source": "real (ESC-50 rain)",
+    "note": "no emergency event expected",
+    "file": "F_speech_rain_noise.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "G",
+    "description": "speech + siren (2-7 s) + glass (9 s) + alarm (12-16 s)",
+    "expected_groups": [
+      "siren",
+      "glass/breaking",
+      "alarm"
+    ],
+    "source": "real (ESC-50)",
+    "event_windows": {
+      "siren": [
+        2.0,
+        7.0
+      ],
+      "glass/breaking": [
+        9.0,
+        10.0
+      ],
+      "alarm": [
+        12.0,
+        16.0
+      ]
+    },
+    "file": "G_speech_siren_glass_alarm.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "V",
+    "description": "same speech at -50 dBFS (whisper-level)",
+    "source": "real, attenuated",
+    "file": "V_whisper.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "P",
+    "description": "speech, 4 s silence, speech",
+    "pause_window": [
+      8.128,
+      12.128
+    ],
+    "source": "real + digital silence",
+    "file": "P_long_pause.wav",
+    "duration_s": 20.92
+  },
+  {
+    "case": "S",
+    "description": "5 s digital silence (dead mic)",
+    "source": "synthetic",
+    "file": "S_silence.wav",
+    "duration_s": 5.0
+  },
+  {
+    "case": "N",
+    "description": "5 s pink noise, no speech",
+    "source": "synthetic",
+    "file": "N_pink_noise.wav",
+    "duration_s": 5.0
+  },
+  {
+    "case": "J",
+    "description": "speech at -32 dBFS then -12 dBFS (20 dB jump)",
+    "source": "real, re-levelled",
+    "jump_at_s": 8.13,
+    "file": "J_speech_level_jump.wav",
+    "duration_s": 16.92
+  },
+  {
+    "case": "C32k",
+    "description": "speech + glass breaking at 9 s, native 32000 Hz",
+    "expected_groups": [
+      "glass/breaking"
+    ],
+    "event_window": [
+      9.0,
+      10.0
+    ],
+    "source": "real (ESC-50 glass_breaking)",
+    "sample_rate": 32000,
+    "variant_of": "C",
+    "file": "C_speech_glass_32k.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "G32k",
+    "description": "speech + siren + glass + alarm, native 32000 Hz",
+    "expected_groups": [
+      "siren",
+      "glass/breaking",
+      "alarm"
+    ],
+    "source": "real (ESC-50)",
+    "sample_rate": 32000,
+    "variant_of": "G",
+    "event_windows": {
+      "siren": [
+        2.0,
+        7.0
+      ],
+      "glass/breaking": [
+        9.0,
+        10.0
+      ],
+      "alarm": [
+        12.0,
+        16.0
+      ]
+    },
+    "file": "G_speech_siren_glass_alarm_32k.wav",
+    "duration_s": 17.32
+  },
+  {
+    "case": "SG32k",
+    "description": "6 s digital silence containing a glass break at 2-3 s, native 32000 Hz",
+    "expected_groups": [
+      "glass/breaking"
+    ],
+    "event_window": [
+      2.0,
+      3.0
+    ],
+    "source": "real (ESC-50 glass_breaking) in digital silence",
+    "sample_rate": 32000,
+    "speech": false,
+    "file": "S_silence_glass_32k.wav",
+    "duration_s": 6.0
+  }
+]

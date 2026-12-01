@@ -1,0 +1,977 @@
+{
+ "variant": "finetune",
+ "thresholds": {
+  "fire": 0.289795921875,
+  "glass": 0.2,
+  "siren": 0.2115488515625,
+  "alarm": 0.2,
+  "scream_cry": 0.765626
+ },
+ "live_onset_before": 0.2,
+ "conditions": {
+  "clean": {
+   "before": {
+    "fire": {
+     "auc": 0.9993131868131868,
+     "ap": 0.9241452991452992,
+     "recall": 0.75,
+     "fpr": 0.0,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.0007849293563579278,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9997056514913658,
+     "ap": 0.9659090909090909,
+     "recall": 1.0,
+     "fpr": 0.002354788069073783,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.00706436420722135,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8380211377362166,
+     "ap": 0.6743656641886874,
+     "recall": 0.5480225988700564,
+     "fpr": 0.08297413793103449,
+     "threshold": 0.2,
+     "n_pos": 354
+    }
+   },
+   "after": {
+    "fire": {
+     "auc": 0.9998037676609105,
+     "ap": 0.975,
+     "recall": 1.0,
+     "fpr": 0.007849293563579277,
+     "threshold": 0.289795921875,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.0007849293563579278,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9994603610675039,
+     "ap": 0.9115936147186148,
+     "recall": 1.0,
+     "fpr": 0.01098901098901099,
+     "threshold": 0.2115488515625,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.004709576138147566,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.906024741866355,
+     "ap": 0.7967119202288584,
+     "recall": 0.5112994350282486,
+     "fpr": 0.03879310344827586,
+     "threshold": 0.765626,
+     "n_pos": 354
+    }
+   }
+  },
+  "-15 dB": {
+   "before": {
+    "fire": {
+     "auc": 0.9940149136577707,
+     "ap": 0.4679924242424242,
+     "recall": 0.125,
+     "fpr": 0.0,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 0.9954866562009419,
+     "ap": 0.7043087121212122,
+     "recall": 0.25,
+     "fpr": 0.0,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9980376766091051,
+     "ap": 0.8663949275362319,
+     "recall": 0.875,
+     "fpr": 0.006279434850863423,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9972527472527473,
+     "ap": 0.7116013071895424,
+     "recall": 0.875,
+     "fpr": 0.005494505494505495,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.7875298314825637,
+     "ap": 0.5574399263077694,
+     "recall": 0.3050847457627119,
+     "fpr": 0.07004310344827586,
+     "threshold": 0.2,
+     "n_pos": 354
+    }
+   },
+   "after": {
+    "fire": {
+     "auc": 0.9991660125588697,
+     "ap": 0.8867424242424242,
+     "recall": 1.0,
+     "fpr": 0.044740973312401885,
+     "threshold": 0.289795921875,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.002354788069073783,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9978414442700158,
+     "ap": 0.8938577586206897,
+     "recall": 1.0,
+     "fpr": 0.03767660910518053,
+     "threshold": 0.2115488515625,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9999018838304552,
+     "ap": 0.9861111111111112,
+     "recall": 1.0,
+     "fpr": 0.00706436420722135,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8420727401129944,
+     "ap": 0.6753960327712584,
+     "recall": 0.2062146892655367,
+     "fpr": 0.017241379310344827,
+     "threshold": 0.765626,
+     "n_pos": 354
+    }
+   }
+  },
+  "-10 dB": {
+   "before": {
+    "fire": {
+     "auc": 0.9917582417582418,
+     "ap": 0.43825676638176636,
+     "recall": 0.125,
+     "fpr": 0.0007849293563579278,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 0.9957810047095762,
+     "ap": 0.7397502413127414,
+     "recall": 0.375,
+     "fpr": 0.0,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9969583987441131,
+     "ap": 0.8476107226107226,
+     "recall": 0.875,
+     "fpr": 0.004709576138147566,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9983320251177394,
+     "ap": 0.8179029304029304,
+     "recall": 1.0,
+     "fpr": 0.005494505494505495,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8056341929670758,
+     "ap": 0.5810259074452664,
+     "recall": 0.3474576271186441,
+     "fpr": 0.08081896551724138,
+     "threshold": 0.2,
+     "n_pos": 354
+    }
+   },
+   "after": {
+    "fire": {
+     "auc": 0.9991660125588697,
+     "ap": 0.8610479797979799,
+     "recall": 1.0,
+     "fpr": 0.03532182103610675,
+     "threshold": 0.289795921875,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.003924646781789639,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9984301412872841,
+     "ap": 0.9166666666666667,
+     "recall": 1.0,
+     "fpr": 0.03767660910518053,
+     "threshold": 0.2115488515625,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.005494505494505495,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8639106029612311,
+     "ap": 0.7071810644791244,
+     "recall": 0.2937853107344633,
+     "fpr": 0.023706896551724137,
+     "threshold": 0.765626,
+     "n_pos": 354
+    }
+   }
+  },
+  "-5 dB": {
+   "before": {
+    "fire": {
+     "auc": 0.994309262166405,
+     "ap": 0.5396307798481711,
+     "recall": 0.125,
+     "fpr": 0.0007849293563579278,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 0.9970565149136578,
+     "ap": 0.7724537037037038,
+     "recall": 0.5,
+     "fpr": 0.0007849293563579278,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9989207221350078,
+     "ap": 0.8918650793650793,
+     "recall": 0.875,
+     "fpr": 0.006279434850863423,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9985282574568288,
+     "ap": 0.8443452380952381,
+     "recall": 1.0,
+     "fpr": 0.00706436420722135,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.824134278199883,
+     "ap": 0.6092056465365238,
+     "recall": 0.4124293785310734,
+     "fpr": 0.09159482758620689,
+     "threshold": 0.2,
+     "n_pos": 354
+    }
+   },
+   "after": {
+    "fire": {
+     "auc": 0.9994113029827315,
+     "ap": 0.9362980769230769,
+     "recall": 1.0,
+     "fpr": 0.025902668759811617,
+     "threshold": 0.289795921875,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.003924646781789639,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9991169544740973,
+     "ap": 0.9338235294117647,
+     "recall": 1.0,
+     "fpr": 0.030612244897959183,
+     "threshold": 0.2115488515625,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.005494505494505495,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8770105810442236,
+     "ap": 0.7289616654496062,
+     "recall": 0.3615819209039548,
+     "fpr": 0.0334051724137931,
+     "threshold": 0.765626,
+     "n_pos": 354
+    }
+   }
+  },
+  "+0 dB": {
+   "before": {
+    "fire": {
+     "auc": 0.9938186813186813,
+     "ap": 0.6489386122008073,
+     "recall": 0.25,
+     "fpr": 0.0,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 0.9981357927786499,
+     "ap": 0.7990478883861237,
+     "recall": 0.625,
+     "fpr": 0.0007849293563579278,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9993131868131868,
+     "ap": 0.9241452991452991,
+     "recall": 1.0,
+     "fpr": 0.004709576138147566,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9989207221350078,
+     "ap": 0.8712121212121212,
+     "recall": 1.0,
+     "fpr": 0.006279434850863423,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8353652225793883,
+     "ap": 0.6326662905560586,
+     "recall": 0.4209039548022599,
+     "fpr": 0.09051724137931035,
+     "threshold": 0.2,
+     "n_pos": 354
+    }
+   },
+   "after": {
+    "fire": {
+     "auc": 0.9995584772370487,
+     "ap": 0.9381313131313131,
+     "recall": 1.0,
+     "fpr": 0.018838304552590265,
+     "threshold": 0.289795921875,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 1.0,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.004709576138147566,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9998037676609105,
+     "ap": 0.975,
+     "recall": 1.0,
+     "fpr": 0.019623233908948195,
+     "threshold": 0.2115488515625,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.999607535321821,
+     "ap": 0.8888888888888888,
+     "recall": 1.0,
+     "fpr": 0.005494505494505495,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8847408922657316,
+     "ap": 0.74646329562337,
+     "recall": 0.4096045197740113,
+     "fpr": 0.036637931034482756,
+     "threshold": 0.765626,
+     "n_pos": 354
+    }
+   }
+  },
+  "+5 dB": {
+   "before": {
+    "fire": {
+     "auc": 0.9960753532182104,
+     "ap": 0.753217660475725,
+     "recall": 0.375,
+     "fpr": 0.0,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 0.9988226059654631,
+     "ap": 0.8618055555555555,
+     "recall": 0.625,
+     "fpr": 0.0015698587127158557,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9996075353218211,
+     "ap": 0.9583333333333333,
+     "recall": 1.0,
+     "fpr": 0.006279434850863423,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9991169544740974,
+     "ap": 0.8895833333333334,
+     "recall": 1.0,
+     "fpr": 0.005494505494505495,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.842080350185077,
+     "ap": 0.648107941476026,
+     "recall": 0.4774011299435028,
+     "fpr": 0.09590517241379311,
+     "threshold": 0.2,
+     "n_pos": 354
+    }
+   },
+   "after": {
+    "fire": {
+     "auc": 0.9998037676609105,
+     "ap": 0.9722222222222222,
+     "recall": 1.0,
+     "fpr": 0.01805337519623234,
+     "threshold": 0.289795921875,
+     "n_pos": 8
+    },
+    "glass": {
+     "auc": 0.9999999999999999,
+     "ap": 1.0,
+     "recall": 1.0,
+     "fpr": 0.004709576138147566,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "siren": {
+     "auc": 0.9999018838304552,
+     "ap": 0.9861111111111112,
+     "recall": 1.0,
+     "fpr": 0.016483516483516484,
+     "threshold": 0.2115488515625,
+     "n_pos": 8
+    },
+    "alarm": {
+     "auc": 0.9996075353218211,
+     "ap": 0.8888888888888888,
+     "recall": 1.0,
+     "fpr": 0.004709576138147566,
+     "threshold": 0.2,
+     "n_pos": 8
+    },
+    "scream_cry": {
+     "auc": 0.8898837789791545,
+     "ap": 0.7624981104911902,
+     "recall": 0.4604519774011299,
+     "fpr": 0.03771551724137931,
+     "threshold": 0.765626,
+     "n_pos": 354
+    }
+   }
+  }
+ },
+ "n_test": 1282,
+ "val_mAP_by_variant": {
+  "probe": 0.8963912065738745,
+  "finetune": 0.9669002033246195
+ },
+ "pooled": {
+  "before": {
+   "fire": {
+    "auc": 0.9953858145822432,
+    "ap": 0.6364113666910185,
+    "recall": 0.2916666666666667,
+    "fpr": 0.00026164311878597594
+   },
+   "glass": {
+    "auc": 0.9976465746555032,
+    "ap": 0.8041120334223251,
+    "recall": 0.5625,
+    "fpr": 0.0006541077969649398
+   },
+   "siren": {
+    "auc": 0.9988689386010814,
+    "ap": 0.9010216235445092,
+    "recall": 0.9375,
+    "fpr": 0.00510204081632653
+   },
+   "alarm": {
+    "auc": 0.9986100209314497,
+    "ap": 0.8478143130446149,
+    "recall": 0.9791666666666666,
+    "fpr": 0.006148613291470434
+   },
+   "scream_cry": {
+    "auc": 0.8223265055766608,
+    "ap": 0.6184451326181556,
+    "recall": 0.4185499058380414,
+    "fpr": 0.08530890804597702
+   }
+  },
+  "after": {
+   "fire": {
+    "auc": 0.9993663330716903,
+    "ap": 0.920044030011909,
+    "recall": 1.0,
+    "fpr": 0.02511773940345369
+   },
+   "glass": {
+    "auc": 1.0,
+    "ap": 1.0,
+    "recall": 1.0,
+    "fpr": 0.003401360544217687
+   },
+   "siren": {
+    "auc": 0.999069259113902,
+    "ap": 0.9159697274342653,
+    "recall": 1.0,
+    "fpr": 0.025510204081632654
+   },
+   "alarm": {
+    "auc": 0.9998323848770277,
+    "ap": 0.9512966764011166,
+    "recall": 1.0,
+    "fpr": 0.005494505494505495
+   },
+   "scream_cry": {
+    "auc": 0.877134075602853,
+    "ap": 0.7352580415957293,
+    "recall": 0.3738229755178908,
+    "fpr": 0.03125
+   }
+  }
+ },
+ "false_alarm_by_source": {
+  "esc": {
+   "before": 0.048295454545454544,
+   "after": 0.07386363636363637
+  },
+  "asvp": {
+   "before": 0.15228426395939088,
+   "after": 0.08375634517766498
+  },
+  "speech": {
+   "before": 0.04,
+   "after": 0.006666666666666667
+  }
+ },
+ "sweep": [
+  {
+   "file": "test_sweep\\glass_m15dB.wav",
+   "what": "glass -15 dB vs voice",
+   "group": "glass",
+   "before": {
+    "fire": 0.001,
+    "glass": 0.15,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.003
+   },
+   "after": {
+    "fire": 0.012,
+    "glass": 0.985,
+    "siren": 0.004,
+    "alarm": 0.002,
+    "scream_cry": 0.046
+   }
+  },
+  {
+   "file": "test_sweep\\glass_m10dB.wav",
+   "what": "glass -10 dB vs voice",
+   "group": "glass",
+   "before": {
+    "fire": 0.001,
+    "glass": 0.386,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.003
+   },
+   "after": {
+    "fire": 0.012,
+    "glass": 1.0,
+    "siren": 0.004,
+    "alarm": 0.005,
+    "scream_cry": 0.046
+   }
+  },
+  {
+   "file": "test_sweep\\glass_m05dB.wav",
+   "what": "glass -5 dB vs voice",
+   "group": "glass",
+   "before": {
+    "fire": 0.001,
+    "glass": 0.604,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.003
+   },
+   "after": {
+    "fire": 0.012,
+    "glass": 1.0,
+    "siren": 0.004,
+    "alarm": 0.013,
+    "scream_cry": 0.046
+   }
+  },
+  {
+   "file": "test_sweep\\glass_p00dB.wav",
+   "what": "glass +0 dB vs voice",
+   "group": "glass",
+   "before": {
+    "fire": 0.001,
+    "glass": 0.917,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.003
+   },
+   "after": {
+    "fire": 0.018,
+    "glass": 1.0,
+    "siren": 0.004,
+    "alarm": 0.022,
+    "scream_cry": 0.047
+   }
+  },
+  {
+   "file": "test_sweep\\glass_p05dB.wav",
+   "what": "glass +5 dB vs voice",
+   "group": "glass",
+   "before": {
+    "fire": 0.001,
+    "glass": 0.973,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.005
+   },
+   "after": {
+    "fire": 0.066,
+    "glass": 1.0,
+    "siren": 0.004,
+    "alarm": 0.021,
+    "scream_cry": 0.05
+   }
+  },
+  {
+   "file": "test_sweep\\glass_only.wav",
+   "what": "glass alone",
+   "group": "glass",
+   "before": {
+    "fire": 0.002,
+    "glass": 0.99,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.011
+   },
+   "after": {
+    "fire": 0.098,
+    "glass": 1.0,
+    "siren": 0.003,
+    "alarm": 0.019,
+    "scream_cry": 0.06
+   }
+  },
+  {
+   "file": "test_sweep\\siren_m15dB.wav",
+   "what": "siren -15 dB vs voice",
+   "group": "siren",
+   "before": {
+    "fire": 0.003,
+    "glass": 0.01,
+    "siren": 0.461,
+    "alarm": 0.0,
+    "scream_cry": 0.036
+   },
+   "after": {
+    "fire": 0.004,
+    "glass": 0.012,
+    "siren": 0.998,
+    "alarm": 0.002,
+    "scream_cry": 0.28
+   }
+  },
+  {
+   "file": "test_sweep\\siren_m10dB.wav",
+   "what": "siren -10 dB vs voice",
+   "group": "siren",
+   "before": {
+    "fire": 0.005,
+    "glass": 0.01,
+    "siren": 0.634,
+    "alarm": 0.001,
+    "scream_cry": 0.047
+   },
+   "after": {
+    "fire": 0.004,
+    "glass": 0.008,
+    "siren": 1.0,
+    "alarm": 0.002,
+    "scream_cry": 0.37
+   }
+  },
+  {
+   "file": "test_sweep\\siren_m05dB.wav",
+   "what": "siren -5 dB vs voice",
+   "group": "siren",
+   "before": {
+    "fire": 0.005,
+    "glass": 0.01,
+    "siren": 0.57,
+    "alarm": 0.002,
+    "scream_cry": 0.122
+   },
+   "after": {
+    "fire": 0.004,
+    "glass": 0.008,
+    "siren": 1.0,
+    "alarm": 0.002,
+    "scream_cry": 0.412
+   }
+  },
+  {
+   "file": "test_sweep\\siren_p00dB.wav",
+   "what": "siren +0 dB vs voice",
+   "group": "siren",
+   "before": {
+    "fire": 0.004,
+    "glass": 0.01,
+    "siren": 0.496,
+    "alarm": 0.006,
+    "scream_cry": 0.165
+   },
+   "after": {
+    "fire": 0.004,
+    "glass": 0.008,
+    "siren": 1.0,
+    "alarm": 0.003,
+    "scream_cry": 0.394
+   }
+  },
+  {
+   "file": "test_sweep\\siren_p05dB.wav",
+   "what": "siren +5 dB vs voice",
+   "group": "siren",
+   "before": {
+    "fire": 0.003,
+    "glass": 0.011,
+    "siren": 0.357,
+    "alarm": 0.01,
+    "scream_cry": 0.098
+   },
+   "after": {
+    "fire": 0.004,
+    "glass": 0.008,
+    "siren": 1.0,
+    "alarm": 0.004,
+    "scream_cry": 0.287
+   }
+  },
+  {
+   "file": "test_sweep\\siren_only.wav",
+   "what": "siren alone",
+   "group": "siren",
+   "before": {
+    "fire": 0.0,
+    "glass": 0.0,
+    "siren": 0.229,
+    "alarm": 0.005,
+    "scream_cry": 0.005
+   },
+   "after": {
+    "fire": 0.0,
+    "glass": 0.0,
+    "siren": 0.96,
+    "alarm": 0.001,
+    "scream_cry": 0.086
+   }
+  },
+  {
+   "file": "test_sweep\\fire_m15dB.wav",
+   "what": "fire -15 dB vs voice",
+   "group": "fire",
+   "before": {
+    "fire": 0.024,
+    "glass": 0.01,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.001
+   },
+   "after": {
+    "fire": 0.784,
+    "glass": 0.026,
+    "siren": 0.004,
+    "alarm": 0.002,
+    "scream_cry": 0.046
+   }
+  },
+  {
+   "file": "test_sweep\\fire_m10dB.wav",
+   "what": "fire -10 dB vs voice",
+   "group": "fire",
+   "before": {
+    "fire": 0.042,
+    "glass": 0.01,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.001
+   },
+   "after": {
+    "fire": 0.91,
+    "glass": 0.047,
+    "siren": 0.003,
+    "alarm": 0.002,
+    "scream_cry": 0.043
+   }
+  },
+  {
+   "file": "test_sweep\\fire_m05dB.wav",
+   "what": "fire -5 dB vs voice",
+   "group": "fire",
+   "before": {
+    "fire": 0.061,
+    "glass": 0.012,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.0
+   },
+   "after": {
+    "fire": 0.958,
+    "glass": 0.038,
+    "siren": 0.003,
+    "alarm": 0.002,
+    "scream_cry": 0.042
+   }
+  },
+  {
+   "file": "test_sweep\\fire_p00dB.wav",
+   "what": "fire +0 dB vs voice",
+   "group": "fire",
+   "before": {
+    "fire": 0.091,
+    "glass": 0.012,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.001
+   },
+   "after": {
+    "fire": 0.958,
+    "glass": 0.009,
+    "siren": 0.004,
+    "alarm": 0.001,
+    "scream_cry": 0.045
+   }
+  },
+  {
+   "file": "test_sweep\\fire_p05dB.wav",
+   "what": "fire +5 dB vs voice",
+   "group": "fire",
+   "before": {
+    "fire": 0.116,
+    "glass": 0.011,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.001
+   },
+   "after": {
+    "fire": 0.95,
+    "glass": 0.007,
+    "siren": 0.005,
+    "alarm": 0.002,
+    "scream_cry": 0.048
+   }
+  },
+  {
+   "file": "test_sweep\\fire_only.wav",
+   "what": "fire alone",
+   "group": "fire",
+   "before": {
+    "fire": 0.201,
+    "glass": 0.0,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.0
+   },
+   "after": {
+    "fire": 0.974,
+    "glass": 0.0,
+    "siren": 0.0,
+    "alarm": 0.001,
+    "scream_cry": 0.001
+   }
+  },
+  {
+   "file": "test_sweep\\voice_only.wav",
+   "what": "calm voice alone",
+   "group": "control",
+   "before": {
+    "fire": 0.001,
+    "glass": 0.01,
+    "siren": 0.0,
+    "alarm": 0.0,
+    "scream_cry": 0.003
+   },
+   "after": {
+    "fire": 0.012,
+    "glass": 0.022,
+    "siren": 0.004,
+    "alarm": 0.003,
+    "scream_cry": 0.046
+   }
+  }
+ ]
+}

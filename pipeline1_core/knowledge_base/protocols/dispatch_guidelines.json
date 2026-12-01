@@ -1,0 +1,65 @@
+{
+  "category": "general",
+  "subtype": "dispatch_guidelines",
+  "protocol_id": "GEN-01",
+  "title": "General Call-Taking Standards and the Indian Emergency Response Framework",
+  "summary": "Baseline information every emergency call must establish, the international call-processing standard this is drawn from, and the specific Indian system (ERSS-112) AECI is designed to sit alongside.",
+  "core_call_data": {
+    "must_establish": [
+      "Location of the incident",
+      "A valid callback number",
+      "The nature of the emergency",
+      "Caller identity, when available"
+    ],
+    "sequencing_principle": "Life-threat verification and immediate danger take priority over completing this list — if unresponsive/not-breathing or an active violence/fire signal is present, dispatch is triggered first and remaining details are gathered in parallel or afterward.",
+    "answering_standard": "Reference standard (NENA, US): 90% of emergency calls answered within 15 seconds, 95% within 20 seconds; call processing (time to initiate dispatch) completed within roughly 60 seconds for 90% of calls.",
+    "source_ref": "S1"
+  },
+  "india_erss_112_framework": {
+    "single_number": "112 is India's pan-India single emergency number, integrating police, fire, and medical/ambulance response under one access point (conceptually comparable to 911 in the US or 999 in the UK), alongside pre-existing legacy numbers (100 police, 101 fire, 102/108 ambulance) which continue to operate in parallel in many areas.",
+    "intake_channels": [
+      "Voice call", "SMS", "Panic/SOS button (hardware or 112 India app)", "Email",
+      "Web request", "Chatbot", "Media crawler", "IoT-based signals", "WhatsApp", "External signals"
+    ],
+    "call_flow": "A citizen's distress signal, over any of the above channels, reaches a state/UT-level Public Safety Answering Point (PSAP). Genuine, actionable calls are forwarded with incident data to the relevant service dispatcher (Police / Health / Fire / Disaster / Women / Children / Railways), whose Computer-Aided Dispatch system coordinates with field units via a GIS-based map interface.",
+    "sos_feature": "The 112 India mobile app includes a 'SHOUT' feature: triggering an SOS alerts both the ERC and, for women's/children's safety cases, nearby registered volunteers who may be able to assist before police arrive.",
+    "governing_body": "Deployed under the Ministry of Home Affairs, with the National Disaster Management Authority (NDMA) as the apex disaster-management policy body under the Disaster Management Act, 2005; technical implementation led by the Centre for Development of Advanced Computing (C-DAC).",
+    "relevance_to_aeci": "AECI is positioned as dispatcher-facing decision support that could sit inside a PSAP/ERC call-taking workflow like ERSS-112's, rather than as a replacement for it — consistent with AECI's own 'assistive, never autonomous' design principle.",
+    "source_ref": "S2"
+  },
+  "general_dispatcher_principles": [
+    "Ask the fewest questions necessary to identify a life-threat before triggering dispatch; extended history-taking happens after the response is already rolling.",
+    "Read back or confirm the location at least once, since it is the single most consequence-critical piece of information on the call.",
+    "Maintain a calm, directive tone — callers in genuine distress take cues from the call-taker's tone as much as their words.",
+    "Do not disconnect ambiguous or silent calls without following the applicable silent-caller procedure (see SIL-01)."
+  ],
+  "caveats": [
+    "The NENA standard cited here is a US call-processing standard used as a general-practice reference; it is not itself the standard governing ERSS-112 operations, and any AECI deployment should be validated against whatever call-taking SOPs the specific state/UT PSAP actually follows.",
+    "Public documentation of ERSS-112's internal call-taking scripts (equivalent to NENA/EMD protocol sets) was not found in this search; this entry describes the system's architecture and intake channels, not its internal script content."
+  ],
+  "priority": "medium",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "NENA Standard for 9-1-1 Call Processing (NENA-STA-020.1-2020)",
+      "publisher": "National Emergency Number Association (NENA)",
+      "url": "https://cdn.ymaws.com/www.nena.org/resource/resmgr/standards/nena-sta-020.1-2020_911_call.pdf",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "Emergency Response Support System (ERSS-112)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/en/commoncontent/emergency-response-support-system-erss",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2b",
+      "title": "112 India — official ERSS portal",
+      "publisher": "Government of India",
+      "url": "https://112.gov.in/",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Call-processing baseline sourced from an internationally referenced standard (NENA); ERSS-112 architecture sourced directly from MHA/112.gov.in official pages. Internal ERSS-112 call-scripting content is not publicly available and would need to come from C-DAC or the state PSAP directly for a production system."
+}

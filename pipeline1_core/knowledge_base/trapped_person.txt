@@ -1,0 +1,47 @@
+TRAPPED PERSON RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Rescue, for anyone trapped/stuck — elevator, debris,
+flood water, a confined space, or behind a jammed door after an accident.
+
+Fire Brigade should be used instead of (or alongside, as "multiple")
+rescue when the trapping is inside a burning or structurally unstable
+building — fire brigades typically handle structural extraction in many
+jurisdictions.
+
+Ambulance should be added ("multiple") whenever breathing difficulty,
+injury, or prolonged entrapment (implying possible medical distress) is
+mentioned.
+
+Severity indicators:
+- CRITICAL: breathing difficulty, rising water level, unstable/collapsing
+  structure, or injury mentioned alongside being trapped.
+- HIGH: trapped with no immediate life-threat mentioned but no way out
+  and actively distressed.
+- MEDIUM: trapped in a low-risk situation (e.g. a stalled elevator with
+  no other danger mentioned).
+- LOW: rarely applies to this category.
+- UNKNOWN: "trapped" stated with zero further detail.
+
+Notes: Being trapped is inherently urgent; do not let a lack of
+additional detail lower severity below MEDIUM — use UNKNOWN only when
+truly no context exists, not as a default "safe" assumption.
+
+
+ADDITIONAL RESCUE / ENTRAPMENT RECOGNITION
+
+Recognize a person trapped in a lift/elevator, vehicle, collapsed building,
+rubble, trench, machinery, confined room, locked structure, flood water,
+landslide debris, or behind a jammed door. Differentiate "trapped" from
+being delayed or choosing not to leave.
+
+Hindi / Hinglish variants:
+- "lift mein phas gaya", "gaadi ke andar phas gaya", "malbe ke neeche dab gaya",
+  "bahar nahi nikal paa raha", "darwaza jam ho gaya", "paani mein phas gaye",
+  "machine mein haath phas gaya".
+
+Capture: exact location / floor / room / vehicle, number of trapped people,
+what is physically blocking escape, injuries, breathing difficulty, water / fire /
+smoke / electrical hazards, structural instability, and whether contact is
+still possible. Add ambulance when injury or medical symptoms are stated;
+add fire response for fire / structural hazards; do not collapse these into a
+single vague "rescue" label if multiple services are supported.

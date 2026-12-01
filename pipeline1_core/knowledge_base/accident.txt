@@ -1,0 +1,62 @@
+ACCIDENT RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Ambulance is the default response for any accident
+involving injury, unconsciousness, bleeding, or a caller who reports pain.
+
+Secondary service: Police should additionally be notified for hit-and-run
+incidents, accidents blocking traffic with multiple vehicles, or when a
+driver has fled the scene. Use "multiple" as required_service when both
+apply.
+
+Fire Brigade should be added instead of/alongside ambulance if the vehicle
+has caught fire, fuel is leaking near an ignition source, or the caller
+mentions smoke/fire at the accident site.
+
+Severity indicators:
+- CRITICAL: unconsciousness, heavy/uncontrolled bleeding, suspected spinal
+  injury, entrapment inside the vehicle, multiple casualties.
+- HIGH: broken bones, moderate bleeding, visible trauma, caller reports
+  someone "cannot move" or "cannot get up".
+- MEDIUM: pain reported but caller/victim is conscious, mobile, and
+  describes the injury as manageable.
+- LOW: minor scrapes, no reported pain beyond shock, vehicle damage only,
+  no injury mentioned.
+- UNKNOWN: no injury information given at all and no other severity cue.
+
+Notes: If the transcript does not mention injuries, do not assume none
+exist. An accident with zero injury/severity information should default
+to ambulance dispatch as a precaution, with severity left UNKNOWN rather
+than assumed low.
+
+
+ADDITIONAL INCIDENT RECOGNITION COVERAGE
+
+Include road traffic collisions (car, bike, scooter, auto, bus, truck, train),
+pedestrian strikes, hit-and-run, vehicle rollover, pile-ups, workplace /
+industrial accidents, falls from height, crush injuries, electrocution,
+explosions and incidents involving machinery. The emergency_type remains
+"accident" when the caller describes an accident; use the extracted hazard
+and injury details to determine supporting services.
+
+Hindi / Hinglish variants:
+- "gaadi takra gayi", "do car ka accident", "bike se gir gaya",
+  "truck ne takkar maari", "scooter skid ho gaya", "bus palat gayi",
+  "pedestrian ko gaadi ne hit kiya", "hit and run ho gaya".
+- "factory mein machine mein haath phas gaya", "upar se gir gaya",
+  "deewar gir gayi aur aadmi neeche dab gaya".
+
+For a road accident, preserve: exact accident spot / road / direction /
+landmark, likely number of victims, vehicle types/count if stated, injury
+or symptom for each person, whether anyone is trapped, fire/smoke/fuel leak,
+and whether traffic is blocked. Do not invent victim count from number of
+vehicles. A bystander / Good Samaritan can be the caller; affected persons
+must be recorded separately from the caller.
+
+Disambiguation:
+- "accident" with no detail is still an accident report, not unknown_other.
+- A vehicle breakdown without collision/injury is not automatically an
+  accident emergency.
+- If the caller reports a crash plus fire, preserve both accident and fire
+  hazards and allow multiple services where supported.
+- If the caller reports a collision plus a person trapped, preserve rescue
+  need separately from ambulance need.

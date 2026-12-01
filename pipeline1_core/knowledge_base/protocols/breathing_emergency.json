@@ -1,0 +1,80 @@
+{
+  "category": "medical",
+  "subtype": "breathing_emergency",
+  "protocol_id": "MED-BR-01",
+  "title": "Choking / Airway Obstruction and Acute Breathing Difficulty",
+  "summary": "Distinguish a partially obstructed airway (caller can still cough or speak) from a fully obstructed one, and give the matching telephone instructions.",
+  "trigger_keywords": [
+    "choking", "can't breathe", "something stuck", "gasping for air",
+    "clutching throat", "turning blue", "can't talk", "wheezing"
+  ],
+  "decision_logic": [
+    {
+      "condition": "Patient can still cough forcefully, speak, or cry.",
+      "instruction": "Do not intervene physically. Encourage continued coughing; this is the body's own attempt to clear the obstruction. Stay on the line and reassess.",
+      "source_ref": "S1"
+    },
+    {
+      "condition": "Patient cannot cough, speak, or breathe (the 'universal choking sign' — clutching the throat, silent, panicked).",
+      "instruction": "Adult/child over 1 year: guide the caller through up to 5 back blows between the shoulder blades, then up to 5 abdominal thrusts (above the navel, below the ribcage), alternating between the two sets until the object clears or the patient loses consciousness.",
+      "source_ref": "S1"
+    },
+    {
+      "condition": "Infant under 1 year.",
+      "instruction": "No abdominal thrusts. Guide the caller to hold the infant face-down along the forearm, head lower than the body, and give up to 5 firm back blows between the shoulder blades; if unsuccessful, turn the infant face-up and give up to 5 chest thrusts with two fingers on the center of the breastbone.",
+      "source_ref": "S2"
+    },
+    {
+      "condition": "Caller is alone and choking.",
+      "instruction": "Guide the caller to self-administer abdominal thrusts (own fist above the navel, pulled inward/upward) or to thrust their abdomen against a firm surface such as a chair back, and to keep the line open if possible.",
+      "source_ref": "S3"
+    },
+    {
+      "condition": "Patient becomes unconscious.",
+      "instruction": "Escalate to the cardiac-arrest / CPR pathway (MED-CA-01) — check breathing, and if absent or abnormal, begin compression-only CPR guidance while emergency response is en route.",
+      "source_ref": "S4"
+    }
+  ],
+  "dispatcher_actions": [
+    "Ask first whether the patient can cough, speak, or breathe at all — this single question determines the whole instruction branch.",
+    "Give one short instruction at a time and have the caller act, then return to the phone, rather than reading a long block of steps at once.",
+    "Confirm patient age band (infant vs. child/adult) before giving thrust instructions, since technique differs.",
+    "Dispatch emergency response in parallel with giving instructions; do not wait for the airway to clear before sending help."
+  ],
+  "caveats": [
+    "This entry reflects general first-aid consensus (Mayo Clinic, ACEP) rather than a specific licensed EMD script; exact phrasing should be validated against whichever certified dispatch protocol set the system is trained to reproduce.",
+    "General acute breathing difficulty without obstruction (e.g., asthma, allergic reaction) follows a different pathway and is not fully covered by this entry; it should be filed as a separate protocol if the knowledge base is expanded."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Choking: First aid",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "How to Perform the Heimlich Maneuver in a Choking Emergency",
+      "publisher": "Mass General Brigham",
+      "url": "https://www.massgeneralbrigham.org/en/about/newsroom/articles/heimlich-maneuver",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S3",
+      "title": "Learn the Heimlich Maneuver: Proper First Aid for Choking",
+      "publisher": "American College of Emergency Physicians",
+      "url": "https://www.emergencyphysicians.org/article/health--safety-tips/choking--heimlich-manuever",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S4",
+      "title": "Method and system for the heart problem protocol of an emergency medical dispatch system (treatment sequence scripts: Arrest, Choking, Childbirth)",
+      "publisher": "US Patent (Medical Priority Consultants / EMD system documentation)",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6004266",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Sourced from clinical first-aid bodies (Mayo Clinic, ACEP, Mass General Brigham); not yet reviewed by a certified EMD instructor or the project's clinical advisor."
+}

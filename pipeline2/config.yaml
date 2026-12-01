@@ -1,0 +1,56 @@
+# AECI Pipeline 2 -- voice-only distress pipeline (no ASR except for the location step).
+# Relative paths are relative to this folder. Override the whole file with env P2_CONFIG.
+
+# The frozen older AECI project: Pipeline 2 imports its acoustic agent (PANNs + VAD + whisper),
+# QnAce emotion wrapper, audio I/O, ASR agent and CRCS/IES scoring from here. Nothing in it is modified.
+aeci_root: 'D:\aeci_distress_vram\aeci_fixed_merged'
+
+# QnAce emotion checkpoint folder (config.json, pytorch_model.bin, qnace_emotion_model.py).
+# If it is missing, the emotion cue is reported as unavailable and the other cues still work.
+qnace_model_dir: 'C:\Users\Srikanth\Desktop\ESR'
+
+datasets:
+  cremad: 'D:\archive (1)\AudioWAV'                                   # train / val / test (speaker-independent)
+  ravdess: 'D:\archive'                                               # external test only
+  asvp: 'D:\Final_year_project\dataset1\ASVP-ESD-Update\Audio'       # screams, panic, pain, cries (+ English speech)
+  verbio: ''                                                          # fill in when VerBIO access arrives
+
+work_dir: 'work'          # manifest, cached features, comparison results
+logs_dir: 'logs'
+
+stress_model:
+  backbone: 'microsoft/wavlm-base-plus'      # general self-supervised speech model (not emotion-tuned, never saw RAVDESS)
+  fallback_backbone: 'facebook/wav2vec2-base'
+  max_seconds: 8.0                            # longer audio is scored in 8 s windows and averaged
+  device: 'auto'                              # auto | cuda | cpu
+  dir: 'models/stress'
+
+fusion:
+  # Noisy-OR over cues: voice_score = 100 * (1 - prod(1 - weight_i * strength_i)).
+  # One strong cue (a scream, a gunshot) is enough; weak cues add a bounded amount.
+  weights:
+    vocal_stress: 0.85        # new stress model (WavLM + classifier)
+    emotion_distress: 0.60    # QnAce fear + anger (+ half of sad)
+    scream_or_cry: 1.00       # PANNs distress sound events
+    background_hazard: 1.00   # PANNs hazard events (gunshot, glass, alarm, explosion...)
+    whisper: 0.25             # kept in the decision by choice (CREMA-D validation tuning picked 0.00; 0.25 costs ~1 pt balanced acc.); whispering alone cannot trigger an alert
+    loudness_jump: 0.30       # sudden level jump (shouting)
+  emotion_ramp: [0.40, 1.00]  # QnAce distress probability mapped 0..1 between these
+  loudness_jump_db: [6.0, 20.0]
+
+decision:
+  escalate_at: 60             # voice score at or above -> ESCALATE
+  monitor_at: 30              # voice score at or above -> MONITOR
+  hard_trigger: 0.50          # a scream or hazard event this strong escalates on its own
+
+integration:
+  # Pipeline 2's voice score enters the older Incident Evidence Strength (noisy-OR) as one extra channel,
+  # discounted like the older acoustic channels (events 1.0, behaviour cues 0.5).
+  voice_discount: 0.60
+  escalate_at: 50             # same cut-offs as the older IES bands (Moderate / Weak)
+  monitor_at: 25
+
+location:
+  asr_device: 'cuda'          # ASR is loaded only for the location question, then unloaded
+  max_attempts: 2
+  record_seconds_hint: 8

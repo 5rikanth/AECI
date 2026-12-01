@@ -1,0 +1,359 @@
+{
+ "credibility": {
+  "C": 0.03,
+  "train_n": 10977,
+  "train_genuine_share": 0.708,
+  "splits": {
+   "val": {
+    "fitted": {
+     "n": 1200,
+     "auc": 0.969,
+     "accuracy": 0.912,
+     "f1": 0.94,
+     "brier": 0.065
+    },
+    "hand_set": {
+     "n": 1200,
+     "auc": 0.8,
+     "accuracy": 0.617,
+     "f1": 0.693,
+     "brier": 0.218
+    },
+    "worst_kinds_fitted": [
+     [
+      "neg_non_emergency",
+      0.486,
+      35
+     ],
+     [
+      "neg_info_question",
+      0.561,
+      41
+     ],
+     [
+      "neg_prank",
+      0.607,
+      28
+     ],
+     [
+      "neg_calm_answers",
+      0.769,
+      52
+     ],
+     [
+      "neg_line_check",
+      0.786,
+      14
+     ],
+     [
+      "covert_retraction",
+      0.786,
+      28
+     ]
+    ],
+    "possible_kinds_mean_prob": 0.71
+   },
+   "test_heldout_subjects": {
+    "fitted": {
+     "n": 1335,
+     "auc": 0.973,
+     "accuracy": 0.925,
+     "f1": 0.948,
+     "brier": 0.061
+    },
+    "hand_set": {
+     "n": 1335,
+     "auc": 0.87,
+     "accuracy": 0.75,
+     "f1": 0.814,
+     "brier": 0.173
+    },
+    "worst_kinds_fitted": [
+     [
+      "neg_noise",
+      0.471,
+      17
+     ],
+     [
+      "covert_retraction",
+      0.591,
+      22
+     ],
+     [
+      "neg_info_question",
+      0.686,
+      35
+     ],
+     [
+      "neg_non_emergency",
+      0.708,
+      48
+     ],
+     [
+      "neg_wrong_number_apology",
+      0.781,
+      64
+     ],
+     [
+      "neg_confused_caller",
+      0.8,
+      30
+     ]
+    ],
+    "possible_kinds_mean_prob": 0.671
+   },
+   "test_heldout_phrasing": {
+    "fitted": {
+     "n": 1261,
+     "auc": 0.96,
+     "accuracy": 0.92,
+     "f1": 0.943,
+     "brier": 0.07
+    },
+    "hand_set": {
+     "n": 1261,
+     "auc": 0.82,
+     "accuracy": 0.645,
+     "f1": 0.711,
+     "brier": 0.226
+    },
+    "worst_kinds_fitted": [
+     [
+      "neg_info_question",
+      0.574,
+      47
+     ],
+     [
+      "covert_retraction",
+      0.615,
+      13
+     ],
+     [
+      "neg_non_emergency",
+      0.628,
+      43
+     ],
+     [
+      "neg_noise",
+      0.7,
+      10
+     ],
+     [
+      "neg_prank",
+      0.71,
+      31
+     ],
+     [
+      "neg_real_incident_stalls",
+      0.793,
+      29
+     ]
+    ],
+    "possible_kinds_mean_prob": 0.681
+   },
+   "test_heldout_both": {
+    "fitted": {
+     "n": 856,
+     "auc": 0.947,
+     "accuracy": 0.907,
+     "f1": 0.932,
+     "brier": 0.078
+    },
+    "hand_set": {
+     "n": 856,
+     "auc": 0.833,
+     "accuracy": 0.723,
+     "f1": 0.788,
+     "brier": 0.199
+    },
+    "worst_kinds_fitted": [
+     [
+      "neg_noise",
+      0.444,
+      9
+     ],
+     [
+      "neg_prank",
+      0.5,
+      20
+     ],
+     [
+      "covert_retraction",
+      0.526,
+      19
+     ],
+     [
+      "neg_info_question",
+      0.542,
+      24
+     ],
+     [
+      "covert_cue_words",
+      0.7,
+      40
+     ],
+     [
+      "neg_non_emergency",
+      0.774,
+      31
+     ]
+    ],
+    "possible_kinds_mean_prob": 0.648
+   }
+  }
+ },
+ "urgency": {
+  "C": 1,
+  "train_n": 2098,
+  "val_n": 449,
+  "test": {
+   "fitted": {
+    "n": 452,
+    "accuracy": 0.496,
+    "macro_f1": 0.446,
+    "mae_levels": 0.507,
+    "confusion": [
+     [
+      57,
+      80,
+      1
+     ],
+     [
+      67,
+      146,
+      11
+     ],
+     [
+      0,
+      69,
+      21
+     ]
+    ]
+   },
+   "hand_set": {
+    "n": 452,
+    "accuracy": 0.502,
+    "macro_f1": 0.436,
+    "mae_levels": 0.515,
+    "confusion": [
+     [
+      112,
+      26,
+      0
+     ],
+     [
+      114,
+      103,
+      7
+     ],
+     [
+      8,
+      70,
+      12
+     ]
+    ]
+   }
+  },
+  "label_counts": {
+   "medium": 916,
+   "high": 1488,
+   "critical": 595
+  },
+  "test_accuracy_by_type": {
+   "accident": 0.491,
+   "domestic_emergency": 0.486,
+   "fire": 0.521,
+   "medical_emergency": 0.525,
+   "missing_person": 0.538,
+   "natural_disaster": 0.381,
+   "personal_safety": 0.535,
+   "police_security": 0.4,
+   "trapped_person": 0.54
+  },
+  "majority_class_accuracy": 0.496,
+  "fitted_coef": {
+   "fire": 2.6908,
+   "smoke": -0.6186,
+   "explosion_gas": -0.156,
+   "trapped": 2.4225,
+   "injury": -0.0517,
+   "bleeding": 0.0,
+   "unconscious": 2.1021,
+   "breathing_chest": 1.6644,
+   "severe_words": 0.6354,
+   "multiple_people": 0.259,
+   "child_or_elderly": -0.1492,
+   "weapon": 0.0,
+   "threat_or_violence": -0.5883,
+   "following_fear": -0.1491,
+   "accident": 0.0352,
+   "missing": -0.3095,
+   "disaster_water": -0.4238,
+   "medical_illness": 0.4304,
+   "urgency_words": 0.2555,
+   "no_injury_stated": 0.3032,
+   "hedged": 0.0
+  },
+  "fitted_points": {
+   "fire": 5,
+   "smoke": -1,
+   "explosion_gas": 0,
+   "trapped": 5,
+   "injury": 0,
+   "bleeding": 0,
+   "unconscious": 4,
+   "breathing_chest": 3,
+   "severe_words": 1,
+   "multiple_people": 1,
+   "child_or_elderly": 0,
+   "weapon": 0,
+   "threat_or_violence": -1,
+   "following_fear": 0,
+   "accident": 0,
+   "missing": -1,
+   "disaster_water": -1,
+   "medical_illness": 1,
+   "urgency_words": 1,
+   "no_injury_stated": 1,
+   "hedged": 0
+  },
+  "cutpoints": [
+   -0.168,
+   3.1519
+  ],
+  "usable": false,
+  "why_not": "fitted accuracy 0.496 vs always-'high' 0.496: the dataset's severity labels are not learnable from the text (identical sentences carry medium, high AND critical labels), so the urgency score keeps expert points instead of fitted ones."
+ },
+ "weights": {
+  "basis": "logistic regression fitted on SYNTHETIC labelled data (ih_train_v4 dialogues for credibility, all_emergencies_v2 transcripts for urgency); sound/voice-distress weights are expert priors. Not validated on real emergency calls.",
+  "credibility": {
+   "intercept": 1.0218,
+   "coef": {
+    "incident": 1.1795,
+    "help_request": 1.3956,
+    "severe": 0.9794,
+    "urgent_words": 0.9638,
+    "address_given": 0.852,
+    "ordinary_request": 0.4671,
+    "apology_wrong_number": -2.6718,
+    "prank_or_test": -1.566,
+    "info_question": -2.403,
+    "denial_fine": -1.3445,
+    "cant_talk": 0.7278,
+    "relative_pretext": 0.7266,
+    "probe_concerning_answer": 1.9627,
+    "probe_evaded": 0.4157,
+    "reassert_after_correction": 0.5809,
+    "retract_after_incident": 0.7665,
+    "very_short_call": 0.0419
+   },
+   "base_rate": 0.708,
+   "metrics_headline": "held-out AUC 0.947, accuracy 0.907 (synthetic dialogues)"
+  },
+  "urgency": {
+   "fitted": false,
+   "reason": "fitted accuracy 0.496 vs always-'high' 0.496: the dataset's severity labels are not learnable from the text (identical sentences carry medium, high AND critical labels), so the urgency score keeps expert points instead of fitted ones.",
+   "metrics_headline": "fit attempted: held-out accuracy 0.496 vs majority 0.496"
+  }
+ }
+}

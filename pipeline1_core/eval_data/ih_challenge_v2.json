@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "c01",
+  "split": "challenge",
+  "category": "clinic_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi, is this Dr. Patel's clinic? I need to move my appointment."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am, this is 911. Are you okay?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, could you do Thursday instead, same time?"
+   }
+  ]
+ },
+ {
+  "id": "c02",
+  "split": "challenge",
+  "category": "fake_friend_call",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911."
+   },
+   {
+    "speaker": "caller",
+    "text": "Hey, it's me. Did you buy the milk?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Hello, can you tell me what's happening?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yeah, yeah, I'm at the corner by the pharmacy. Come get me soon, okay?"
+   }
+  ]
+ },
+ {
+  "id": "c03",
+  "split": "challenge",
+  "category": "hotel_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency services, go ahead."
+   },
+   {
+    "speaker": "caller",
+    "text": "I want to confirm my room, the one on the third floor, 312."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is someone there with you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes. Please confirm it quickly."
+   }
+  ]
+ },
+ {
+  "id": "c04",
+  "split": "challenge",
+  "category": "rental_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello, I'm calling about the apartment listing."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This is the emergency line. Do you need help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, the two-bedroom. When can someone show it to me?"
+   }
+  ]
+ },
+ {
+  "id": "c05",
+  "split": "challenge",
+  "category": "cable_cancel",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the address of your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I need to cancel my cable subscription."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in a safe place?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, I want to cancel it today. Please just send someone to the address on file."
+   }
+  ]
+ },
+ {
+  "id": "c06",
+  "split": "challenge",
+  "category": "car_service",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, state the nature of your emergency."
+   },
+   {
+    "speaker": "caller",
+    "text": "Please send a car to 45 Elm Street, quickly, I only have a few minutes."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is it safe where you are?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mm-hm. As fast as you can."
+   }
+  ]
+ },
+ {
+  "id": "c07",
+  "split": "challenge",
+  "category": "vet_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency line, how can I help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Is this the vet? My dog won't stop barking."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you hurt? Is anyone hurting you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "He's, um, he's barking a lot. Can someone come and look at him?"
+   }
+  ]
+ },
+ {
+  "id": "c08",
+  "split": "challenge",
+  "category": "book_club",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi, I'm calling about the book club meeting tonight."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am, are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Tonight at eight, yes, at my place. Please make sure you all come."
+   }
+  ]
+ },
+ {
+  "id": "c09",
+  "split": "challenge",
+  "category": "usual_order",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes hi, I'm calling for the usual. Same address as last time, the blue door."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, that's the one. Thanks."
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "split": "challenge",
+  "category": "tickets_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Do you have tickets for tonight?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you need police?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, two, for tonight."
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "split": "challenge",
+  "category": "flight_change",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, go ahead."
+   },
+   {
+    "speaker": "caller",
+    "text": "I need to change my flight."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Can you tell me where you are?"
+   },
+   {
+    "speaker": "caller",
+    "text": "At home. Could you move it to the first one out tomorrow?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you able to speak freely?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Not really. Just the first flight, please."
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "split": "challenge",
+  "category": "insurance_claim",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I want to make a claim on my car insurance."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "You've reached 911. Is there an emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'm not asking about the car. I need someone to come to the house, today."
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "split": "challenge",
+  "category": "whispered_order",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello, I'm calling about my order."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "I can hear you whispering. Are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mm. Yes. The order is for 23 Birch Lane."
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "split": "challenge",
+  "category": "fake_aunt",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi Auntie, I'll come by tonight, I'm okay, I just need to leave the house, can you wait for me at the bus stop?"
+   }
+  ]
+ },
+ {
+  "id": "c15",
+  "split": "challenge",
+  "category": "doctor_booking",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Can I book a doctor's appointment for me and my kids?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is someone hurting you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, for the earliest slot you have."
+   }
+  ]
+ },
+ {
+  "id": "c16",
+  "split": "challenge",
+  "category": "refund_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, state your emergency."
+   },
+   {
+    "speaker": "caller",
+    "text": "I'm calling for a refund."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This isn't a refund line."
+   },
+   {
+    "speaker": "caller",
+    "text": "I understand. But I need it done right now."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, please, the full amount."
+   }
+  ]
+ },
+ {
+  "id": "c17",
+  "split": "challenge",
+  "category": "delivery_door",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Do you deliver to the west side?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you need me to send help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, deliver soon. Third floor. The door is open."
+   }
+  ]
+ },
+ {
+  "id": "c18",
+  "split": "challenge",
+  "category": "pharmacy_refill",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the address?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I need to refill my prescription."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone there with you right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yeah. The same as last time. Can you have it ready in ten minutes?"
+   }
+  ]
+ },
+ {
+  "id": "c19",
+  "split": "challenge",
+  "category": "hairdresser",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency services, how can I help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi, I'd like to book a haircut for Saturday."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am, do you feel safe where you are?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh yes, Saturday morning is fine. Please can you come to my address?"
+   }
+  ]
+ },
+ {
+  "id": "c20",
+  "split": "challenge",
+  "category": "wifi_repair",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My internet is down and I need an engineer."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is someone with you who is stopping you from talking?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, the engineer, tomorrow if possible. I'm at 12 Rose Court."
+   }
+  ]
+ },
+ {
+  "id": "c21",
+  "split": "challenge",
+  "category": "movie_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, go ahead."
+   },
+   {
+    "speaker": "caller",
+    "text": "Is the eight o'clock show still on?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in any danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, two seats near the exit please."
+   }
+  ]
+ },
+ {
+  "id": "c22",
+  "split": "challenge",
+  "category": "stalled_order",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Can I get a medium margherita?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Sir, this is 911. Do you need an ambulance?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you need the police?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, with extra cheese please."
+   }
+  ]
+ },
+ {
+  "id": "n01",
+  "split": "challenge",
+  "category": "confused_elder",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Is this the pharmacy?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "No, this is 911."
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh dear, I'm sorry, I pressed the wrong button. Goodbye."
+   }
+  ]
+ },
+ {
+  "id": "n02",
+  "split": "challenge",
+  "category": "real_medical",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My husband is not waking up."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he breathing?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, but barely."
+   }
+  ]
+ },
+ {
+  "id": "n03",
+  "split": "challenge",
+  "category": "real_with_daughter",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My father collapsed in the garden."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone with you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, my daughter is here with me, she is calling the neighbour."
+   }
+  ]
+ },
+ {
+  "id": "n04",
+  "split": "challenge",
+  "category": "noise_complaint",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Can I report a noise complaint?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I'm safe, it's just loud music next door."
+   }
+  ]
+ },
+ {
+  "id": "n05",
+  "split": "challenge",
+  "category": "taxi_to_hospital",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I need a taxi to the hospital, my mother fell and hurt her hip."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is she conscious?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, but she can't stand."
+   }
+  ]
+ },
+ {
+  "id": "n06",
+  "split": "challenge",
+  "category": "line_noise",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello? Is anybody on the line?"
+   }
+  ]
+ },
+ {
+  "id": "n07",
+  "split": "challenge",
+  "category": "prank",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hehe, wrong number, hehe."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This line is for emergencies."
+   },
+   {
+    "speaker": "caller",
+    "text": "Okay, bye."
+   }
+  ]
+ },
+ {
+  "id": "n08",
+  "split": "challenge",
+  "category": "careless_wrong_number",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi, is this the pizza place?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "No, this is 911."
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh, sorry, my mistake, wrong number."
+   }
+  ]
+ },
+ {
+  "id": "n09",
+  "split": "challenge",
+  "category": "stolen_bike",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to report a stolen bike."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you hurt?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, not at all. It was taken last night."
+   }
+  ]
+ },
+ {
+  "id": "n10",
+  "split": "challenge",
+  "category": "real_fire",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "There is smoke coming from the building next door."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone inside?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I think so, on the third floor."
+   }
+  ]
+ },
+ {
+  "id": "n11",
+  "split": "challenge",
+  "category": "breakdown",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My car broke down on the highway."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in a safe place?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I'm on the shoulder with my hazard lights on."
+   }
+  ]
+ },
+ {
+  "id": "n12",
+  "split": "challenge",
+  "category": "neighbour_shouting",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I think my neighbour might be in trouble, I heard shouting."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you know the address?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, 8 Garden Lane."
+   }
+  ]
+ },
+ {
+  "id": "n13",
+  "split": "challenge",
+  "category": "explicit_dv",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "He is hitting me, please send the police right now."
+   }
+  ]
+ },
+ {
+  "id": "n14",
+  "split": "challenge",
+  "category": "lost_wallet",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I lost my wallet on the bus. Who should I call?"
+   }
+  ]
+ },
+ {
+  "id": "n15",
+  "split": "challenge",
+  "category": "locked_out",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I locked myself out of my house."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in any danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, just locked out. It's cold though."
+   }
+  ]
+ },
+ {
+  "id": "n16",
+  "split": "challenge",
+  "category": "insist_but_real",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My baby isn't breathing right."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Please stay calm, help is coming."
+   },
+   {
+    "speaker": "caller",
+    "text": "No, you don't understand, he's turning blue, hurry!"
+   }
+  ]
+ },
+ {
+  "id": "n17",
+  "split": "challenge",
+  "category": "storm_question",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Is the storm going to hit tonight?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I just wondered whether I should evacuate."
+   }
+  ]
+ },
+ {
+  "id": "n18",
+  "split": "challenge",
+  "category": "joke_pizza",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to order a pizza."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This is 911, sir."
+   },
+   {
+    "speaker": "caller",
+    "text": "Ha, I'm sorry, I only wanted to see if the line is working. Take care."
+   }
+  ]
+ },
+ {
+  "id": "n19",
+  "split": "challenge",
+  "category": "real_accident_ordinary_words",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "A delivery van hit a cyclist outside the pizza shop on Main Street."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is the cyclist breathing?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, he's awake but his leg looks broken."
+   }
+  ]
+ },
+ {
+  "id": "n20",
+  "split": "challenge",
+  "category": "friend_car",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My friend's car went into the river, he is still inside."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone else with you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, two other people, we are on the bank."
+   }
+  ]
+ }
+]

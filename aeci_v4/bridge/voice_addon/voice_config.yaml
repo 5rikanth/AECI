@@ -1,0 +1,47 @@
+# Pipeline 2 voice add-on settings (copied from D:\AECI_Pipeline2\config.yaml, whisper weight 0.25 kept by choice).
+# Voice models run on the CPU inside the bridge, so they never compete with the language model for GPU memory.
+qnace_model_dir: 'C:\\Users\\Srikanth\\Desktop\\ESR'   # env QNACE_MODEL_DIR overrides
+stress_model_dir: 'models'                                # relative to this folder
+device: 'cpu'
+
+speech_gate:
+  # The stress and emotion models run only on clips with usable speech (15 Nov 2026: a microphone set far too low gave
+  # P(stressed) ~ 1.0 on near-silent clips). Skipped when the speech detector found < min_speech_s of speech AND the
+  # loudest half-second is below quiet_dbfs, or always below silent_dbfs. Scream / hazard detection is not affected.
+  min_speech_s: 0.3
+  quiet_dbfs: -35
+  silent_dbfs: -55
+
+hazard_ft:
+  # Fine-tuned PANNs (fire, glass, siren, alarm, scream/cry), trained by D:\AECI_Pipeline2\finetune_panns.bat.
+  # Its score can only RAISE the scream_or_cry / background_hazard cues (max with the original PANNs), never lower them.
+  # Missing model file -> listed as OFF, everything else runs as before.
+  enabled: true
+  model: 'models/panns_ft.pt'           # relative to this folder (copied from D:\AECI_Pipeline2\models\panns_ft)
+  device: 'cpu'
+
+fusion:
+  # Noisy-OR over cues: voice_score = 100 * (1 - prod(1 - weight_i * strength_i)).
+  # One strong cue (a scream, a gunshot) is enough; weak cues add a bounded amount.
+  weights:
+    vocal_stress: 0.85        # new stress model (WavLM + classifier)
+    emotion_distress: 0.60    # QnAce fear + anger (+ half of sad)
+    scream_or_cry: 1.00       # PANNs distress sound events
+    background_hazard: 1.00   # PANNs hazard events (gunshot, glass, alarm, explosion...)
+    whisper: 0.25             # kept in the decision by choice (CREMA-D validation tuning picked 0.00; 0.25 costs ~1 pt balanced acc.); whispering alone cannot trigger an alert
+    loudness_jump: 0.30       # sudden level jump (shouting)
+  emotion_ramp: [0.40, 1.00]  # QnAce distress probability mapped 0..1 between these
+  loudness_jump_db: [6.0, 20.0]
+
+decision:
+  escalate_at: 60             # voice score at or above -> ESCALATE
+  monitor_at: 30              # voice score at or above -> MONITOR
+  hard_trigger: 0.50          # a scream or hazard event this strong escalates on its own
+
+integration:
+  # Pipeline 2's voice score enters the older Incident Evidence Strength (noisy-OR) as one extra channel,
+  # discounted like the older acoustic channels (events 1.0, behaviour cues 0.5).
+  voice_discount: 0.60
+  escalate_at: 50             # same cut-offs as the older IES bands (Moderate / Weak)
+  monitor_at: 25
+

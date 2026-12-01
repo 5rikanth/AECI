@@ -1,0 +1,77 @@
+{
+  "category": "fire",
+  "subtype": "fire_emergency",
+  "protocol_id": "FIRE-01",
+  "title": "Structure Fire — Caller Inside or Trapped",
+  "summary": "If the caller can leave, get them out and away from the structure; if they are trapped, keep them on the line and walk them through defensive sheltering while help is dispatched.",
+  "trigger_keywords": [
+    "fire", "smoke", "burning", "trapped", "can't get out", "flames",
+    "smell smoke", "building on fire", "explosion"
+  ],
+  "decision_logic": [
+    {
+      "condition": "Caller is inside a burning structure and can still exit.",
+      "instruction": "Tell the caller to get out immediately, not to stop for belongings, and never to re-enter once out — most fire fatalities involving escaped occupants happen on re-entry.",
+      "source_ref": "S1"
+    },
+    {
+      "condition": "Caller (or someone else) is trapped inside.",
+      "instruction": "Keep the caller on the line. Guide them to: close all doors between themselves and the fire; seal gaps at the bottom of doors with cloth/towels to block smoke; move to a room with an outside window if possible; stay low, below the smoke layer; and signal at the window (waving light-colored clothing) once responders are visible, without breaking the glass.",
+      "source_ref": "S2"
+    },
+    {
+      "condition": "Caller's clothing is on fire.",
+      "instruction": "Stop, drop to the ground, and roll to smother the flames; use a fire blanket or water if available.",
+      "source_ref": "S3"
+    }
+  ],
+  "location_details_to_gather": [
+    "Building name/type and address",
+    "Floor or story number and which floor the fire is on",
+    "Room or area within the structure where the caller is located",
+    "Number of people trapped or unaccounted for, and their approximate locations",
+    "Any hazardous materials or industrial equipment on site, if known"
+  ],
+  "dispatcher_actions": [
+    "Dispatch fire response immediately on confirming a structure fire; continue gathering detail in parallel rather than delaying dispatch.",
+    "Reassure the caller that help is on the way and instruct them to stay low and stay calm.",
+    "Do not hang up on a trapped caller — stay on the line until responders reach them or the call is handed off appropriately.",
+    "If the caller becomes unable to talk (smoke inhalation, panic), keep the line open and continue listening for sounds (e.g., banging, coughing) that can help responders locate them."
+  ],
+  "caveats": [
+    "This entry assumes a residential/commercial structure fire; wildland, vehicle, and industrial/chemical fires involve different hazards and are not covered here.",
+    "Exact escape guidance can vary by building type (e.g., high-rise vs. single-story) and local fire code; this should be validated against local fire-service guidance."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Fire — Emergency Communications",
+      "publisher": "Onondaga County (NY) 911",
+      "url": "https://onondaga.gov/911/fire/",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "Fire, Smoke & Explosion — Emergency Action Guide",
+      "publisher": "Cornell University Environment, Health & Safety",
+      "url": "https://emergency.cornell.edu/eag/fire",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S3",
+      "title": "Fire safety and if-trapped guidance",
+      "publisher": "Stanford University CardinalREADY",
+      "url": "https://cardinalready.stanford.edu/emergency/fire/",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S4",
+      "title": "Taken Into Account — dispatcher handling of a trapped-caller structure fire (Charleston Sofa Super Store case)",
+      "publisher": "International Academies of Emergency Dispatch (IAED) Journal",
+      "url": "https://www.iaedjournal.org/taken-into-account",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Sourced from university emergency-management guidance and IAED case documentation; not yet reviewed by a certified fire-service dispatcher or the project's advisor."
+}

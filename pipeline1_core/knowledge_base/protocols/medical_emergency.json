@@ -1,0 +1,65 @@
+{
+  "category": "medical",
+  "subtype": "medical_emergency",
+  "protocol_id": "MED-GEN-01",
+  "title": "General Medical Emergency Triage — Stroke and Heart Attack Recognition",
+  "summary": "Time-critical recognition patterns for the two most common non-arrest medical emergencies a dispatcher will encounter, plus the general principle of symptom-onset timing.",
+  "trigger_keywords": [
+    "chest pain", "chest pressure", "can't feel my arm", "face drooping",
+    "slurred speech", "sudden weakness", "dizzy", "can't see", "numbness one side"
+  ],
+  "recognition_criteria": [
+    {
+      "cue_group": "stroke (BE-FAST)",
+      "cues": [
+        "Balance — sudden loss of balance, coordination, or trouble walking",
+        "Eyes — sudden vision loss or change in one or both eyes",
+        "Face — one side drooping or numb, uneven smile",
+        "Arm — one arm weak/numb, drifts down when both are raised",
+        "Speech — slurred, difficult to understand, or unable to repeat a simple sentence",
+        "Time — note the exact time symptoms started or were last seen normal; this determines treatment eligibility"
+      ],
+      "notes": "Any single one of these signs, even if it resolves before the call ends, is treated as a stroke until ruled out.",
+      "source_ref": "S1"
+    },
+    {
+      "cue_group": "heart attack",
+      "cues": [
+        "Chest discomfort — pressure, squeezing, fullness or pain in the center of the chest, lasting more than a few minutes or coming and going",
+        "Pain or discomfort radiating to arms, neck, jaw, or back",
+        "Shortness of breath, with or without chest discomfort",
+        "Cold sweat, nausea, or lightheadedness"
+      ],
+      "notes": "Women more often present with the associated symptoms (nausea, jaw/back pain, shortness of breath) without prominent chest pain, and are more likely to delay seeking help — this should not lower suspicion.",
+      "source_ref": "S2"
+    }
+  ],
+  "dispatcher_actions": [
+    "Ask when the symptoms started, or when the patient was last known to be normal — for stroke this window directly affects what treatment the patient will be eligible for on arrival.",
+    "Dispatch emergency medical response immediately on recognizing any BE-FAST sign or classic heart-attack pattern; do not wait for the caller to confirm a diagnosis.",
+    "Keep the patient seated or lying down, calm, and do not give food or water.",
+    "If symptoms are described as having resolved, still treat as time-critical — transient symptoms (e.g., a TIA / 'mini-stroke') carry meaningful short-term risk of a full event."
+  ],
+  "caveats": [
+    "This entry covers two illustrative high-frequency conditions (stroke, heart attack) as an example of time-critical medical recognition; it is not an exhaustive medical-emergency protocol set.",
+    "Symptom presentation varies by individual; absence of a 'classic' sign does not rule out a medical emergency."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "B.E. F.A.S.T. — stroke warning signs",
+      "publisher": "American Stroke Association / American Heart Association",
+      "url": "https://www.stroke.org/en/about-stroke/stroke-symptoms",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "Warning Signs of a Heart Attack",
+      "publisher": "American Heart Association",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Sourced from AHA/American Stroke Association public guidance; not yet reviewed by a certified EMD instructor or the project's clinical advisor."
+}

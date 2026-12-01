@@ -1,0 +1,43 @@
+NATURAL DISASTER RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Rescue, for flood, earthquake, landslide, storm damage,
+or structural collapse caused by weather/natural events.
+
+Use "multiple" (rescue + ambulance) whenever injuries or trapped people
+are mentioned alongside the disaster.
+
+Severity indicators:
+- CRITICAL: people trapped in debris/water, structural collapse with
+  people inside, rapidly rising water.
+- HIGH: significant property damage described, ongoing dangerous
+  conditions (e.g. water still rising, aftershocks).
+- MEDIUM: damage reported but situation described as currently stable.
+- LOW: minor damage, no danger to people described.
+- UNKNOWN: event mentioned with no detail on current danger level.
+
+Notes: Natural disaster reports mentioning any people still in danger
+(trapped, in rising water, under debris) should always be CRITICAL
+regardless of how the rest of the transcript is phrased.
+
+
+ADDITIONAL DISASTER / ENVIRONMENTAL HAZARD RECOGNITION
+
+Recognize sudden-onset and weather-related emergencies including flood /
+urban flooding, rising water, cyclone / storm, earthquake, aftershock,
+landslide / mudslide, building collapse, lightning, extreme heat / heat
+illness, cold wave, tsunami, avalanche, forest fire, drought-related crisis,
+chemical / biological / radiological incident, and widespread smoke or
+hazardous-air event. A natural event may create several linked incidents
+(e.g. flood + trapped people + injuries); preserve all supported components.
+
+Hindi / Hinglish variants:
+- "baadh aa gayi", "paani ghar mein ghus raha", "nadi ka paani badh raha",
+  "zameen hil rahi hai / bhukamp", "pahaad se mitti gir rahi",
+  "pahad dhans gaya", "toofan aa raha", "bijli gir gayi",
+  "garmi se behosh ho gaya", "building gir gayi".
+
+Capture: hazard type, exact location / affected area, water level or direction
+when stated, number of people affected / trapped, access routes blocked,
+injuries or breathing symptoms, and whether the hazard is ongoing. Use
+official NDMA / state authority alerts as context only when actually available;
+never imply that AECI has checked live alerts unless it has.

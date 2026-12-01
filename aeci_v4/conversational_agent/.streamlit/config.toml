@@ -1,0 +1,8 @@
+# AECI v4: dark dispatcher theme (read by Streamlit when started from this folder)
+[theme]
+base = "dark"
+primaryColor = "#2f81f7"
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#161c24"
+textColor = "#e6edf3"
+font = "sans serif"

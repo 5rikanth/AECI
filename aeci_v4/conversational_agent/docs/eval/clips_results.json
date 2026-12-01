@@ -1,0 +1,237 @@
+{
+ "summary": {
+  "passed": "4/4",
+  "skipped_unverified": 3
+ },
+ "results": {
+  "gunshot_9mm_commons": {
+   "expected": [
+    "gunshot"
+   ],
+   "found": [
+    "gunshot"
+   ],
+   "pass": true,
+   "events": [
+    {
+     "group": "gunshot",
+     "conf": 0.383,
+     "detector": "panns",
+     "t": [
+      0.0,
+      1.74
+     ]
+    }
+   ],
+   "rejected": [],
+   "top": [
+    [
+     "Machine gun",
+     0.383
+    ],
+    [
+     "Gunshot, gunfire",
+     0.324
+    ],
+    [
+     "Bang",
+     0.198
+    ],
+    [
+     "Firecracker",
+     0.136
+    ],
+    [
+     "Fireworks",
+     0.085
+    ]
+   ]
+  },
+  "scream_c_commons": {
+   "expected": [
+    "unverified"
+   ],
+   "found": [],
+   "pass": null,
+   "events": [],
+   "rejected": [],
+   "top": [
+    [
+     "Music",
+     0.19
+    ],
+    [
+     "Animal",
+     0.138
+    ],
+    [
+     "Speech",
+     0.047
+    ],
+    [
+     "Goat",
+     0.035
+    ],
+    [
+     "Vehicle",
+     0.035
+    ]
+   ]
+  },
+  "scream_d_commons": {
+   "expected": [
+    "unverified"
+   ],
+   "found": [],
+   "pass": null,
+   "events": [],
+   "rejected": [],
+   "top": [
+    [
+     "Music",
+     0.162
+    ],
+    [
+     "Animal",
+     0.105
+    ],
+    [
+     "Speech",
+     0.056
+    ],
+    [
+     "Silence",
+     0.05
+    ],
+    [
+     "Vehicle",
+     0.033
+    ]
+   ]
+  },
+  "scream_e_commons": {
+   "expected": [
+    "unverified"
+   ],
+   "found": [],
+   "pass": null,
+   "events": [],
+   "rejected": [],
+   "top": [
+    [
+     "Music",
+     0.158
+    ],
+    [
+     "Silence",
+     0.072
+    ],
+    [
+     "Speech",
+     0.051
+    ],
+    [
+     "Vehicle",
+     0.034
+    ],
+    [
+     "Animal",
+     0.02
+    ]
+   ]
+  },
+  "bang_bang_bang_commons": {
+   "expected": [
+    "negative:spoken word"
+   ],
+   "found": [],
+   "pass": true,
+   "events": [],
+   "rejected": [],
+   "top": [
+    [
+     "Speech",
+     0.789
+    ],
+    [
+     "Speech synthesizer",
+     0.533
+    ],
+    [
+     "Narration, monologue",
+     0.142
+    ],
+    [
+     "Male speech, man speaking",
+     0.087
+    ],
+    [
+     "Music",
+     0.049
+    ]
+   ]
+  },
+  "crowd_shouting_wrestling_commons": {
+   "expected": [
+    "negative:crowd/speech context, no critical cue required"
+   ],
+   "found": [],
+   "pass": true,
+   "events": [],
+   "rejected": [],
+   "top": [
+    [
+     "Speech",
+     0.824
+    ],
+    [
+     "Run",
+     0.346
+    ],
+    [
+     "Outside, urban or manmade",
+     0.275
+    ],
+    [
+     "Crowd",
+     0.228
+    ],
+    [
+     "Vehicle",
+     0.217
+    ]
+   ]
+  },
+  "spoken_word_gunshot_commons": {
+   "expected": [
+    "negative:spoken word"
+   ],
+   "found": [],
+   "pass": true,
+   "events": [],
+   "rejected": [],
+   "top": [
+    [
+     "Speech",
+     0.894
+    ],
+    [
+     "Music",
+     0.103
+    ],
+    [
+     "Speech synthesizer",
+     0.1
+    ],
+    [
+     "Inside, small room",
+     0.074
+    ],
+    [
+     "Tick-tock",
+     0.048
+    ]
+   ]
+  }
+ }
+}

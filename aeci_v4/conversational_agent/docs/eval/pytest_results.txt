@@ -1,0 +1,6 @@
+..ss.................................................................... [ 66%]
+.....................................                                    [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_acoustic_real.py:48: no verified real shouting recording available (needs Freesound key: tools/fetch_test_audio.py --freesound)
+SKIPPED [1] tests\test_acoustic_real.py:58: no verified real scream recording available: the Commons 'Scream-c/d/e' clips are musical notes per PANNs and are excluded; supply clips or a Freesound key
+107 passed, 2 skipped in 249.76s (0:04:09)

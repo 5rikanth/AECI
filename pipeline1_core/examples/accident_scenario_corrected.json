@@ -1,0 +1,391 @@
+{
+  "emergency_type": "accident",
+  "severity": "high",
+  "location": "Silk Road राज़ों (as heard by ASR, unverified); Metro pillar 45; service road",
+  "people_involved": "Car driver; Front passenger; Small child in back seat",
+  "injuries": "Car driver: bleeding forehead",
+  "additional_information": "A car accident occurred. Possible entrapment: Front passenger (stated: \"front passenger का door jam हुआ है\"). Smoke reported; no flame seen; fire not confirmed (caller unsure) - hazard to be assessed by the dispatcher. | Service agent: FAKE service agent",
+  "affected_people": [
+    {
+      "id": "P1",
+      "role": "driver",
+      "description": "Car driver",
+      "age_group": null,
+      "evidence": "driver",
+      "evidence_verified": true,
+      "source_turn": 3,
+      "source_text": "मुझे कार में दो लोग दिख रहे हैं और driver conscious है लेकिन उससे forehead छिप ब्लीडिंग आ रहा है पर वो बात करके आ रहा है",
+      "is_caller": false,
+      "conditions": [
+        {
+          "condition": "conscious",
+          "evidence": "driver conscious",
+          "evidence_verified": true,
+          "attribution": "stated",
+          "source_turn": 3,
+          "source_text": "मुझे कार में दो लोग दिख रहे हैं और driver conscious है लेकिन उससे forehead छिप ब्लीडिंग आ रहा है पर वो बात करके आ रहा है",
+          "caller_words": "driver conscious"
+        },
+        {
+          "condition": "talking",
+          "evidence": "वो बात करके",
+          "evidence_verified": true,
+          "attribution": "stated",
+          "source_turn": 3,
+          "source_text": "मुझे कार में दो लोग दिख रहे हैं और driver conscious है लेकिन उससे forehead छिप ब्लीडिंग आ रहा है पर वो बात करके आ रहा है",
+          "caller_words": "वो बात करके",
+          "carried_from_earlier_turn": true
+        },
+        {
+          "condition": "bleeding forehead",
+          "evidence": "forehead छिप ब्लीडिंग",
+          "evidence_verified": true,
+          "attribution": "stated",
+          "source_turn": 3,
+          "source_text": "मुझे कार में दो लोग दिख रहे हैं और driver conscious है लेकिन उससे forehead छिप ब्लीडिंग आ रहा है पर वो बात करके आ रहा है",
+          "caller_words": "forehead छिप ब्लीडिंग",
+          "carried_from_earlier_turn": true
+        }
+      ],
+      "medical_condition": "reported",
+      "possibly_trapped": null,
+      "entrapment_status": "not_reported",
+      "identity_key": "driver"
+    },
+    {
+      "id": "P2",
+      "role": "front_passenger",
+      "description": "Front passenger",
+      "age_group": null,
+      "evidence": "front passenger",
+      "evidence_verified": true,
+      "source_turn": 5,
+      "source_text": "और front passenger का door jam हुआ है और वह बाहर नहीं निकल पा रहा है",
+      "is_caller": false,
+      "conditions": [],
+      "medical_condition": "unknown",
+      "possibly_trapped": {
+        "evidence": "front passenger का door jam हुआ है",
+        "evidence_verified": true
+      },
+      "entrapment_status": "reported",
+      "entrapment_source_turn": 5,
+      "entrapment_reason": "Door jammed",
+      "identity_key": "front_passenger"
+    },
+    {
+      "id": "P3",
+      "role": "rear_passenger",
+      "description": "Small child in back seat",
+      "age_group": "child",
+      "evidence": "backseat में एक छोटा बच्चा",
+      "evidence_verified": true,
+      "source_turn": 6,
+      "source_text": "एक minute मुझे backseat में एक छोटा बच्चा भी दिख रहा है पहले मैंने नोटिस नहीं किया total car में तीन लोग है",
+      "is_caller": false,
+      "conditions": [],
+      "medical_condition": "unknown",
+      "possibly_trapped": null,
+      "entrapment_status": "unknown",
+      "identity_key": "rear_passenger"
+    }
+  ],
+  "vehicle_details": [
+    {
+      "type": "delivery van",
+      "category": "van",
+      "evidence": "delivery वाना",
+      "evidence_verified": true,
+      "source_turn": 1,
+      "asr_uncertain": true,
+      "raw_text": "delivery वाना"
+    },
+    {
+      "type": "car",
+      "category": "car",
+      "evidence": "मैं Silk Road राज़ों के पास हूँ और यहाँ पे एक delivery वाना और एक car का accident हुआ है",
+      "evidence_verified": true,
+      "source_turn": 1,
+      "asr_uncertain": false,
+      "origin": "caller_words",
+      "occupant_count": 3
+    }
+  ],
+  "occupant_count": {
+    "count": 3,
+    "evidence": [
+      {
+        "turn": 3,
+        "text": "मुझे कार में दो लोग दिख रहे हैं और driver conscious है लेकिन उससे forehead छिप ब्लीडिंग आ रहा है पर वो बात करके आ रहा है",
+        "stated": 2,
+        "total": false
+      },
+      {
+        "turn": 6,
+        "text": "एक minute मुझे backseat में एक छोटा बच्चा भी दिख रहा है पहले मैंने नोटिस नहीं किया total car में तीन लोग है",
+        "stated": 3,
+        "total": true
+      }
+    ],
+    "vehicle": "car"
+  },
+  "required_services": [
+    {
+      "service": "rescue",
+      "reason": "trapped",
+      "evidence": "बाहर नहीं निकल पा रहा है",
+      "evidence_verified": true,
+      "source_turn": 5
+    },
+    {
+      "service": "ambulance",
+      "reason": "Car driver: bleeding forehead",
+      "evidence": "forehead छिप ब्लीडिंग",
+      "evidence_verified": true,
+      "source_turn": 3,
+      "carried_from_earlier_turn": true
+    }
+  ],
+  "recommended_service": "multiple",
+  "recommended_services": [
+    "rescue",
+    "ambulance"
+  ],
+  "adapter_label": "multiple",
+  "service_scores": {
+    "ambulance": 0.9435,
+    "police": 0.0002,
+    "fire_brigade": 0.0024,
+    "rescue": 0.0014,
+    "multiple": 0.0524,
+    "unknown": 0.0001
+  },
+  "adapter_agreement": {
+    "status": "ok",
+    "consistent": false,
+    "label": "multiple",
+    "label_score": 0.0524,
+    "top_by_score": "ambulance",
+    "top_score": 0.9435,
+    "note": "Adapter label 'multiple' (score 0.052) disagrees with its own per-label scores (highest: 'ambulance' 0.94). The label is greedy generation, the scores are renormalised log-probabilities; neither is a calibrated probability. Services below come from caller-grounded evidence; the dispatcher decides."
+  },
+  "multiple_unresolved": false,
+  "service_notes": [
+    "Adapter label 'multiple' (score 0.052) disagrees with its own per-label scores (highest: 'ambulance' 0.94). The label is greedy generation, the scores are renormalised log-probabilities; neither is a calibrated probability. Services below come from caller-grounded evidence; the dispatcher decides."
+  ],
+  "assessment_prompts": [
+    {
+      "type": "rescue_assessment",
+      "source_turn": 5,
+      "evidence": "front passenger का door jam हुआ है",
+      "text": "Front passenger reported unable to get out (door jammed). Dispatcher to assess whether rescue / extrication support is needed."
+    },
+    {
+      "type": "hazard_assessment",
+      "evidence": "barnett से white smoke का रहा है लेकिन मुझे कोई flame नहीं दिख रही है fire गाड़ी यह है या नहीं मुझे नहीं पता है",
+      "source_turn": 8,
+      "text": "Smoke reported without confirmed flame/fire (caller unsure). Dispatcher to assess whether a fire hazard exists and whether fire-service support is needed."
+    }
+  ],
+  "hazard_status": {
+    "fire_status": "uncertain",
+    "smoke": true,
+    "flame_observed": false,
+    "evidence": "barnett से white smoke का रहा है लेकिन मुझे कोई flame नहीं दिख रही है fire गाड़ी यह है या नहीं मुझे नहीं पता है",
+    "source_turn": 8,
+    "summary": "Smoke reported; no flame seen; fire not confirmed (caller unsure) - hazard to be assessed by the dispatcher.",
+    "setting": "vehicle"
+  },
+  "unverified_claims": [
+    {
+      "scope": "two passengers in the car",
+      "claim": "injured",
+      "reason": "stated for a head-count group, not an identified person"
+    },
+    {
+      "scope": "one passenger",
+      "claim": "unconscious",
+      "evidence": "Kya kisi ko chot lagi hai",
+      "reason": "wording not found in any caller turn"
+    },
+    {
+      "scope": "service",
+      "service": "ambulance",
+      "evidence": "बेहोश पड़ा है",
+      "reason": "wording not found in any caller turn"
+    },
+    {
+      "scope": "service",
+      "service": "fire_brigade",
+      "evidence": "white smoke का रहा है",
+      "reason": "evidence does not state a confirmed fire (vehicle smoke / unconfirmed fire is a hazard to assess)"
+    },
+    {
+      "scope": "additional_information",
+      "claim": "Two passengers and a small child were injured.",
+      "reason": "mentions injured which no caller statement supports"
+    }
+  ],
+  "location_details": {
+    "incident_location": {
+      "components": [
+        {
+          "type": "named_place",
+          "value": "Silk Road राज़ों",
+          "label": "Silk Road राज़ों",
+          "raw_text": "Silk Road राज़ों",
+          "raw_context": "मैं Silk Road राज़ों के पास हूँ और यह",
+          "relation": "near",
+          "asr_uncertain": true,
+          "confidence": "medium",
+          "source_turn": 1,
+          "source_text": "मैं Silk Road राज़ों के पास हूँ और यहाँ पे एक delivery वाना और एक car का accident हुआ है",
+          "status": "current"
+        },
+        {
+          "type": "metro_pillar",
+          "value": "45",
+          "label": "Metro pillar 45",
+          "raw_text": "metro pillar number 45",
+          "raw_context": "सिर्फ बुधवार रात 10:00 metro pillar number 45 के ऑफोस से service road",
+          "relation": null,
+          "asr_uncertain": false,
+          "confidence": "high",
+          "source_turn": 10,
+          "source_text": "मैं सिर्फ बुधवार रात 10:00 metro pillar number 45 के ऑफोस से service road पर करखड़ा हूँ",
+          "status": "current"
+        },
+        {
+          "type": "service_road",
+          "value": null,
+          "label": "service road",
+          "raw_text": "service road",
+          "raw_context": "ar number 45 के ऑफोस से service road पर करखड़ा हूँ",
+          "relation": null,
+          "asr_uncertain": false,
+          "confidence": "high",
+          "source_turn": 10,
+          "source_text": "मैं सिर्फ बुधवार रात 10:00 metro pillar number 45 के ऑफोस से service road पर करखड़ा हूँ",
+          "status": "current"
+        }
+      ],
+      "summary": "Silk Road राज़ों (as heard by ASR, unverified); Metro pillar 45; service road",
+      "uncertain_components": [
+        "Silk Road राज़ों"
+      ]
+    },
+    "caller_position": {
+      "relation": "at_incident",
+      "evidence": "मैं Silk Road राज़ों के पास हूँ और यहाँ पे एक delivery वाना और एक car का accident हुआ है",
+      "source_turn": 1
+    },
+    "note": "Components are quoted from caller turns; ASR-heard proper nouns are preserved verbatim, never corrected."
+  },
+  "implicit_help": {
+    "status": "ok",
+    "implicit_help_score": 0,
+    "level": "none",
+    "contextual": false,
+    "signals": [],
+    "evidence": [],
+    "direct_help_cue": false,
+    "direct_cues": [],
+    "suppressed": [],
+    "stage2": {
+      "status": "skipped",
+      "reason": "ordinary incident report: caller openly describes the scene"
+    },
+    "ordinary_incident_report": true,
+    "turns_analyzed": 6,
+    "note": "Evidence-strength score from hand-set rule weights (1 - prod(1 - w)). Not a probability, not calibrated."
+  },
+  "implicit_cues": [],
+  "protocol_matches": [
+    {
+      "protocol_id": "ACC-GEN-01",
+      "title": "General Accident Report and Victim Detail Capture",
+      "category": "accident",
+      "priority": "high",
+      "match_type": "category+keyword",
+      "match_strength": 1.0,
+      "matched_keywords": [
+        "accident"
+      ],
+      "summary": "Identify that an accident occurred, preserve victim and hazard details, and avoid downgrading a short report to unknown merely because injuries are not yet described.",
+      "dispatcher_actions": [
+        "Preserve the exact location, incident type, victim details and ambulance need for the dispatcher.",
+        "Add other services only when the transcript supports another hazard or operational need.",
+        "Keep unknown injury details unknown; do not invent injuries or victim counts."
+      ],
+      "n_sources": 2,
+      "verification_status": "Recognition and data-capture scope is grounded in MoRTH 2025 road-accident guidance and MHA ERSS-112 framework. Not validated as a licensed dispatch protocol.",
+      "file": "general_accident.json"
+    },
+    {
+      "protocol_id": "RES-01",
+      "title": "Trapped Person, Entrapment and Technical Rescue",
+      "category": "rescue",
+      "priority": "high",
+      "match_type": "context",
+      "match_strength": 0.9,
+      "matched_keywords": [
+        "trapped (caller-stated)"
+      ],
+      "summary": "Identify when a person cannot self-exit due to lift failure, vehicle entrapment, debris, collapse, machinery, flood water or a confined space.",
+      "dispatcher_actions": [
+        "Preserve the rescue location and the exact entrapment mechanism.",
+        "Add ambulance or fire response when symptoms or hazards are stated and supported by local dispatch rules.",
+        "Do not ask the caller to enter unstable structures, operate machinery or attempt an unsafe self-rescue."
+      ],
+      "n_sources": 3,
+      "verification_status": "High-level rescue classification grounded in Government of India NDRF Civil Defence rescue services and NDMA disaster response framework. Local rescue dispatch policy not verified.",
+      "file": "trapped_person_or_technical_rescue.json",
+      "context_note": "caller states a person cannot get out; rescue/extrication protocol, not fire"
+    }
+  ],
+  "crcs": {
+    "score": 45.9,
+    "rows": [
+      [
+        "text",
+        87.0
+      ],
+      [
+        "acoustic",
+        null
+      ],
+      [
+        "conversation",
+        0.0
+      ],
+      [
+        "implicit_help",
+        0.0
+      ],
+      [
+        "asr",
+        null
+      ],
+      [
+        "protocol",
+        75.0
+      ]
+    ],
+    "implicit_help_reconciliation": {
+      "crcs_component_score": 0.0,
+      "crcs_component_basis": [],
+      "detector_score": 0,
+      "detector_level": "none",
+      "detector_signals": [],
+      "detector_stage2": "skipped",
+      "ordinary_incident_report": true,
+      "explanation": "No implicit-help evidence in either: CRCS component 0 and detector 0.",
+      "not_a_probability": true
+    }
+  },
+  "protocol_ids": [
+    "ACC-GEN-01",
+    "RES-01"
+  ],
+  "_provenance": "Produced by tests/ + IncidentSession with SCRIPTED model outputs (the fabricated extraction from the failing GUI run and the adapter label 'multiple' with its real scores). Real Qwen/LoRA/PANNs were NOT run. Shows the grounded post-processing result."
+}

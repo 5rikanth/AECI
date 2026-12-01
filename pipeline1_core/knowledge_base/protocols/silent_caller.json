@@ -1,0 +1,91 @@
+{
+  "category": "silent_caller",
+  "subtype": "silent_or_ambiguous_call",
+  "protocol_id": "SIL-01",
+  "title": "Silent, Whispered, or Indirect Emergency Call",
+  "summary": "A caller who cannot speak freely is not necessarily a hoax or misdial. Filter genuine emergencies from accidental calls by listening for non-verbal signals and shifting to yes/no questioning, rather than disconnecting on silence.",
+  "trigger_keywords": [
+    "act normal",
+    "background noise only",
+    "breathing only",
+    "can't speak freely",
+    "can't talk freely",
+    "hangs up",
+    "indirect request",
+    "no response",
+    "normal conversation",
+    "restricted response",
+    "silence",
+    "someone is listening",
+    "someone is watching",
+    "stay on the line",
+    "tapping",
+    "whisper",
+    "won't answer",
+    "won't answer dispatcher",
+    "yes or no answers"
+  ],
+  "known_reference_system": {
+    "name": "UK 999 'Silent Solution'",
+    "description": "A documented model for handling silent emergency calls: the caller hears an automated message asking them to press a specific key combination (in the UK, '55') if they need help; the call-taker listens for background noise, coughs, or key presses during a defined window; if any such signal is detected the call is transferred to a live handler; if nothing is detected within the window, the call is terminated. The system exists specifically to help people who are in danger but cannot speak, while filtering out accidental pocket-dials.",
+    "caller_guidance": "If the caller can make any sound safely — whisper, cough, tap keys — they are encouraged to do so; explicit key-press prompts (like 'press 55') are used as a fallback confirmation signal.",
+    "known_limitation": "A tap/key-press signal alone typically does not reveal the caller's location; location must come from other channel data (network/GPS) or from information the caller manages to convey.",
+    "source_ref": "S1"
+  },
+  "conversation_analysis_basis": {
+    "finding": "Genuine requests for help from callers who cannot speak openly (e.g., an abuser is present) are often conveyed through seemingly ordinary or unrelated turns of talk, whispering, audible breathing, or key presses rather than an explicit request.",
+    "call_taker_response_pattern": "Skilled call-takers shift to yes/no interrogatives that the caller can answer safely with a single word or sound (e.g., asking if the caller is able to talk freely), rather than continuing to ask open questions.",
+    "source_ref": "S2",
+    "contextual_patterns": [
+      "Dispatcher asks a safety / emergency-intake question and the caller repeatedly redirects into apparently ordinary social talk instead of answering.",
+      "Caller addresses a named third party, asks them to come to a location, or conveys location as if speaking to that person while the dispatcher is asking for emergency details.",
+      "Caller gives minimal yes/no answers to safety questions, requests that the other person stay on the line, or indicates that someone may hear the call.",
+      "A single casual sentence, food order, silence, hesitation, accent, emotion or ordinary friend conversation is not sufficient on its own; combine multiple cues and retain uncertainty."
+    ]
+  },
+  "dispatcher_actions": [
+    "Do not disconnect immediately on silence — actively listen for breathing, background sound, taps, or partial words before deciding the call is accidental.",
+    "Switch to closed yes/no questions the caller can answer non-verbally (tap once for yes, twice for no; or say only 'yes'/'no').",
+    "If a landline, note that accidental silent calls are less common and background noise alone can be enough to justify keeping the call open or escalating.",
+    "Keep the line open as long as any ambiguous signal continues; treat prolonged unexplained silence combined with an open line as a risk signal rather than terminating by default.",
+    "Cross-reference any available caller ID / location data channel rather than relying on the caller to state their location.",
+    "When the caller repeatedly redirects a dispatcher question into an apparent conversation with another person, record the exact caller and dispatcher turns and seek a safe, neutral clarification only if appropriate.",
+    "Do not treat an ordinary social conversation or one coded-sounding phrase as proof of danger; keep the result as contextual evidence for a human dispatcher."
+  ],
+  "caveats": [
+    "This entry describes the UK Silent Solution system as a documented reference model, not a system currently deployed in India; AECI's own silent-caller handling should be designed against whichever protocol the deploying agency (e.g., ERSS-112 state PSAP) actually uses.",
+    "The underlying conversation-analysis research (Stokoe & Richardson) is qualitative, UK-English, and police-context; it establishes that such cues exist and are humanly interpretable, not that they can be reliably detected automatically or how often they occur in Indian emergency calls — this is one of the literature gaps AECI's own objectives are designed to address, not a solved problem this KB entry can claim to close."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Silent Solution — 999 and 55",
+      "publisher": "Thames Valley Police",
+      "url": "https://www.thamesvalley.police.uk/silentsolution",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S1b",
+      "title": "How to make a silent 999 call",
+      "publisher": "Metropolitan Police",
+      "url": "https://www.met.police.uk/contact/how-to-make-a-silent-999-call/",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S1c",
+      "title": "The Silent Solution — national campaign guidance",
+      "publisher": "Independent Office for Police Conduct (IOPC)",
+      "url": "https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "Asking for help without asking for help: How victims request and police offer assistance in cases of domestic violence when perpetrators are potentially co-present",
+      "publisher": "Stokoe & Richardson, Discourse Studies, vol. 25, no. 3, 2023 (already cited in the AECI literature survey, Paper 7)",
+      "url": "https://doi.org/10.1177/14614456231157293",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Silent Solution mechanics sourced directly from UK police force pages; academic basis matches the paper already cited in the AECI deck's own literature review. Not yet reviewed against ERSS-112's actual silent-call handling procedure, which was not publicly documented in this search and should be obtained directly from the state PSAP/C-DAC if available. This expansion adds testable contextual patterns for dispatcher-question evasion and apparent third-party conversation; they remain hypotheses for evaluation, not validated automatic indicators."
+}

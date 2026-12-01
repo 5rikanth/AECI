@@ -1,0 +1,66 @@
+{
+  "category": "violence",
+  "subtype": "personal_safety_following_stalking_or_threat",
+  "protocol_id": "VIO-PS-01",
+  "title": "Personal Safety, Following, Stalking and Threats",
+  "summary": "Recognize active following, stalking, threats, coercion or unwanted monitoring while distinguishing direct disclosures from uncertain conversational evidence.",
+  "trigger_keywords": [
+    "being followed",
+    "following me",
+    "stalking",
+    "someone is watching me",
+    "threatening me",
+    "trying to grab me",
+    "won't let me leave",
+    "waiting outside my house",
+    "following my vehicle",
+    "harassment",
+    "threat"
+  ],
+  "recognition_criteria": [
+    "The caller explicitly reports being followed, watched, threatened, harassed or prevented from leaving.",
+    "A caller may instead give indirect location / social-conversation cues after a dispatcher safety question; treat this as possible contextual evidence, not proof.",
+    "A normal casual conversation or food order alone does not establish a threat."
+  ],
+  "core_call_data": [
+    "Exact location and whether the conduct is happening now",
+    "Whether the other person is physically nearby, if stated",
+    "What the person is doing, exact threat words and any weapon explicitly reported",
+    "Whether the caller can speak safely",
+    "Any injury or medical symptom, linked to the affected person"
+  ],
+  "dispatcher_actions": [
+    "Keep questions neutral and avoid prompting a caller to confront or accuse another person.",
+    "If the caller may be monitored, consider whether a question could increase risk; follow approved local PSAP guidance.",
+    "Keep direct caller statements separate from model-inferred or contextual signals."
+  ],
+  "caveats": [
+    "This is a decision-support recognition aid, not a legal finding of stalking, harassment or assault.",
+    "Human dispatcher assessment is required; US/UK research does not establish validated performance for Hindi/Hinglish Indian calls."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Asking for help without asking for help: covert requests in domestic-violence calls",
+      "publisher": "Stokoe & Richardson, Discourse Studies (2023)",
+      "url": "https://doi.org/10.1177/14614456231157293",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S2",
+      "title": "Silent Solution — 999 and 55",
+      "publisher": "Thames Valley Police",
+      "url": "https://www.thamesvalley.police.uk/silentsolution",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Contextual basis uses the cited 2023 conversation-analysis study and published silent-call reference guidance. No claim of validated automated detection or legal classification."
+}

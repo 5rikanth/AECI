@@ -1,0 +1,91 @@
+{
+  "category": "violence",
+  "subtype": "violence_emergency",
+  "protocol_id": "VIO-DV-01",
+  "title": "Domestic Violence / Active Violence Call Handling",
+  "summary": "Prioritize caller and victim safety over evidence-gathering, treat every domestic call as carrying weapon risk until confirmed otherwise, and switch to indirect questioning if the caller cannot speak freely.",
+  "trigger_keywords": [
+    "he's hitting me", "domestic", "husband", "partner", "fighting",
+    "help me", "he's here", "abuse", "hurt me", "threatening"
+  ],
+  "core_principles": [
+    {
+      "principle": "Weapons are presumed possible in any domestic disturbance call unless ruled out.",
+      "source_ref": "S1"
+    },
+    {
+      "principle": "The call-taker must never ask whether the victim wants to 'press charges' or otherwise place the responsibility for police action on the victim during the initial call.",
+      "source_ref": "S2"
+    },
+    {
+      "principle": "Domestic violence has no fixed profile — it occurs across all social, ethnic, and economic groups, and most calls are not the first incident even when the caller frames it that way.",
+      "source_ref": "S1"
+    },
+    {
+      "principle": "Victims may stay in an abusive situation for reasons including economic dependence, children, fear of reprisal, emotional dependence, shame, social isolation, or lack of knowledge of available help — this is not evidence the call is not genuine.",
+      "source_ref": "S3"
+    }
+  ],
+  "key_questions": [
+    "Is the suspect present now, or has the suspect left the scene?",
+    "Are weapons involved or mentioned — type and location if known?",
+    "If the suspect has left: description, direction of travel, and mode of transport.",
+    "Are children or other vulnerable people present?",
+    "Is the caller, or anyone else on scene, injured?",
+    "What is the relationship between the parties?"
+  ],
+  "unsafe_to_speak_handling": {
+    "trigger": "Caller indicates, directly or through hesitation/whispering/coded language, that the abuser is present and the caller cannot speak openly.",
+    "instruction": "Shift immediately to closed yes/no questions the caller can answer with a single word, a tap, or a cough (e.g., 'Are you safe to keep talking — say yes or no', 'Is the person still in the room, yes or no'). Do not ask the caller to repeat sensitive details aloud. Keep the caller on the line if they are willing, and treat continued silence as a reason to escalate rather than disconnect.",
+    "source_ref": "S4"
+  },
+  "dispatcher_actions": [
+    "Give the responding officers all available information before they arrive, in order of importance: weapons, suspect location/description, children present, injuries.",
+    "Assign backup/priority dispatch to domestic calls at the same level as any other in-progress emergency.",
+    "If it is safe for the caller to act: advise separating from the suspect, locking doors and windows, and not letting the suspect back in.",
+    "Avoid leading or judgmental questions; maintain a calm, non-blaming tone throughout."
+  ],
+  "caveats": [
+    "This entry reflects general dispatch-training consensus drawn from US domestic-violence protocols; exact question phrasing and escalation thresholds should be validated against local law, police procedure, and the project's ethics/safety advisor before any deployment.",
+    "AECI's role here is limited to surfacing risk cues and evidence for the human dispatcher — it does not itself determine whether abuse occurred (see AECI's 'risk cues, not diagnoses' design principle)."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Method and system for the police response dispatch protocol of an emergency dispatch system (domestic violence axioms)",
+      "publisher": "US Patent / EMD system documentation",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7436937",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "Domestic Violence Protocol for Law Enforcement (2014)",
+      "publisher": "Alliance for HOPE International",
+      "url": "https://www.allianceforhope.org/file-downloads/301",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S3",
+      "title": "Domestic Incidents Hit Close to Home (PPDS Protocol 114, victim-stay reasons)",
+      "publisher": "International Academies of Emergency Dispatch (IAED) Journal",
+      "url": "https://www.iaedjournal.org/domestic-incidents-hit-close-to-home",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S4",
+      "title": "New Orleans Blueprint for Safety — 911 (Protocol 1, Card 2: Unsafe for Caller to Speak Freely)",
+      "publisher": "The Duluth Model / New Orleans Blueprint for Safety",
+      "url": "https://www.theduluthmodel.org/wp-content/uploads/2017/03/3-Duluth-911-Chapter-2.pdf",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S5",
+      "title": "Handling a Domestic Violence Call",
+      "publisher": "New Jersey Division of Criminal Justice",
+      "url": "https://www.nj.gov/lps/dcj/njpdresources/dom-violence/dv-dispatcher-stud.pdf",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Sourced from US law-enforcement and dispatch-training protocols; not yet reviewed against Indian legal procedure or the project's ethics/domain advisor. Flagged as the highest-sensitivity category in the knowledge base."
+}

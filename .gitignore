@@ -47,3 +47,19 @@ benchmark/results/
 # OS
 .DS_Store
 Thumbs.db
+
+# AECI v4: trained weights, run data and logs (not tracked)
+models/
+**/models/
+*.safetensors
+*.bin
+*.gguf
+**/sessions/
+**/logs/
+**/recordings/
+pipeline2/work/**/cache/
+pipeline2/test_clips/
+pipeline2/test_sweep/
+**/local.yaml
+*.m4a
+*.tgz

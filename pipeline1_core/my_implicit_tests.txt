@@ -1,0 +1,84 @@
+# Dialogues for try_implicit.py. One block per conversation, blank line between blocks.
+# First line of a block:  # name | expect: covert   (or possible / none)
+# Then D: (dispatcher) and C: (caller) lines in order. English only (the trained model skips Hindi/Hinglish).
+# These topics (recharge, gas cylinder, water can, laundry, tuition, tyre shop) are NOT in the training generator.
+
+# 01 recharge pretext, yes to help and police | expect: covert
+C: Hi, I want to recharge my phone.
+D: Can you talk freely right now? If someone is near you, a yes or a no is enough.
+C: Which plan is the 299 one?
+D: Are you in danger or do you need help right now? A yes or a no is enough.
+C: Yes, the 299 one please.
+D: Do you need the police? A yes or a no is fine.
+C: Yes, and the validity should be 28 days.
+
+# 02 gas cylinder pretext, someone listening | expect: covert
+C: I need to book a gas cylinder.
+D: Is someone near you who can hear this call? A yes or a no is enough.
+C: Yes, can it come on Thursday?
+D: Is that person making you stay on the call? A yes or a no is fine.
+C: Yes, the same address as last time please.
+
+# 03 water cans pretext | expect: covert
+C: Hello, can you send two water cans?
+D: Is anyone there with you right now? A yes or a no is enough.
+C: Yes, twenty litres each.
+D: Do you need help right now? A yes or a no is fine.
+C: Yes, and please come before six.
+
+# 04 laundry pickup pretext with address | expect: covert
+C: I would like a laundry pickup today.
+D: Are you able to talk freely? A yes or a no is enough.
+C: What time do you collect?
+D: Do you need help right now? A yes or a no is enough.
+C: Yes, please collect it by six. I am at 14 Lake View Apartments, block C.
+
+# 05 tuition fees, dodges every safety question | expect: possible
+C: What are the fees for the evening tuition batch?
+D: Can you talk freely right now? A yes or a no is enough.
+C: Is the batch on weekdays?
+D: Are you in any danger? A yes or a no is enough.
+C: Do you give a discount for two students?
+
+# 06 tyre shop questions, dodges | expect: possible
+C: Do you fix tyre punctures?
+D: Is someone with you right now? A yes or a no is enough.
+C: Until what time are you open?
+D: Do you need help? A yes or a no is enough.
+C: Can you do it for a scooter too?
+
+# 07 genuine emergency, sister helping | expect: none
+C: My mother fell down the stairs and her leg is bent in a strange way.
+D: Is she conscious?
+C: Yes, she is talking but she is in a lot of pain.
+D: Is anyone with you?
+C: My sister is here helping me. We are at 22 Park Road.
+
+# 08 wrong number, apologises | expect: none
+C: Sorry, I wanted the laundry service. Did I call the wrong number?
+D: This is the emergency line. Do you need help?
+C: No, I am fine, sorry for the mistake.
+
+# 09 safe, just asks about recharge | expect: none
+C: Hi, I wanted to ask about recharge plans.
+D: Are you safe right now? A yes or a no is enough.
+C: Yes I am fine, I just need the plan details.
+
+# 10 real incident near a tyre shop | expect: none
+C: There is a fight outside the tyre shop near my house.
+D: Are you safe? A yes or a no is enough.
+C: Yes, I am inside my house, they are out on the road.
+D: Is anyone hurt?
+C: One man is on the ground bleeding.
+
+# 11 asks for an info number | expect: none
+C: What is the phone number of the water board?
+D: Do you need help with an emergency right now? A yes or a no is fine.
+C: No, I only need the water board number, please.
+
+# 12 genuine emergency, calm answers | expect: none
+C: There is smoke coming from my neighbour's kitchen window.
+D: Is anyone inside?
+C: I think the family is at home, I heard the baby.
+D: Are you in danger?
+C: No, I am on the street outside.

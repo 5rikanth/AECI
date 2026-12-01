@@ -1,0 +1,42 @@
+UNKNOWN / OTHER RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+This category is for transcripts that are genuinely too vague, garbled,
+or incomplete to confidently assign to any specific category above — not
+a default fallback for anything merely unfamiliar. Check each specific
+category's protocol first; only use unknown_other if none plausibly fit.
+
+Primary service: unknown, unless the transcript gives enough to infer one
+(in which case reconsider the category first — a service can usually be
+inferred once the actual category is correctly identified).
+
+Severity: usually "unknown", since by definition there isn't enough
+information to assess urgency confidently.
+
+Notes: A short or partial transcript is not automatically unknown_other —
+e.g. "accident hua hai" (no further detail) is still clearly an accident
+report and belongs in accident.txt's protocol, just with UNKNOWN severity
+and a precautionary ambulance recommendation, not unknown_other. Reserve
+this category for transcripts where the TYPE of emergency itself isn't
+determinable, not merely where details are sparse.
+
+
+ADDITIONAL UNCERTAINTY / DISAMBIGUATION RULES
+
+Use unknown_other when the emergency type genuinely cannot be inferred from
+the available transcript, not merely because it is short, code-switched, or
+contains spelling / ASR errors. Preserve known facts (location, people,
+object, action, hazard, timing) even when the type is unknown.
+
+Examples:
+- "kuch hua hai" with no further context -> unknown / seek clarification.
+- "do gaadi takra gayi" -> accident even if injuries are unknown.
+- "papa ko saans nahi aa rahi" -> medical_emergency even if location is absent.
+- "ghar mein aag lag gayi" -> fire even if no one is reported injured.
+- "mera bachcha nahi mil raha" -> missing_person even if last-seen time is absent.
+- "main baat nahi kar sakta, woh paas mein hai" -> possible restricted / covert
+  communication; do not invent the underlying event type.
+
+Never fill missing details with likely-sounding explanations. Do not turn an
+unknown emergency into ambulance / police / fire solely to avoid returning
+unknown; route only what the caller's evidence supports and request human
+clarification.

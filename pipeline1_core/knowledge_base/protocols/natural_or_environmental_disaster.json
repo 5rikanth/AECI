@@ -1,0 +1,74 @@
+{
+  "category": "disaster",
+  "subtype": "natural_or_environmental_disaster",
+  "protocol_id": "DIS-01",
+  "title": "Natural Disaster and Multi-Hazard Incident Recognition",
+  "summary": "Recognize flood, urban flooding, cyclone, earthquake, landslide, lightning, heat, cold, tsunami, avalanche, fire and chemical/biological/radiological hazards while preserving compound incidents.",
+  "trigger_keywords": [
+    "flood",
+    "urban flood",
+    "water rising",
+    "earthquake",
+    "aftershock",
+    "landslide",
+    "mudslide",
+    "cyclone",
+    "storm surge",
+    "tsunami",
+    "avalanche",
+    "heat wave",
+    "heatstroke",
+    "lightning strike",
+    "forest fire",
+    "chemical emergency",
+    "radiological emergency",
+    "building collapse",
+    "drought"
+  ],
+  "recognition_criteria": [
+    "The caller describes an active natural or environmental hazard affecting people or access to safety.",
+    "Multiple hazard types may co-occur; preserve each explicitly stated hazard.",
+    "A disaster may create secondary medical, fire, police or rescue needs."
+  ],
+  "core_call_data": [
+    "Hazard type and whether it is ongoing",
+    "Exact location / affected area and nearest landmark",
+    "Number of people affected, trapped or injured, if known",
+    "Water level / direction, structural condition or blocked access when stated",
+    "Medical symptoms and secondary hazards, each linked to the affected person"
+  ],
+  "dispatcher_actions": [
+    "Use official NDMA / State Disaster Management Authority information only when available from an actual connected source.",
+    "Retain the caller location and hazards for the relevant State / District Emergency Operations Centre or local dispatcher workflow.",
+    "Do not claim AECI has checked live alerts when it has not; do not generate unverified evacuation instructions."
+  ],
+  "caveats": [
+    "NDMA SACHET is an official multi-hazard alert platform; this static knowledge entry does not receive live alerts.",
+    "State disaster response and evacuation instructions are location-specific."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "SACHET National Disaster Alert Portal — About and Multi-Hazard Alerts",
+      "publisher": "National Disaster Management Authority, Government of India",
+      "url": "https://sachet.ndma.gov.in/About",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S2",
+      "title": "Extension of ERSS for Disaster Emergencies",
+      "publisher": "National Disaster Management Division, Ministry of Home Affairs",
+      "url": "https://www.ndmindia.mha.gov.in/ndmi/programs",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Hazard types and Indian disaster-response context are grounded in NDMA SACHET and MHA/NDMI ERSS disaster-emergency materials. Not a local disaster-management SOP."
+}

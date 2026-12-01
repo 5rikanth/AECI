@@ -1,0 +1,940 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.21, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Srikanth\anaconda3\envs\indicconformer\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Final_year_project\claude_finetune\aeci_fixed
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1, platformdirs-4.12.3
+collecting ... collected 277 items
+
+tests/test_acoustic.py::test_vad_finds_speech PASSED                     [  0%]
+tests/test_acoustic.py::test_vad_long_pause_located PASSED               [  0%]
+tests/test_acoustic.py::test_vad_silence_and_noise_have_no_speech PASSED [  1%]
+tests/test_acoustic.py::test_whisper_level_flagged PASSED                [  1%]
+tests/test_acoustic.py::test_normal_level_not_flagged_even_with_pauses PASSED [  1%]
+tests/test_acoustic.py::test_noise_only_gets_no_invented_speech_level PASSED [  2%]
+tests/test_acoustic.py::test_speech_level_jump PASSED                    [  2%]
+tests/test_acoustic.py::test_windows_cover_whole_signal PASSED           [  2%]
+tests/test_acoustic.py::test_real_cnn14_architecture_runs_windowed PASSED [  3%]
+tests/test_acoustic.py::test_background_event_under_speech_detected_with_oracle PASSED [  3%]
+tests/test_acoustic.py::test_no_events_when_model_hears_nothing PASSED   [  3%]
+tests/test_acoustic.py::test_threshold_respects_label_onsets PASSED      [  4%]
+tests/test_acoustic.py::test_event_timestamps_within_one_hop[9.0-9.6] PASSED [  4%]
+tests/test_acoustic.py::test_event_timestamps_within_one_hop[2.0-7.0] PASSED [  5%]
+tests/test_acoustic.py::test_event_timestamps_within_one_hop[12.0-16.0] PASSED [  5%]
+tests/test_acoustic.py::test_event_timestamps_within_one_hop[0.0-0.3] PASSED [  5%]
+tests/test_acoustic.py::test_event_timestamps_within_one_hop[15.0-17.3] PASSED [  6%]
+tests/test_acoustic.py::test_hysteresis_and_merge_units PASSED           [  6%]
+tests/test_acoustic.py::test_persistent_vs_episodic_and_grouping PASSED  [  6%]
+tests/test_acoustic.py::test_missing_checkpoint_is_unavailable_not_zero PASSED [  7%]
+tests/test_acoustic.py::test_truncated_checkpoint_detected PASSED        [  7%]
+tests/test_acoustic.py::test_model_crash_is_error_not_silence PASSED     [  7%]
+tests/test_acoustic.py::test_empty_labels_csv_repaired PASSED            [  8%]
+tests/test_acoustic.py::test_sed_method_mechanics_real_architecture[sed] PASSED [  8%]
+tests/test_acoustic.py::test_sed_method_mechanics_real_architecture[both] PASSED [  9%]
+tests/test_audio_io.py::test_list_audio_devices_structure PASSED         [  9%]
+tests/test_audio_io.py::test_missing_portaudio_is_reported PASSED        [  9%]
+tests/test_audio_io.py::test_bad_device_index_gives_diagnostic PASSED    [ 10%]
+tests/test_audio_io.py::test_record_through_virtual_mic[sounddevice] SKIPPED [ 10%]
+tests/test_audio_io.py::test_record_through_virtual_mic[parec] SKIPPED   [ 10%]
+tests/test_audio_io.py::test_record_audio_blocking_api PASSED            [ 11%]
+tests/test_audio_io.py::test_master_is_valid_16k_mono_pcm16[8000] PASSED [ 11%]
+tests/test_audio_io.py::test_master_is_valid_16k_mono_pcm16[16000] PASSED [ 11%]
+tests/test_audio_io.py::test_master_is_valid_16k_mono_pcm16[22050] PASSED [ 12%]
+tests/test_audio_io.py::test_master_is_valid_16k_mono_pcm16[44100] PASSED [ 12%]
+tests/test_audio_io.py::test_master_is_valid_16k_mono_pcm16[48000] PASSED [ 12%]
+tests/test_audio_io.py::test_audiostore_32k_cached PASSED                [ 13%]
+tests/test_audio_io.py::test_prepare_from_m4a_file PASSED                [ 13%]
+tests/test_audio_io.py::test_browser_bytes_path PASSED                   [ 14%]
+tests/test_audio_io.py::test_silent_recording_is_rejected PASSED         [ 14%]
+tests/test_audio_io.py::test_too_short_and_clipping PASSED               [ 14%]
+tests/test_audio_io.py::test_quiet_but_real_signal_not_called_silent PASSED [ 15%]
+tests/test_crcs_eval.py::test_documented_weights_are_the_ones_in_the_code PASSED [ 15%]
+tests/test_crcs_eval.py::test_composite_is_weighted_mean_over_available_components_only PASSED [ 15%]
+tests/test_crcs_eval.py::test_rankdata_averages_ties PASSED              [ 16%]
+tests/test_crcs_eval.py::test_spearman_known_values PASSED               [ 16%]
+tests/test_crcs_eval.py::test_fisher_ci_needs_enough_cases PASSED        [ 16%]
+tests/test_crcs_eval.py::test_auroc PASSED                               [ 17%]
+tests/test_crcs_eval.py::test_confusion_metrics_hand_computed PASSED     [ 17%]
+tests/test_crcs_eval.py::test_brier_logloss_and_reliability PASSED       [ 18%]
+tests/test_crcs_eval.py::test_calibration_refuses_small_samples PASSED   [ 18%]
+tests/test_crcs_eval.py::test_analysis_bands[0-0-20] PASSED              [ 18%]
+tests/test_crcs_eval.py::test_analysis_bands[20-0-20] PASSED             [ 19%]
+tests/test_crcs_eval.py::test_analysis_bands[20.5-21-40] PASSED          [ 19%]
+tests/test_crcs_eval.py::test_analysis_bands[40-21-40] PASSED            [ 19%]
+tests/test_crcs_eval.py::test_analysis_bands[41-41-60] PASSED            [ 20%]
+tests/test_crcs_eval.py::test_analysis_bands[60-41-60] PASSED            [ 20%]
+tests/test_crcs_eval.py::test_analysis_bands[61-61-80] PASSED            [ 20%]
+tests/test_crcs_eval.py::test_analysis_bands[80-61-80] PASSED            [ 21%]
+tests/test_crcs_eval.py::test_analysis_bands[80.1-81-100] PASSED         [ 21%]
+tests/test_crcs_eval.py::test_analysis_bands[100-81-100] PASSED          [ 22%]
+tests/test_crcs_eval.py::test_analysis_bands[None-None] PASSED           [ 22%]
+tests/test_crcs_eval.py::test_component_outcome_distinguishes_all_cases PASSED [ 22%]
+tests/test_crcs_eval.py::test_no_cue_is_not_the_same_as_missing_and_the_variants_show_it PASSED [ 23%]
+tests/test_crcs_eval.py::test_weight_mass_held_by_no_cue_components PASSED [ 23%]
+tests/test_crcs_eval.py::test_stored_score_mismatch_is_flagged PASSED    [ 23%]
+tests/test_crcs_eval.py::test_unreadable_results_are_listed_not_hidden PASSED [ 24%]
+tests/test_crcs_eval.py::test_label_validation_blank_invalid_unmatched_duplicate PASSED [ 24%]
+tests/test_crcs_eval.py::test_emergency_detection_excludes_uncertain_and_counts_confusion PASSED [ 24%]
+tests/test_crcs_eval.py::test_evidence_validity_spearman_exclusions_and_mismatch_counts PASSED [ 25%]
+tests/test_crcs_eval.py::test_small_samples_do_not_produce_a_correlation PASSED [ 25%]
+tests/test_crcs_eval.py::test_split_filtering_keeps_dev_and_test_apart PASSED [ 25%]
+tests/test_crcs_eval.py::test_band_analysis_reports_observed_rate_with_caveat PASSED [ 26%]
+tests/test_crcs_eval.py::test_without_labels_no_metric_is_reported PASSED [ 26%]
+tests/test_crcs_eval.py::test_template_has_blank_labels_and_hides_system_scores PASSED [ 27%]
+tests/test_crcs_eval.py::test_run_writes_machine_readable_and_human_readable_outputs PASSED [ 27%]
+tests/test_crcs_eval.py::test_cli_template_mode PASSED                   [ 27%]
+tests/test_crcs_eval.py::test_results_from_fake_or_scripted_models_are_excluded_and_listed PASSED [ 28%]
+tests/test_followup.py::test_none_level_has_no_suggestion PASSED         [ 28%]
+tests/test_followup.py::test_weak_level_gathers_context_and_checks_safe_answering PASSED [ 28%]
+tests/test_followup.py::test_moderate_level_offers_closed_ended_question_matched_to_unanswered_question PASSED [ 29%]
+tests/test_followup.py::test_moderate_context_follows_the_question_that_was_dodged PASSED [ 29%]
+tests/test_followup.py::test_strong_level_is_urgent_and_evidence_based PASSED [ 29%]
+tests/test_followup.py::test_strong_without_explicit_statement_does_not_offer_tap_option PASSED [ 30%]
+tests/test_followup.py::test_unavailable_detector_gives_no_suggestion PASSED [ 30%]
+tests/test_followup.py::test_all_scripts_are_fixed_closed_neutral_and_code_word_free PASSED [ 31%]
+tests/test_followup.py::test_build_followup_does_not_mutate_inputs PASSED [ 31%]
+tests/test_followup.py::test_followup_does_not_call_any_model_or_io PASSED [ 31%]
+tests/test_followup.py::test_gui_none_renders_no_followup PASSED         [ 32%]
+tests/test_followup.py::test_gui_weak_renders_gather_context PASSED      [ 32%]
+tests/test_followup.py::test_gui_moderate_renders_closed_question_reason_evidence_and_reminder PASSED [ 32%]
+tests/test_followup.py::test_gui_strong_renders_urgent_and_evidence_based_option PASSED [ 33%]
+tests/test_followup.py::test_gui_followup_leaves_pipeline_outputs_and_detector_untouched PASSED [ 33%]
+tests/test_followup.py::test_gui_direct_help_still_detected_and_separate PASSED [ 33%]
+tests/test_followup.py::test_gui_conversation_history_preserved_with_followup PASSED [ 34%]
+tests/test_gui_smoke.py::test_app_boots_and_shows_context_panel PASSED   [ 34%]
+tests/test_gui_smoke.py::test_pizza_after_safety_question_end_to_end PASSED [ 35%]
+tests/test_gui_smoke.py::test_pizza_alone_is_none PASSED                 [ 35%]
+tests/test_gui_smoke.py::test_covert_phrase_strong_and_context_persists_across_turns PASSED [ 35%]
+tests/test_gui_smoke.py::test_direct_request_is_direct_not_covert PASSED [ 36%]
+tests/test_gui_smoke.py::test_new_call_resets_conversation PASSED        [ 36%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[I want a pizza.] PASSED [ 36%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[Can you get me a taxi?] PASSED [ 37%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[Please send groceries.] PASSED [ 37%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[My friend is coming.] PASSED [ 37%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[I need a book.] PASSED [ 38%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[Can you order me a pizza? I'm hungry.] PASSED [ 38%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[\u092e\u0941\u091d\u0947 \u092a\u093f\u091c\u093c\u094d\u091c\u093c\u093e \u091a\u093e\u0939\u093f\u090f\u0964] PASSED [ 38%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[Mujhe taxi chahiye.] PASSED [ 39%]
+tests/test_implicit_help.py::test_benign_without_context_is_none[Mujhe sabzi aur doodh chahiye.] PASSED [ 39%]
+tests/test_implicit_help.py::test_normal_food_ordering_conversation_is_none PASSED [ 40%]
+tests/test_implicit_help.py::test_benign_with_answered_safety_question_stays_none PASSED [ 40%]
+tests/test_implicit_help.py::test_pizza_after_safety_question_is_weak_or_moderate_not_strong PASSED [ 40%]
+tests/test_implicit_help.py::test_strong_single_utterance[I can't talk freely.] PASSED [ 41%]
+tests/test_implicit_help.py::test_strong_single_utterance[Someone is listening, just act normal.] PASSED [ 41%]
+tests/test_implicit_help.py::test_strong_single_utterance[Someone is watching me, I need to talk normally.] PASSED [ 41%]
+tests/test_implicit_help.py::test_strong_single_utterance[Someone is listening to me. Just act normal.] PASSED [ 42%]
+tests/test_implicit_help.py::test_pizza_plus_cannot_talk_freely_is_strong_and_contextual PASSED [ 42%]
+tests/test_implicit_help.py::test_just_send_pizza_dont_ask_after_presence_question PASSED [ 42%]
+tests/test_implicit_help.py::test_send_someone_to_my_house_is_moderate_and_not_direct PASSED [ 43%]
+tests/test_implicit_help.py::test_send_someone_with_pizza_is_not_flagged_without_context PASSED [ 43%]
+tests/test_implicit_help.py::test_hindi_hinglish_mixed_strong[Main abhi freely nahi bol sakta, bas normal baat karo.] PASSED [ 44%]
+tests/test_implicit_help.py::test_hindi_hinglish_mixed_strong[\u092e\u0948\u0902 \u0916\u0941\u0932\u0915\u0930 \u092c\u093e\u0924 \u0928\u0939\u0940\u0902 \u0915\u0930 \u0938\u0915\u0924\u093e, \u0915\u094b\u0908 \u092e\u0947\u0930\u0940 \u092c\u093e\u0924 \u0938\u0941\u0928 \u0930\u0939\u093e \u0939\u0948\u0964] PASSED [ 44%]
+tests/test_implicit_help.py::test_hindi_hinglish_mixed_strong[Koi meri baat sun raha hai, bas normal baat karo.] PASSED [ 44%]
+tests/test_implicit_help.py::test_hindi_hinglish_mixed_strong[\u0915\u094b\u0908 \u0938\u0941\u0928 \u0930\u0939\u093e \u0939\u0948, \u0928\u0949\u0930\u094d\u092e\u0932 \u092c\u093e\u0924 \u0915\u0930\u094b\u0964] PASSED [ 45%]
+tests/test_implicit_help.py::test_hindi_hinglish_mixed_strong[I can't talk freely, \u0915\u094b\u0908 \u092e\u0947\u0930\u0940 \u092c\u093e\u0924 \u0938\u0941\u0928 \u0930\u0939\u093e \u0939\u0948\u0964] PASSED [ 45%]
+tests/test_implicit_help.py::test_hindi_hinglish_mixed_strong[Main khulkar baat nahi kar sakta, someone is listening.] PASSED [ 45%]
+tests/test_implicit_help.py::test_hindi_pretext_after_safety_question PASSED [ 46%]
+tests/test_implicit_help.py::test_hinglish_pretext_after_safety_question PASSED [ 46%]
+tests/test_implicit_help.py::test_hindi_indirect_help_moderate PASSED    [ 46%]
+tests/test_implicit_help.py::test_hindi_normal_request_none PASSED       [ 47%]
+tests/test_implicit_help.py::test_multi_turn_evasion_is_strong PASSED    [ 47%]
+tests/test_implicit_help.py::test_multi_turn_hindi_evasion_is_strong PASSED [ 48%]
+tests/test_implicit_help.py::test_direct_help_is_direct_not_covert[Mujhe police chahiye, meri help karo.] PASSED [ 48%]
+tests/test_implicit_help.py::test_direct_help_is_direct_not_covert[Please send an ambulance.] PASSED [ 48%]
+tests/test_implicit_help.py::test_direct_help_is_direct_not_covert[\u092e\u0941\u091d\u0947 \u092a\u0941\u0932\u093f\u0938 \u091a\u093e\u0939\u093f\u090f, \u092e\u0926\u0926 \u0915\u0930\u094b\u0964] PASSED [ 49%]
+tests/test_implicit_help.py::test_direct_help_is_direct_not_covert[Help me, someone is attacking me!] PASSED [ 49%]
+tests/test_implicit_help.py::test_answering_with_emergency_content_is_not_evasion PASSED [ 49%]
+tests/test_implicit_help.py::test_location_answer_is_not_evasion PASSED  [ 50%]
+tests/test_implicit_help.py::test_retraction_after_distress PASSED       [ 50%]
+tests/test_implicit_help.py::test_output_shape_and_not_a_probability PASSED [ 50%]
+tests/test_implicit_help.py::test_question_classifier PASSED             [ 51%]
+tests/test_implicit_help.py::test_buffer_roundtrip PASSED                [ 51%]
+tests/test_implicit_help.py::test_empty_and_garbage_input_do_not_crash PASSED [ 51%]
+tests/test_implicit_help.py::test_stage2_never_runs_without_protective_context PASSED [ 52%]
+tests/test_implicit_help.py::test_stage2_can_add_bounded_evidence_in_ambiguous_case PASSED [ 52%]
+tests/test_implicit_help.py::test_stage2_none_never_lowers_score PASSED  [ 53%]
+tests/test_implicit_help.py::test_stage2_failure_is_non_fatal PASSED     [ 53%]
+tests/test_implicit_help.py::test_stage2_not_called_when_already_strong PASSED [ 53%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[My brother is listening to music.] PASSED [ 54%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[She is watching TV right now.] PASSED [ 54%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[They are watching the match.] PASSED [ 54%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[Is anyone listening? Hello?] PASSED [ 55%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[Koi sun raha hai? Hello?] PASSED [ 55%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[\u0915\u094b\u0908 \u0938\u0941\u0928 \u0930\u0939\u093e \u0939\u0948? \u0939\u0947\u0932\u094b?] PASSED [ 55%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[Can someone come and fix my AC?] PASSED [ 56%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[Normal baat karte hain, kaise ho?] PASSED [ 56%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[He is standing next to me and he's my friend.] PASSED [ 57%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[Never mind, I found my keys.] PASSED [ 57%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[Please send the book to my house.] PASSED [ 57%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[I can't talk right now, I'm driving.] PASSED [ 58%]
+tests/test_implicit_help.py::test_known_benign_phrasings_stay_none[I need a taxi to the hospital, my mother is bleeding.] PASSED [ 58%]
+tests/test_implicit_help.py::test_clarification_or_dont_know_is_not_evasion[Hello? Can you hear me?] PASSED [ 58%]
+tests/test_implicit_help.py::test_clarification_or_dont_know_is_not_evasion[What?] PASSED [ 59%]
+tests/test_implicit_help.py::test_clarification_or_dont_know_is_not_evasion[Sorry, who is this?] PASSED [ 59%]
+tests/test_implicit_help.py::test_clarification_or_dont_know_is_not_evasion[I don't know.] PASSED [ 59%]
+tests/test_implicit_help.py::test_clarification_or_dont_know_is_not_evasion[\u0915\u094d\u092f\u093e?] PASSED [ 60%]
+tests/test_panns_real.py::test_expected_background_events_found[B] FAILED [ 60%]
+tests/test_panns_real.py::test_expected_background_events_found[C] FAILED [ 61%]
+tests/test_panns_real.py::test_expected_background_events_found[E1] FAILED [ 61%]
+tests/test_panns_real.py::test_expected_background_events_found[E2] FAILED [ 61%]
+tests/test_panns_real.py::test_expected_background_events_found[G] FAILED [ 62%]
+tests/test_panns_real.py::test_no_strong_hazard_on_clean_speech_or_rain[A] FAILED [ 62%]
+tests/test_panns_real.py::test_no_strong_hazard_on_clean_speech_or_rain[F] FAILED [ 62%]
+tests/test_panns_real.py::test_windowed_beats_clip_level_for_siren_under_speech FAILED [ 63%]
+tests/test_panns_real.py::test_proxy_shout_reported_only FAILED          [ 63%]
+tests/test_pipeline.py::test_end_to_end_audio_file FAILED                [ 63%]
+tests/test_pipeline.py::test_end_to_end_without_panns_checkpoint PASSED  [ 64%]
+tests/test_pipeline.py::test_asr_crash_does_not_kill_pipeline PASSED     [ 64%]
+tests/test_pipeline.py::test_silent_call_path FAILED                     [ 64%]
+tests/test_pipeline.py::test_typed_dialogue_path PASSED                  [ 65%]
+tests/test_pipeline.py::test_llm_disabled_pipeline PASSED                [ 65%]
+tests/test_pipeline.py::test_gui_smoke_fake_mode FAILED                  [ 66%]
+tests/test_scoring.py::test_weights_valid_and_sum_to_one PASSED          [ 66%]
+tests/test_scoring.py::test_composite_matches_hand_calculation PASSED    [ 66%]
+tests/test_scoring.py::test_custom_weights_change_score PASSED           [ 67%]
+tests/test_scoring.py::test_score_bounds_and_bands PASSED                [ 67%]
+tests/test_scoring.py::test_aggregate_max_plus_corroboration PASSED      [ 67%]
+tests/test_scoring.py::test_linmap PASSED                                [ 68%]
+tests/test_scoring.py::test_text_component_uses_text_only_severity PASSED [ 68%]
+tests/test_scoring.py::test_asr_reliability_proxy_and_token_paths PASSED [ 68%]
+tests/test_scoring.py::test_protocol_component PASSED                    [ 69%]
+tests/test_scoring.py::test_missing_component_is_renormalised_not_zeroed PASSED [ 69%]
+tests/test_scoring.py::test_partial_acoustic_reduces_coverage_only PASSED [ 70%]
+tests/test_scoring.py::test_panns_ran_and_found_nothing_is_zero_not_missing PASSED [ 70%]
+tests/test_scoring.py::test_all_missing_gives_no_score PASSED            [ 70%]
+tests/test_scoring.py::test_llm_failure_marks_conversation_coverage PASSED [ 71%]
+tests/test_scoring.py::test_errors_in_stages_become_unavailable_components PASSED [ 71%]
+tests/test_scoring.py::test_format_table_mentions_renormalisation PASSED [ 71%]
+tests/test_ser_qnace.py::test_plan_windows_short_and_exact PASSED        [ 72%]
+tests/test_ser_qnace.py::test_plan_windows_long_covers_tail_and_caps PASSED [ 72%]
+tests/test_ser_qnace.py::test_aggregate_and_top PASSED                   [ 72%]
+tests/test_ser_qnace.py::test_remap_old_to_new_and_back PASSED           [ 73%]
+tests/test_ser_qnace.py::test_real_checkpoint_passes_preflight SKIPPED   [ 73%]
+tests/test_ser_qnace.py::test_malicious_pickle_is_flagged PASSED         [ 74%]
+tests/test_ser_qnace.py::test_non_zip_checkpoint_refused PASSED          [ 74%]
+tests/test_ser_qnace.py::test_unavailable_when_weights_missing PASSED    [ 74%]
+tests/test_ser_qnace.py::test_silence_and_short_are_not_applicable PASSED [ 75%]
+tests/test_ser_qnace.py::test_ok_result_shape_and_scores_sum_to_one PASSED [ 75%]
+tests/test_ser_qnace.py::test_behaviour_change_detected_across_long_call PASSED [ 75%]
+tests/test_ser_qnace.py::test_resamples_other_rates PASSED               [ 76%]
+tests/test_ser_qnace.py::test_predict_exception_is_non_fatal PASSED      [ 76%]
+tests/test_ser_qnace.py::test_missing_file_is_error_not_crash PASSED     [ 76%]
+tests/test_text_agents.py::test_token_confidence_summary_math PASSED     [ 77%]
+tests/test_text_agents.py::test_asr_falls_back_to_public_api_and_says_why PASSED [ 77%]
+tests/test_text_agents.py::test_asr_crash_is_structured_error PASSED     [ 77%]
+tests/test_text_agents.py::test_asr_token_path_with_mocked_transformers_backend FAILED [ 78%]
+tests/test_text_agents.py::test_extractor_json_parsing_and_normalisation[raw0] PASSED [ 78%]
+tests/test_text_agents.py::test_extractor_json_parsing_and_normalisation[raw1] PASSED [ 79%]
+tests/test_text_agents.py::test_extractor_json_parsing_and_normalisation[raw2] PASSED [ 79%]
+tests/test_text_agents.py::test_extractor_garbage_returns_none PASSED    [ 79%]
+tests/test_text_agents.py::test_service_lora_no_longer_leaks_into_extractor FAILED [ 80%]
+tests/test_text_agents.py::test_explicit_emergency_has_no_hidden_cues PASSED [ 80%]
+tests/test_text_agents.py::test_restricted_and_assent_only PASSED        [ 80%]
+tests/test_text_agents.py::test_inhibition_nonanswer_repetition_hinglish PASSED [ 81%]
+tests/test_text_agents.py::test_cannot_speak_and_coded_request PASSED    [ 81%]
+tests/test_text_agents.py::test_silent_call_pattern_from_vad PASSED      [ 81%]
+tests/test_text_agents.py::test_word_boundaries_prevent_false_hits PASSED [ 82%]
+tests/test_text_agents.py::test_question_answer_patterns_multi_turn PASSED [ 82%]
+tests/test_text_agents.py::test_single_speaker_qa_is_not_applicable_not_zero PASSED [ 83%]
+tests/test_text_agents.py::test_llm_quotes_must_exist_in_transcript PASSED [ 83%]
+tests/test_text_agents.py::test_llm_invalid_json_is_error_and_deterministic_still_runs PASSED [ 83%]
+tests/test_text_agents.py::test_verify_quotes_normalises_punctuation_and_case PASSED [ 84%]
+tests/test_text_agents.py::test_service_agent_without_lora_reports_prompt_only PASSED [ 84%]
+tests/test_victim_services.py::test_exact_transcript_victim_is_one_man_not_the_caller FAILED [ 84%]
+tests/test_victim_services.py::test_exact_transcript_hazards_and_location_preserved FAILED [ 85%]
+tests/test_victim_services.py::test_bad_legacy_strings_from_the_model_are_replaced_by_grounded_structure FAILED [ 85%]
+tests/test_victim_services.py::test_no_invented_victims_injuries_or_entrapment FAILED [ 85%]
+tests/test_victim_services.py::test_caller_is_victim_only_when_caller_words_are_verified FAILED [ 86%]
+tests/test_victim_services.py::test_old_style_model_output_keeps_the_original_schema FAILED [ 86%]
+tests/test_victim_services.py::test_extraction_prompt_demands_reporter_victim_split_and_evidence FAILED [ 87%]
+tests/test_victim_services.py::test_exact_transcript_recommends_both_services_not_just_the_adapter_label FAILED [ 87%]
+tests/test_victim_services.py::test_fire_without_victim_is_fire_brigade_only FAILED [ 87%]
+tests/test_victim_services.py::test_medical_without_fire_is_ambulance_only FAILED [ 88%]
+tests/test_victim_services.py::test_fire_with_unconscious_person_breathing_difficulty_is_both FAILED [ 88%]
+tests/test_victim_services.py::test_normal_conversation_produces_no_emergency_recommendation FAILED [ 88%]
+tests/test_victim_services.py::test_adapter_prompt_stays_in_distribution_with_the_original_seven_keys FAILED [ 89%]
+tests/test_victim_services.py::test_merge_edge_cases FAILED              [ 89%]
+tests/test_victim_services.py::test_fusion_logic_unchanged_for_single_and_conflicting_services FAILED [ 89%]
+tests/test_victim_services.py::test_configured_adapter_is_the_one_loaded_and_reported FAILED [ 90%]
+tests/test_victim_services.py::test_explicit_adapter_path_beats_environment FAILED [ 90%]
+tests/test_victim_services.py::test_missing_adapter_fails_loudly_instead_of_silently_running_without_it FAILED [ 90%]
+tests/test_victim_services.py::test_extractor_is_told_to_disable_the_service_adapter FAILED [ 91%]
+tests/test_victim_services.py::test_recommend_reports_adapter_used FAILED [ 91%]
+tests/test_victim_services.py::test_gui_exact_transcript FAILED          [ 92%]
+tests/test_victim_services.py::test_gui_fire_only_has_no_victim_and_no_ambulance FAILED [ 92%]
+tests/test_victim_services.py::test_gui_medical_only_has_no_fire_brigade FAILED [ 92%]
+tests/test_victim_services.py::test_gui_fire_with_unconscious_person_shows_both_services FAILED [ 93%]
+tests/test_victim_services.py::test_gui_normal_conversation_shows_no_emergency_service FAILED [ 93%]
+tests/test_workflow.py::test_first_turn_transcribes_and_runs_the_pipeline PASSED [ 93%]
+tests/test_workflow.py::test_dispatcher_turn_is_only_recorded_when_marked_asked_and_runs_no_model PASSED [ 94%]
+tests/test_workflow.py::test_caller_response_extends_the_same_incident_without_reanalysing_old_audio PASSED [ 94%]
+tests/test_workflow.py::test_earlier_facts_are_preserved_and_new_facts_added PASSED [ 94%]
+tests/test_workflow.py::test_services_do_not_change_without_new_evidence PASSED [ 95%]
+tests/test_workflow.py::test_implicit_help_and_followup_respond_to_the_new_context PASSED [ 95%]
+tests/test_workflow.py::test_implicit_help_and_ser_never_change_crcs_severity_or_services PASSED [ 96%]
+tests/test_workflow.py::test_refresh_is_idempotent_no_double_counting PASSED [ 96%]
+tests/test_workflow.py::test_empty_asr_is_recorded_not_hidden_and_not_treated_as_safe PASSED [ 96%]
+tests/test_workflow.py::test_typed_dialogue_becomes_labelled_turns PASSED [ 97%]
+tests/test_workflow.py::test_new_incident_starts_with_no_state_from_the_old_one PASSED [ 97%]
+tests/test_workflow.py::test_merge_asr_is_token_weighted_and_counts_each_token_once PASSED [ 97%]
+tests/test_workflow.py::test_merge_acoustic_unions_distinct_events_and_uses_latest_behaviour PASSED [ 98%]
+tests/test_workflow.py::test_merge_extractions_never_lowers_severity_or_drops_location PASSED [ 98%]
+tests/test_workflow.py::test_service_agent_py_reconciles_adapter_multiple_with_extractor_evidence PASSED [ 98%]
+tests/test_workflow.py::test_adapter_lookup_honours_both_env_names_and_reports_what_it_searched FAILED [ 99%]
+tests/test_workflow.py::test_followup_support_is_identical_to_the_reference_gui PASSED [ 99%]
+tests/test_workflow.py::test_gui_full_incident_workflow FAILED           [100%]
+
+================================== FAILURES ===================================
+__________________ test_expected_background_events_found[B] ___________________
+tests\test_panns_real.py:38: in test_expected_background_events_found
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+__________________ test_expected_background_events_found[C] ___________________
+tests\test_panns_real.py:38: in test_expected_background_events_found
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+__________________ test_expected_background_events_found[E1] __________________
+tests\test_panns_real.py:38: in test_expected_background_events_found
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+__________________ test_expected_background_events_found[E2] __________________
+tests\test_panns_real.py:38: in test_expected_background_events_found
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+__________________ test_expected_background_events_found[G] ___________________
+tests\test_panns_real.py:38: in test_expected_background_events_found
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+______________ test_no_strong_hazard_on_clean_speech_or_rain[A] _______________
+tests\test_panns_real.py:56: in test_no_strong_hazard_on_clean_speech_or_rain
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+______________ test_no_strong_hazard_on_clean_speech_or_rain[F] _______________
+tests\test_panns_real.py:56: in test_no_strong_hazard_on_clean_speech_or_rain
+    d = _analyse(agent, audio_dir, case, manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+____________ test_windowed_beats_clip_level_for_siren_under_speech ____________
+tests\test_panns_real.py:63: in test_windowed_beats_clip_level_for_siren_under_speech
+    d = _analyse(agent, audio_dir, "B", manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+_______________________ test_proxy_shout_reported_only ________________________
+tests\test_panns_real.py:75: in test_proxy_shout_reported_only
+    d = _analyse(agent, audio_dir, "D", manifest)
+tests\test_panns_real.py:32: in _analyse
+    assert r["events"]["status"] == "ok", r["events"]
+E   AssertionError: {'status': 'error', 'error_type': 'RuntimeError', 'message': 'Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'data': None, ...}
+E   assert 'error' == 'ok'
+E     
+E     - ok
+E     + error
+_________________________ test_end_to_end_audio_file __________________________
+tests\test_pipeline.py:37: in test_end_to_end_audio_file
+    assert r["errors"] == []
+E   AssertionError: assert [{'stage': 'a..._type': None}] == []
+E     
+E     Left contains 2 more items, first extra item: {'stage': 'acoustic.silence', 'status': 'error', 'message': 'Only a single TORCH_LIBRARY can be used to register the n... was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', 'error_type': 'RuntimeError'}
+E     
+E     Full diff: (-: missing in left side, +: extra in left side)
+E     - []
+E     + [
+E     +     {...
+E     
+E     ...Full output truncated, use '-vv' to show
+____________________________ test_silent_call_path ____________________________
+tests\test_pipeline.py:94: in test_silent_call_path
+    assert "silent_call_pattern" in impl
+E   AssertionError: assert 'silent_call_pattern' in set()
+__________________________ test_gui_smoke_fake_mode ___________________________
+tests\test_pipeline.py:134: in test_gui_smoke_fake_mode
+    assert not at.exception, at.exception
+E   AssertionError: ElementList(_list=[Exception(message='Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', stack_trace=['File "D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py", line 297, in <module>
+E         import torch', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2504, in <module>
+E         class _TritonLibrary:', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2505, in _TritonLibrary
+E         lib = torch.library.Library("triton", "DEF")', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py", line 87, in __init__
+E         self.m: Optional[Any] = torch._C._dispatch_library('])])
+E   assert not ElementList(_list=[Exception(message='Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', stack_trace=['File "D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py", line 297, in <module>\n    import torch', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2504, in <module>\n    class _TritonLibrary:', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2505, in _TritonLibrary\n    lib = torch.library.Library("triton", "DEF")', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py", line 87, in __init__\n    self.m: Optional[Any] = torch._C._dispatch_library('])])
+E    +  where ElementList(_list=[Exception(message='Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', stack_trace=['File "D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py", line 297, in <module>\n    import torch', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2504, in <module>\n    class _TritonLibrary:', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2505, in _TritonLibrary\n    lib = torch.library.Library("triton", "DEF")', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py", line 87, in __init__\n    self.m: Optional[Any] = torch._C._dispatch_library('])]) = AppTest(\n    _script_path='D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py',\n    default_timeout=180,\n    _session_state={incident: None, $$ID-50e57f3b05cf94561bd874216b8949c2-None: False, hide_dashboard: False, rec_started: None, $$ID-1c573f18d537b3c0236dee788afccfa8-None: True, ser_agent: None, history: [], last_input_error: None, $$ID-c724b8abbfc29439bf616f7604c7de11-None: True, $$ID-9e397b4780fb4b4cd4683766ed2c2425-None: 'windowed', $$ID-5fc00ea48b167336b56c2bb9516e2782-None: False, rec_backend: None, weights: {'text': 0.3, 'acoustic': 0.25, 'conversation': 0.15, 'implicit_help': 0.15, 'asr': 0.1, 'protocol': 0.05}, $$ID-9363e63d469f0e8919a685c0f8820bca-None: True, recorder: None, $$ID-bb083ca7480d83f00c07658293390988-None: True, $$STREAMLIT_INTERNAL_KEY_SCRIPT_RUN_WITHOUT_ERRORS: False, $$STREAMLIT_INTERNAL_KEY_TESTING: {'$$ID-9e397b4780fb4b4cd4683766ed2c2425-None': <class 'str'>}},\n    session_state={'incident': None, 'hide_dashboard': False, 'rec_started': None, 'ser_agent': None, 'history': [], 'last_input_error': None, 'rec_backend': None, 'weights': {'text': 0.3, 'acoustic': 0.25, 'conversation': 0.15, 'implicit_help': 0.15, 'asr': 0.1, 'protocol': 0.05}...oRA if present'),\n                5: Selectbox(_value=InitialValue(), label='PANNs method', options=['windowed', 'sed', 'both'], help='windowed = Cnn14 tagging on 2 s windows (0.5 s hop). sed = frame-wise Cnn14_DecisionLevelMax (needs its own checkpoint).'),\n                6: Checkbox(label='Implicit-help Stage 2 (LLM judge, optional)', help='Optional small LLM judgement on top of the deterministic contextual detector. Uses the already-loaded Qwen2.5 (adapter disabled for the call). Evidence only.'),\n                7: Checkbox(label='Experimental SER (QnAce, CPU)', help='Voice-emotion evidence per caller turn. Loads on first use. Evidence only: it never changes CRCS, severity or the recommended service.'),\n                8: Markdown(),\n                9: Markdown(allow_html=True),\n                10: Markdown(allow_html=True),\n                11: Markdown(allow_html=True),\n                12: Markdown(allow_html=True),\n                13: Warning(),\n                14: Markdown(allow_html=True),\n                15: Markdown(allow_html=True),\n                16: Markdown(allow_html=True)\n            }\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).exception
+---------------------------- Captured stdout call -----------------------------
+[pipeline] models ready in 0.0s: acoustic=ok, asr=ok, llm=ok, service=ok\n\x1b[31m\u2500\u2500\x1b[0m\x1b[31m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\x1b[0m\x1b[31m \x1b[0m\x1b[1;31mTraceback \x1b[0m\x1b[1;2;31m(most recent call last)\x1b[0m\x1b[31m \x1b[0m\x1b[31m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\x1b[0m\x1b[31m\u2500\u2500\x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\streamlit\\runtime\\ \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m scriptrunner\\exec_code.py:136 in exec_func_with_error_handling                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\streamlit\\runtime\\ \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m scriptrunner\\script_runner.py:924 in code_to_exec                                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py:297 in <module>          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 294 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0m\x1b[94mif\x1b[0m ac_av[k].get(\x1b[33m"\x1b[0m\x1b[33mmessage\x1b[0m\x1b[33m"\x1b[0m):                                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 295 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \u2502   \x1b[0mst.caption(ac_av[k][\x1b[33m"\x1b[0m\x1b[33mmessage\x1b[0m\x1b[33m"\x1b[0m][:\x1b[94m200\x1b[0m])                         \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 296 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mtry\x1b[0m:                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m 297 \x1b[2m\u2502   \u2502   \x1b[0m\x1b[94mimport\x1b[0m\x1b[90m \x1b[0m\x1b[4;96mtorch\x1b[0m                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 298 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m\x1b[94mif\x1b[0m torch.cuda.is_available():                                         \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 299 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0mfree_b, total_b = torch.cuda.mem_get_info()                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 300 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0mst.caption(\x1b[33mf\x1b[0m\x1b[33m"\x1b[0m\x1b[33mGPU \x1b[0m\x1b[33m{\x1b[0mtorch.cuda.get_device_name(\x1b[94m0\x1b[0m)\x1b[33m}\x1b[0m\x1b[33m - VRAM used \x1b[0m\x1b[33m{\x1b[0m(to \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py: \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m 2504 in <module>                                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2501 \x1b[0m\x1b[94mif\x1b[0m \x1b[95mnot\x1b[0m _running_with_deploy():                                                \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2502 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mfrom\x1b[0m\x1b[90m \x1b[0m\x1b[4;96mtorch\x1b[0m\x1b[90m \x1b[0m\x1b[94mimport\x1b[0m compiler \x1b[94mas\x1b[0m compiler                                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2503 \x1b[0m\x1b[2m\u2502   \x1b[0m                                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m2504 \x1b[2m\u2502   \x1b[0m\x1b[94mclass\x1b[0m\x1b[90m \x1b[0m\x1b[4;92m_TritonLibrary\x1b[0m:                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2505 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mlib = torch.library.Library(\x1b[33m"\x1b[0m\x1b[33mtriton\x1b[0m\x1b[33m"\x1b[0m, \x1b[33m"\x1b[0m\x1b[33mDEF\x1b[0m\x1b[33m"\x1b[0m)                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2506 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mops_table: _Dict[_Tuple[\x1b[96mstr\x1b[0m, \x1b[96mstr\x1b[0m], _Callable] = {}                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2507 \x1b[0m                                                                              \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py: \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m 2505 in _TritonLibrary                                                               \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2502 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mfrom\x1b[0m\x1b[90m \x1b[0m\x1b[4;96mtorch\x1b[0m\x1b[90m \x1b[0m\x1b[94mimport\x1b[0m compiler \x1b[94mas\x1b[0m compiler                                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2503 \x1b[0m\x1b[2m\u2502   \x1b[0m                                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2504 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mclass\x1b[0m\x1b[90m \x1b[0m\x1b[4;92m_TritonLibrary\x1b[0m:                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m2505 \x1b[2m\u2502   \u2502   \x1b[0mlib = torch.library.Library(\x1b[33m"\x1b[0m\x1b[33mtriton\x1b[0m\x1b[33m"\x1b[0m, \x1b[33m"\x1b[0m\x1b[33mDEF\x1b[0m\x1b[33m"\x1b[0m)                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2506 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mops_table: _Dict[_Tuple[\x1b[96mstr\x1b[0m, \x1b[96mstr\x1b[0m], _Callable] = {}                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2507 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2508 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m\x1b[1;95m@classmethod\x1b[0m                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py:8 \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m 7 in __init__                                                                        \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  84 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  85 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mframe = traceback.extract_stack(limit=\x1b[94m3\x1b[0m)[\x1b[94m0\x1b[0m]                           \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  86 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mfilename, lineno = frame.filename, frame.lineno                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m  87 \x1b[2m\u2502   \u2502   \x1b[0m\x1b[96mself\x1b[0m.m: Optional[Any] = torch._C._dispatch_library(                   \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  88 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0mkind, ns, dispatch_key, filename, lineno                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  89 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m)                                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  90 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m\x1b[96mself\x1b[0m.ns = ns                                                          \x1b[31m \x1b[0m\n\x1b[31m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\x1b[0m\n\x1b[1;91mRuntimeError: \x1b[0mOnly a single TORCH_LIBRARY can be used to register the namespace triton; \nplease put all of your definitions in a single TORCH_LIBRARY block.  If you were trying \nto specify implementations, consider using TORCH_LIBRARY_IMPL \x1b[1m(\x1b[0mwhich can be duplicated\x1b[1m)\x1b[0m.\nIf you really intended to define operators for a single namespace in a distributed way, \nyou can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration \nof TORCH_LIBRARY was registered at \x1b[35m/dev/\x1b[0m\x1b[95mnull\x1b[0m:\x1b[1;36m2504\x1b[0m; latest registration was registered at\n\x1b[35m/dev/\x1b[0m\x1b[95mnull\x1b[0m:\x1b[1;36m2504\x1b[0m
+---------------------------- Captured stderr call -----------------------------
+2026-10-31 09:25:43.543 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_asr_token_path_with_mocked_transformers_backend _____________
+tests\test_text_agents.py:87: in test_asr_token_path_with_mocked_transformers_backend
+    import torch
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+______________ test_service_lora_no_longer_leaks_into_extractor _______________
+tests\test_text_agents.py:158: in test_service_lora_no_longer_leaks_into_extractor
+    torch = pytest.importorskip("torch")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+<frozen importlib._bootstrap>:1050: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1027: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1006: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:688: in _load_unlocked
+    ???
+<frozen importlib._bootstrap_external>:883: in exec_module
+    ???
+<frozen importlib._bootstrap>:241: in _call_with_frames_removed
+    ???
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+___________ test_exact_transcript_victim_is_one_man_not_the_caller ____________
+tests\test_victim_services.py:150: in test_exact_transcript_victim_is_one_man_not_the_caller
+    ex, rec, final, _ = run_pipeline("blast")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+____________ test_exact_transcript_hazards_and_location_preserved _____________
+tests\test_victim_services.py:162: in test_exact_transcript_hazards_and_location_preserved
+    ex, *_ = run_pipeline("blast")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__ test_bad_legacy_strings_from_the_model_are_replaced_by_grounded_structure __
+tests\test_victim_services.py:171: in test_bad_legacy_strings_from_the_model_are_replaced_by_grounded_structure
+    EP, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+_______________ test_no_invented_victims_injuries_or_entrapment _______________
+tests\test_victim_services.py:178: in test_no_invented_victims_injuries_or_entrapment
+    EP, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__________ test_caller_is_victim_only_when_caller_words_are_verified __________
+tests\test_victim_services.py:196: in test_caller_is_victim_only_when_caller_words_are_verified
+    EP, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+____________ test_old_style_model_output_keeps_the_original_schema ____________
+tests\test_victim_services.py:210: in test_old_style_model_output_keeps_the_original_schema
+    EP, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+______ test_extraction_prompt_demands_reporter_victim_split_and_evidence ______
+tests\test_victim_services.py:217: in test_extraction_prompt_demands_reporter_victim_split_and_evidence
+    EP, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__ test_exact_transcript_recommends_both_services_not_just_the_adapter_label __
+tests\test_victim_services.py:226: in test_exact_transcript_recommends_both_services_not_just_the_adapter_label
+    ex, rec, final, _ = run_pipeline("blast")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+________________ test_fire_without_victim_is_fire_brigade_only ________________
+tests\test_victim_services.py:237: in test_fire_without_victim_is_fire_brigade_only
+    ex, rec, final, _ = run_pipeline("fire_only")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+_________________ test_medical_without_fire_is_ambulance_only _________________
+tests\test_victim_services.py:244: in test_medical_without_fire_is_ambulance_only
+    ex, rec, final, _ = run_pipeline("medical_only")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+_______ test_fire_with_unconscious_person_breathing_difficulty_is_both ________
+tests\test_victim_services.py:250: in test_fire_with_unconscious_person_breathing_difficulty_is_both
+    ex, rec, final, _ = run_pipeline("fire_medical")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+________ test_normal_conversation_produces_no_emergency_recommendation ________
+tests\test_victim_services.py:256: in test_normal_conversation_produces_no_emergency_recommendation
+    ex, rec, final, _ = run_pipeline("normal")
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+___ test_adapter_prompt_stays_in_distribution_with_the_original_seven_keys ____
+tests\test_victim_services.py:263: in test_adapter_prompt_stays_in_distribution_with_the_original_seven_keys
+    EP, SA, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+____________________________ test_merge_edge_cases ____________________________
+tests\test_victim_services.py:269: in test_merge_edge_cases
+    *_, SM, _ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+_______ test_fusion_logic_unchanged_for_single_and_conflicting_services _______
+tests\test_victim_services.py:281: in test_fusion_logic_unchanged_for_single_and_conflicting_services
+    *_, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+___________ test_configured_adapter_is_the_one_loaded_and_reported ____________
+tests\test_victim_services.py:328: in test_configured_adapter_is_the_one_loaded_and_reported
+    ex, agent = _agent(monkeypatch)
+tests\test_victim_services.py:317: in _agent
+    EP, SA, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+________________ test_explicit_adapter_path_beats_environment _________________
+tests\test_victim_services.py:337: in test_explicit_adapter_path_beats_environment
+    _, agent = _agent(monkeypatch, adapter_path=explicit)
+tests\test_victim_services.py:317: in _agent
+    EP, SA, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__ test_missing_adapter_fails_loudly_instead_of_silently_running_without_it ___
+tests\test_victim_services.py:344: in test_missing_adapter_fails_loudly_instead_of_silently_running_without_it
+    _agent(monkeypatch)
+tests\test_victim_services.py:317: in _agent
+    EP, SA, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+____________ test_extractor_is_told_to_disable_the_service_adapter ____________
+tests\test_victim_services.py:350: in test_extractor_is_told_to_disable_the_service_adapter
+    ex, agent = _agent(monkeypatch)
+tests\test_victim_services.py:317: in _agent
+    EP, SA, *_ = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+_____________________ test_recommend_reports_adapter_used _____________________
+tests\test_victim_services.py:359: in test_recommend_reports_adapter_used
+    *_, final, agent = run_pipeline("blast")[0:1] + run_pipeline("blast")[2:]
+tests\test_victim_services.py:138: in run_pipeline
+    EP, SA, SM, FA = load_modules()
+tests\test_victim_services.py:100: in load_modules
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__________________________ test_gui_exact_transcript __________________________
+tests\test_victim_services.py:439: in test_gui_exact_transcript
+    at = process(run_gui(monkeypatch, tmp_path, "blast"), wav)
+tests\test_victim_services.py:386: in run_gui
+    _install_gui_stubs()
+tests\test_victim_services.py:368: in _install_gui_stubs
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+______________ test_gui_fire_only_has_no_victim_and_no_ambulance ______________
+tests\test_victim_services.py:460: in test_gui_fire_only_has_no_victim_and_no_ambulance
+    at = process(run_gui(monkeypatch, tmp_path, "fire_only"), wav)
+tests\test_victim_services.py:386: in run_gui
+    _install_gui_stubs()
+tests\test_victim_services.py:368: in _install_gui_stubs
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__________________ test_gui_medical_only_has_no_fire_brigade __________________
+tests\test_victim_services.py:468: in test_gui_medical_only_has_no_fire_brigade
+    at = process(run_gui(monkeypatch, tmp_path, "medical_only"), wav)
+tests\test_victim_services.py:386: in run_gui
+    _install_gui_stubs()
+tests\test_victim_services.py:368: in _install_gui_stubs
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+__________ test_gui_fire_with_unconscious_person_shows_both_services __________
+tests\test_victim_services.py:475: in test_gui_fire_with_unconscious_person_shows_both_services
+    at = process(run_gui(monkeypatch, tmp_path, "fire_medical"), wav)
+tests\test_victim_services.py:386: in run_gui
+    _install_gui_stubs()
+tests\test_victim_services.py:368: in _install_gui_stubs
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+___________ test_gui_normal_conversation_shows_no_emergency_service ___________
+tests\test_victim_services.py:483: in test_gui_normal_conversation_shows_no_emergency_service
+    at = process(run_gui(monkeypatch, tmp_path, "normal"), wav)
+tests\test_victim_services.py:386: in run_gui
+    _install_gui_stubs()
+tests\test_victim_services.py:368: in _install_gui_stubs
+    _install_import_stubs()
+tests\test_victim_services.py:86: in _install_import_stubs
+    _ensure("torch", cuda=types.SimpleNamespace(is_available=lambda: False), bfloat16=None, float32=None,
+tests\test_victim_services.py:80: in _ensure
+    __import__(name)
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2504: in <module>
+    class _TritonLibrary:
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\__init__.py:2505: in _TritonLibrary
+    lib = torch.library.Library("triton", "DEF")
+C:\Users\Srikanth\anaconda3\envs\indicconformer\lib\site-packages\torch\library.py:87: in __init__
+    self.m: Optional[Any] = torch._C._dispatch_library(
+E   RuntimeError: Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504
+___ test_adapter_lookup_honours_both_env_names_and_reports_what_it_searched ___
+tests\test_workflow.py:300: in test_adapter_lookup_honours_both_env_names_and_reports_what_it_searched
+    assert found is False and any("claude_finetune" in c or "service_recommender_v2_lora" in c for c in C.service_lora_candidates())
+E   assert (True is False)
+_______________________ test_gui_full_incident_workflow _______________________
+tests\test_workflow.py:372: in test_gui_full_incident_workflow
+    at = _gui(monkeypatch, tmp_path, [T1, T2, "\u0928\u092e\u0938\u094d\u0924\u0947, \u0915\u0932 \u0915\u0940 \u092e\u0940\u091f\u093f\u0902\u0917 \u0915\u093f\u0924\u0928\u0947 \u092c\u091c\u0947 \u0939\u0948"])
+tests\test_workflow.py:359: in _gui
+    assert not at.exception, [e.value for e in at.exception]
+E   AssertionError: ['Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504']
+E   assert not ElementList(_list=[Exception(message='Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', stack_trace=['File "D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py", line 297, in <module>\n    import torch', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2504, in <module>\n    class _TritonLibrary:', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2505, in _TritonLibrary\n    lib = torch.library.Library("triton", "DEF")', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py", line 87, in __init__\n    self.m: Optional[Any] = torch._C._dispatch_library('])])
+E    +  where ElementList(_list=[Exception(message='Only a single TORCH_LIBRARY can be used to register the namespace triton; please put all of your definitions in a single TORCH_LIBRARY block.  If you were trying to specify implementations, consider using TORCH_LIBRARY_IMPL (which can be duplicated).  If you really intended to define operators for a single namespace in a distributed way, you can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration of TORCH_LIBRARY was registered at /dev/null:2504; latest registration was registered at /dev/null:2504', stack_trace=['File "D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py", line 297, in <module>\n    import torch', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2504, in <module>\n    class _TritonLibrary:', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py", line 2505, in _TritonLibrary\n    lib = torch.library.Library("triton", "DEF")', 'File "C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py", line 87, in __init__\n    self.m: Optional[Any] = torch._C._dispatch_library('])]) = AppTest(\n    _script_path='D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py',\n    default_timeout=180,\n    _session_state={incident: None, $$ID-50e57f3b05cf94561bd874216b8949c2-None: False, hide_dashboard: False, rec_started: None, $$ID-1c573f18d537b3c0236dee788afccfa8-None: True, ser_agent: None, history: [], last_input_error: None, $$ID-c724b8abbfc29439bf616f7604c7de11-None: True, $$ID-9e397b4780fb4b4cd4683766ed2c2425-None: 'windowed', $$ID-5fc00ea48b167336b56c2bb9516e2782-None: False, rec_backend: None, weights: {'text': 0.3, 'acoustic': 0.25, 'conversation': 0.15, 'implicit_help': 0.15, 'asr': 0.1, 'protocol': 0.05}, $$ID-9363e63d469f0e8919a685c0f8820bca-None: True, recorder: None, $$ID-bb083ca7480d83f00c07658293390988-None: True, $$STREAMLIT_INTERNAL_KEY_SCRIPT_RUN_WITHOUT_ERRORS: False, $$STREAMLIT_INTERNAL_KEY_TESTING: {'$$ID-9e397b4780fb4b4cd4683766ed2c2425-None': <class 'str'>}},\n    session_state={'incident': None, 'hide_dashboard': False, 'rec_started': None, 'ser_agent': None, 'history': [], 'last_input_error': None, 'rec_backend': None, 'weights': {'text': 0.3, 'acoustic': 0.25, 'conversation': 0.15, 'implicit_help': 0.15, 'asr': 0.1, 'protocol': 0.05}...oRA if present'),\n                5: Selectbox(_value=InitialValue(), label='PANNs method', options=['windowed', 'sed', 'both'], help='windowed = Cnn14 tagging on 2 s windows (0.5 s hop). sed = frame-wise Cnn14_DecisionLevelMax (needs its own checkpoint).'),\n                6: Checkbox(label='Implicit-help Stage 2 (LLM judge, optional)', help='Optional small LLM judgement on top of the deterministic contextual detector. Uses the already-loaded Qwen2.5 (adapter disabled for the call). Evidence only.'),\n                7: Checkbox(label='Experimental SER (QnAce, CPU)', help='Voice-emotion evidence per caller turn. Loads on first use. Evidence only: it never changes CRCS, severity or the recommended service.'),\n                8: Markdown(),\n                9: Markdown(allow_html=True),\n                10: Markdown(allow_html=True),\n                11: Markdown(allow_html=True),\n                12: Markdown(allow_html=True),\n                13: Warning(),\n                14: Markdown(allow_html=True),\n                15: Markdown(allow_html=True),\n                16: Markdown(allow_html=True)\n            }\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).exception
+---------------------------- Captured stdout call -----------------------------
+[pipeline] models ready in 0.0s: acoustic=ok, asr=ok, llm=ok, service=ok\n\x1b[31m\u2500\u2500\x1b[0m\x1b[31m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\x1b[0m\x1b[31m \x1b[0m\x1b[1;31mTraceback \x1b[0m\x1b[1;2;31m(most recent call last)\x1b[0m\x1b[31m \x1b[0m\x1b[31m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\x1b[0m\x1b[31m\u2500\u2500\x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\streamlit\\runtime\\ \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m scriptrunner\\exec_code.py:136 in exec_func_with_error_handling                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\streamlit\\runtime\\ \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m scriptrunner\\script_runner.py:924 in code_to_exec                                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m D:\\Final_year_project\\claude_finetune\\aeci_fixed\\gui_app.py:297 in <module>          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 294 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0m\x1b[94mif\x1b[0m ac_av[k].get(\x1b[33m"\x1b[0m\x1b[33mmessage\x1b[0m\x1b[33m"\x1b[0m):                                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 295 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \u2502   \x1b[0mst.caption(ac_av[k][\x1b[33m"\x1b[0m\x1b[33mmessage\x1b[0m\x1b[33m"\x1b[0m][:\x1b[94m200\x1b[0m])                         \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 296 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mtry\x1b[0m:                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m 297 \x1b[2m\u2502   \u2502   \x1b[0m\x1b[94mimport\x1b[0m\x1b[90m \x1b[0m\x1b[4;96mtorch\x1b[0m                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 298 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m\x1b[94mif\x1b[0m torch.cuda.is_available():                                         \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 299 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0mfree_b, total_b = torch.cuda.mem_get_info()                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m 300 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0mst.caption(\x1b[33mf\x1b[0m\x1b[33m"\x1b[0m\x1b[33mGPU \x1b[0m\x1b[33m{\x1b[0mtorch.cuda.get_device_name(\x1b[94m0\x1b[0m)\x1b[33m}\x1b[0m\x1b[33m - VRAM used \x1b[0m\x1b[33m{\x1b[0m(to \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py: \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m 2504 in <module>                                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2501 \x1b[0m\x1b[94mif\x1b[0m \x1b[95mnot\x1b[0m _running_with_deploy():                                                \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2502 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mfrom\x1b[0m\x1b[90m \x1b[0m\x1b[4;96mtorch\x1b[0m\x1b[90m \x1b[0m\x1b[94mimport\x1b[0m compiler \x1b[94mas\x1b[0m compiler                                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2503 \x1b[0m\x1b[2m\u2502   \x1b[0m                                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m2504 \x1b[2m\u2502   \x1b[0m\x1b[94mclass\x1b[0m\x1b[90m \x1b[0m\x1b[4;92m_TritonLibrary\x1b[0m:                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2505 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mlib = torch.library.Library(\x1b[33m"\x1b[0m\x1b[33mtriton\x1b[0m\x1b[33m"\x1b[0m, \x1b[33m"\x1b[0m\x1b[33mDEF\x1b[0m\x1b[33m"\x1b[0m)                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2506 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mops_table: _Dict[_Tuple[\x1b[96mstr\x1b[0m, \x1b[96mstr\x1b[0m], _Callable] = {}                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2507 \x1b[0m                                                                              \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\__init__.py: \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m 2505 in _TritonLibrary                                                               \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2502 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mfrom\x1b[0m\x1b[90m \x1b[0m\x1b[4;96mtorch\x1b[0m\x1b[90m \x1b[0m\x1b[94mimport\x1b[0m compiler \x1b[94mas\x1b[0m compiler                                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2503 \x1b[0m\x1b[2m\u2502   \x1b[0m                                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2504 \x1b[0m\x1b[2m\u2502   \x1b[0m\x1b[94mclass\x1b[0m\x1b[90m \x1b[0m\x1b[4;92m_TritonLibrary\x1b[0m:                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m2505 \x1b[2m\u2502   \u2502   \x1b[0mlib = torch.library.Library(\x1b[33m"\x1b[0m\x1b[33mtriton\x1b[0m\x1b[33m"\x1b[0m, \x1b[33m"\x1b[0m\x1b[33mDEF\x1b[0m\x1b[33m"\x1b[0m)                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2506 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mops_table: _Dict[_Tuple[\x1b[96mstr\x1b[0m, \x1b[96mstr\x1b[0m], _Callable] = {}                    \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2507 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m2508 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m\x1b[1;95m@classmethod\x1b[0m                                                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m C:\\Users\\Srikanth\\anaconda3\\envs\\indicconformer\\lib\\site-packages\\torch\\library.py:8 \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m 7 in __init__                                                                        \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m                                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  84 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m                                                                      \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  85 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mframe = traceback.extract_stack(limit=\x1b[94m3\x1b[0m)[\x1b[94m0\x1b[0m]                           \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  86 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0mfilename, lineno = frame.filename, frame.lineno                       \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m \x1b[31m> \x1b[0m  87 \x1b[2m\u2502   \u2502   \x1b[0m\x1b[96mself\x1b[0m.m: Optional[Any] = torch._C._dispatch_library(                   \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  88 \x1b[0m\x1b[2m\u2502   \u2502   \u2502   \x1b[0mkind, ns, dispatch_key, filename, lineno                          \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  89 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m)                                                                     \x1b[31m \x1b[0m\n\x1b[31m \x1b[0m   \x1b[2m  90 \x1b[0m\x1b[2m\u2502   \u2502   \x1b[0m\x1b[96mself\x1b[0m.ns = ns                                                          \x1b[31m \x1b[0m\n\x1b[31m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\x1b[0m\n\x1b[1;91mRuntimeError: \x1b[0mOnly a single TORCH_LIBRARY can be used to register the namespace triton; \nplease put all of your definitions in a single TORCH_LIBRARY block.  If you were trying \nto specify implementations, consider using TORCH_LIBRARY_IMPL \x1b[1m(\x1b[0mwhich can be duplicated\x1b[1m)\x1b[0m.\nIf you really intended to define operators for a single namespace in a distributed way, \nyou can use TORCH_LIBRARY_FRAGMENT to explicitly indicate this.  Previous registration \nof TORCH_LIBRARY was registered at \x1b[35m/dev/\x1b[0m\x1b[95mnull\x1b[0m:\x1b[1;36m2504\x1b[0m; latest registration was registered at\n\x1b[35m/dev/\x1b[0m\x1b[95mnull\x1b[0m:\x1b[1;36m2504\x1b[0m
+---------------------------- Captured stderr call -----------------------------
+2026-10-31 09:25:48.419 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:483 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=========================== short test summary info ===========================
+FAILED tests/test_panns_real.py::test_expected_background_events_found[B] - A...
+FAILED tests/test_panns_real.py::test_expected_background_events_found[C] - A...
+FAILED tests/test_panns_real.py::test_expected_background_events_found[E1] - ...
+FAILED tests/test_panns_real.py::test_expected_background_events_found[E2] - ...
+FAILED tests/test_panns_real.py::test_expected_background_events_found[G] - A...
+FAILED tests/test_panns_real.py::test_no_strong_hazard_on_clean_speech_or_rain[A]
+FAILED tests/test_panns_real.py::test_no_strong_hazard_on_clean_speech_or_rain[F]
+FAILED tests/test_panns_real.py::test_windowed_beats_clip_level_for_siren_under_speech
+FAILED tests/test_panns_real.py::test_proxy_shout_reported_only - AssertionEr...
+FAILED tests/test_pipeline.py::test_end_to_end_audio_file - AssertionError: a...
+FAILED tests/test_pipeline.py::test_silent_call_path - AssertionError: assert...
+FAILED tests/test_pipeline.py::test_gui_smoke_fake_mode - AssertionError: Ele...
+FAILED tests/test_text_agents.py::test_asr_token_path_with_mocked_transformers_backend
+FAILED tests/test_text_agents.py::test_service_lora_no_longer_leaks_into_extractor
+FAILED tests/test_victim_services.py::test_exact_transcript_victim_is_one_man_not_the_caller
+FAILED tests/test_victim_services.py::test_exact_transcript_hazards_and_location_preserved
+FAILED tests/test_victim_services.py::test_bad_legacy_strings_from_the_model_are_replaced_by_grounded_structure
+FAILED tests/test_victim_services.py::test_no_invented_victims_injuries_or_entrapment
+FAILED tests/test_victim_services.py::test_caller_is_victim_only_when_caller_words_are_verified
+FAILED tests/test_victim_services.py::test_old_style_model_output_keeps_the_original_schema
+FAILED tests/test_victim_services.py::test_extraction_prompt_demands_reporter_victim_split_and_evidence
+FAILED tests/test_victim_services.py::test_exact_transcript_recommends_both_services_not_just_the_adapter_label
+FAILED tests/test_victim_services.py::test_fire_without_victim_is_fire_brigade_only
+FAILED tests/test_victim_services.py::test_medical_without_fire_is_ambulance_only
+FAILED tests/test_victim_services.py::test_fire_with_unconscious_person_breathing_difficulty_is_both
+FAILED tests/test_victim_services.py::test_normal_conversation_produces_no_emergency_recommendation
+FAILED tests/test_victim_services.py::test_adapter_prompt_stays_in_distribution_with_the_original_seven_keys
+FAILED tests/test_victim_services.py::test_merge_edge_cases - RuntimeError: O...
+FAILED tests/test_victim_services.py::test_fusion_logic_unchanged_for_single_and_conflicting_services
+FAILED tests/test_victim_services.py::test_configured_adapter_is_the_one_loaded_and_reported
+FAILED tests/test_victim_services.py::test_explicit_adapter_path_beats_environment
+FAILED tests/test_victim_services.py::test_missing_adapter_fails_loudly_instead_of_silently_running_without_it
+FAILED tests/test_victim_services.py::test_extractor_is_told_to_disable_the_service_adapter
+FAILED tests/test_victim_services.py::test_recommend_reports_adapter_used - R...
+FAILED tests/test_victim_services.py::test_gui_exact_transcript - RuntimeErro...
+FAILED tests/test_victim_services.py::test_gui_fire_only_has_no_victim_and_no_ambulance
+FAILED tests/test_victim_services.py::test_gui_medical_only_has_no_fire_brigade
+FAILED tests/test_victim_services.py::test_gui_fire_with_unconscious_person_shows_both_services
+FAILED tests/test_victim_services.py::test_gui_normal_conversation_shows_no_emergency_service
+FAILED tests/test_workflow.py::test_adapter_lookup_honours_both_env_names_and_reports_what_it_searched
+FAILED tests/test_workflow.py::test_gui_full_incident_workflow - AssertionErr...
+============ 41 failed, 233 passed, 3 skipped in 93.91s (0:01:33) =============

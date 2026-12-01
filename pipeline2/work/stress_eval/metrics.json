@@ -1,0 +1,345 @@
+{
+  "model": {
+    "backbone": "microsoft/wavlm-base-plus",
+    "features": "layer6",
+    "thresholds": {
+      "balanced": 0.3867,
+      "high_precision": 0.7973
+    },
+    "trained_at": "2026-11-12T21:09:27",
+    "label_note": "stressed = anger, fear, panic/scream, pain, crying; not stressed = neutral, calm, happy, excited, pleasure; ambiguous emotions excluded from training. Proxy labels from acted/collected emotion data."
+  },
+  "validation": {
+    "n": 2365,
+    "positives": 1343,
+    "auc": 0.9185,
+    "accuracy": 0.8579,
+    "balanced_accuracy": 0.8506,
+    "precision": 0.8538,
+    "recall": 0.9047,
+    "specificity": 0.7965,
+    "f1": 0.8785,
+    "tp": 1215,
+    "fp": 208,
+    "tn": 814,
+    "fn": 128,
+    "threshold": 0.3867
+  },
+  "test": {
+    "CREMA-D test (unseen speakers)": {
+      "n": 427,
+      "positives": 222,
+      "auc": 0.9295,
+      "accuracy": 0.8244,
+      "balanced_accuracy": 0.8197,
+      "precision": 0.7732,
+      "recall": 0.9369,
+      "specificity": 0.7024,
+      "f1": 0.8473,
+      "tp": 208,
+      "fp": 61,
+      "tn": 144,
+      "fn": 14,
+      "threshold": 0.3867
+    },
+    "ASVP-ESD test (unseen actors)": {
+      "n": 1012,
+      "positives": 543,
+      "auc": 0.8533,
+      "accuracy": 0.7678,
+      "balanced_accuracy": 0.7624,
+      "precision": 0.7567,
+      "recall": 0.8361,
+      "specificity": 0.6887,
+      "f1": 0.7944,
+      "tp": 454,
+      "fp": 146,
+      "tn": 323,
+      "fn": 89,
+      "threshold": 0.3867
+    },
+    "RAVDESS (unseen corpus)": {
+      "n": 864,
+      "positives": 384,
+      "auc": 0.8634,
+      "accuracy": 0.7755,
+      "balanced_accuracy": 0.7648,
+      "precision": 0.7932,
+      "recall": 0.6693,
+      "specificity": 0.8604,
+      "f1": 0.726,
+      "tp": 257,
+      "fp": 67,
+      "tn": 413,
+      "fn": 127,
+      "threshold": 0.3867
+    },
+    "ASVP-ESD screams only (test)": {
+      "n": 601,
+      "positives": 132,
+      "auc": 0.9149,
+      "accuracy": 0.7371,
+      "balanced_accuracy": 0.7989,
+      "precision": 0.4511,
+      "recall": 0.9091,
+      "specificity": 0.6887,
+      "f1": 0.603,
+      "tp": 120,
+      "fp": 146,
+      "tn": 323,
+      "fn": 12,
+      "threshold": 0.3867
+    }
+  },
+  "per_emotion": {
+    "CREMA-D test (unseen speakers)": {
+      "anger": {
+        "n": 111,
+        "mean_prob": 0.815,
+        "flagged_rate": 0.937
+      },
+      "disgust": {
+        "n": 111,
+        "mean_prob": 0.671,
+        "flagged_rate": 0.793
+      },
+      "fear": {
+        "n": 111,
+        "mean_prob": 0.762,
+        "flagged_rate": 0.937
+      },
+      "happy": {
+        "n": 111,
+        "mean_prob": 0.302,
+        "flagged_rate": 0.288
+      },
+      "neutral": {
+        "n": 94,
+        "mean_prob": 0.295,
+        "flagged_rate": 0.309
+      },
+      "sad": {
+        "n": 111,
+        "mean_prob": 0.655,
+        "flagged_rate": 0.865
+      }
+    },
+    "ASVP-ESD test (unseen actors)": {
+      "anger": {
+        "n": 58,
+        "mean_prob": 0.393,
+        "flagged_rate": 0.431
+      },
+      "anger (nonverbal)": {
+        "n": 126,
+        "mean_prob": 0.723,
+        "flagged_rate": 0.881
+      },
+      "boredom": {
+        "n": 4,
+        "mean_prob": 0.128,
+        "flagged_rate": 0.0
+      },
+      "boredom (nonverbal)": {
+        "n": 47,
+        "mean_prob": 0.57,
+        "flagged_rate": 0.702
+      },
+      "breath (nonverbal)": {
+        "n": 13,
+        "mean_prob": 0.813,
+        "flagged_rate": 0.923
+      },
+      "disappointment": {
+        "n": 18,
+        "mean_prob": 0.34,
+        "flagged_rate": 0.444
+      },
+      "disappointment (nonverbal)": {
+        "n": 10,
+        "mean_prob": 0.525,
+        "flagged_rate": 0.6
+      },
+      "disgust": {
+        "n": 12,
+        "mean_prob": 0.121,
+        "flagged_rate": 0.083
+      },
+      "disgust (nonverbal)": {
+        "n": 163,
+        "mean_prob": 0.489,
+        "flagged_rate": 0.601
+      },
+      "excited": {
+        "n": 22,
+        "mean_prob": 0.284,
+        "flagged_rate": 0.364
+      },
+      "excited (nonverbal)": {
+        "n": 23,
+        "mean_prob": 0.353,
+        "flagged_rate": 0.391
+      },
+      "fear": {
+        "n": 8,
+        "mean_prob": 0.766,
+        "flagged_rate": 0.875
+      },
+      "fear (nonverbal)": {
+        "n": 132,
+        "mean_prob": 0.823,
+        "flagged_rate": 0.909
+      },
+      "happy": {
+        "n": 24,
+        "mean_prob": 0.339,
+        "flagged_rate": 0.458
+      },
+      "happy (nonverbal)": {
+        "n": 193,
+        "mean_prob": 0.22,
+        "flagged_rate": 0.223
+      },
+      "neutral": {
+        "n": 68,
+        "mean_prob": 0.192,
+        "flagged_rate": 0.162
+      },
+      "neutral (nonverbal)": {
+        "n": 28,
+        "mean_prob": 0.4,
+        "flagged_rate": 0.429
+      },
+      "pain": {
+        "n": 5,
+        "mean_prob": 0.793,
+        "flagged_rate": 1.0
+      },
+      "pain (nonverbal)": {
+        "n": 119,
+        "mean_prob": 0.767,
+        "flagged_rate": 0.908
+      },
+      "pleasure": {
+        "n": 8,
+        "mean_prob": 0.073,
+        "flagged_rate": 0.0
+      },
+      "pleasure (nonverbal)": {
+        "n": 103,
+        "mean_prob": 0.438,
+        "flagged_rate": 0.505
+      },
+      "sad": {
+        "n": 12,
+        "mean_prob": 0.32,
+        "flagged_rate": 0.25
+      },
+      "sad (nonverbal)": {
+        "n": 95,
+        "mean_prob": 0.686,
+        "flagged_rate": 0.821
+      },
+      "surprise": {
+        "n": 17,
+        "mean_prob": 0.479,
+        "flagged_rate": 0.471
+      },
+      "surprise (nonverbal)": {
+        "n": 146,
+        "mean_prob": 0.573,
+        "flagged_rate": 0.699
+      }
+    },
+    "RAVDESS (unseen corpus)": {
+      "anger": {
+        "n": 192,
+        "mean_prob": 0.551,
+        "flagged_rate": 0.635
+      },
+      "calm": {
+        "n": 192,
+        "mean_prob": 0.138,
+        "flagged_rate": 0.099
+      },
+      "disgust": {
+        "n": 192,
+        "mean_prob": 0.437,
+        "flagged_rate": 0.51
+      },
+      "fear": {
+        "n": 192,
+        "mean_prob": 0.537,
+        "flagged_rate": 0.703
+      },
+      "happy": {
+        "n": 192,
+        "mean_prob": 0.225,
+        "flagged_rate": 0.219
+      },
+      "neutral": {
+        "n": 96,
+        "mean_prob": 0.112,
+        "flagged_rate": 0.062
+      },
+      "sad": {
+        "n": 192,
+        "mean_prob": 0.253,
+        "flagged_rate": 0.234
+      },
+      "surprise": {
+        "n": 192,
+        "mean_prob": 0.255,
+        "flagged_rate": 0.24
+      }
+    },
+    "ASVP-ESD screams only (test)": {
+      "excited": {
+        "n": 22,
+        "mean_prob": 0.284,
+        "flagged_rate": 0.364
+      },
+      "excited (nonverbal)": {
+        "n": 23,
+        "mean_prob": 0.353,
+        "flagged_rate": 0.391
+      },
+      "fear (nonverbal)": {
+        "n": 132,
+        "mean_prob": 0.823,
+        "flagged_rate": 0.909
+      },
+      "happy": {
+        "n": 24,
+        "mean_prob": 0.339,
+        "flagged_rate": 0.458
+      },
+      "happy (nonverbal)": {
+        "n": 193,
+        "mean_prob": 0.22,
+        "flagged_rate": 0.223
+      },
+      "neutral": {
+        "n": 68,
+        "mean_prob": 0.192,
+        "flagged_rate": 0.162
+      },
+      "neutral (nonverbal)": {
+        "n": 28,
+        "mean_prob": 0.4,
+        "flagged_rate": 0.429
+      },
+      "pleasure": {
+        "n": 8,
+        "mean_prob": 0.073,
+        "flagged_rate": 0.0
+      },
+      "pleasure (nonverbal)": {
+        "n": 103,
+        "mean_prob": 0.438,
+        "flagged_rate": 0.505
+      }
+    }
+  },
+  "reference_previous_model": "Older AECI learned distress score (PANNs embedding + PCA + LR, leave-one-corpus-out): AUC 0.752 on CREMA-D, 0.846 on RAVDESS (different subsets; see eval_data/distress_clf_report.md)."
+}

@@ -1,0 +1,31 @@
+# AECI requirements.
+# torch / transformers / accelerate / peft / qwen-asr are deliberately NOT
+# pinned: keep the versions already working in your conda env (the ASR model
+# is sensitive to the transformers version). Install the rest with
+#   pip install -r requirements.txt
+#   pip install --no-deps panns-inference silero-vad
+# and watch pip's output for any line that changes torch or numpy.
+
+# --- already in your env (listed for completeness) ---
+# torch
+# transformers
+# accelerate
+# peft
+# qwen-asr
+
+# --- audio ---
+numpy
+scipy
+soundfile
+librosa
+sounddevice          # needs the PortAudio system library: sudo apt install libportaudio2
+torchlibrosa         # used by panns-inference
+matplotlib           # imported by panns-inference
+
+# --- UI ---
+streamlit>=1.39      # st.audio_input (browser microphone); >=1.45 for the sample_rate argument
+altair
+pandas
+
+# --- tests ---
+pytest

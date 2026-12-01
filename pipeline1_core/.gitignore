@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+recordings/
+tests/model_check_report.json
+.pytest_cache/

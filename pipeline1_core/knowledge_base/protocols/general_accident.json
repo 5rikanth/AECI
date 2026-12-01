@@ -1,0 +1,54 @@
+{
+  "category": "accident",
+  "subtype": "general_accident",
+  "protocol_id": "ACC-GEN-01",
+  "title": "General Accident Report and Victim Detail Capture",
+  "summary": "Identify that an accident occurred, preserve victim and hazard details, and avoid downgrading a short report to unknown merely because injuries are not yet described.",
+  "trigger_keywords": [
+    "accident",
+    "incident collision",
+    "crash",
+    "fell from height",
+    "workplace accident",
+    "industrial accident"
+  ],
+  "recognition_criteria": [
+    "Caller describes an unplanned collision, fall, machinery incident, crush event, or other accidental injury event.",
+    "Caller may be a victim, witness, family member, or Good Samaritan; record the caller separately from affected people.",
+    "Injury severity may be unknown at first contact; do not infer no injury from silence."
+  ],
+  "core_call_data": [
+    "Exact incident location and landmark",
+    "Nature of accident and whether it is ongoing",
+    "Number of affected people, if known",
+    "Injuries or symptoms for each person, only as stated",
+    "Entrapment, fire, smoke, fuel or electrical hazards, if stated"
+  ],
+  "dispatcher_actions": [
+    "Preserve the exact location, incident type, victim details and ambulance need for the dispatcher.",
+    "Add other services only when the transcript supports another hazard or operational need.",
+    "Keep unknown injury details unknown; do not invent injuries or victim counts."
+  ],
+  "caveats": [
+    "This is a call-information and retrieval aid, not a certified EMD card.",
+    "Local emergency dispatch and ambulance routing procedures vary by State/UT."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Guidelines for Cashless Treatment of Road Accident Victims Scheme, 2025",
+      "publisher": "Ministry of Road Transport and Highways, Government of India",
+      "url": "https://morth.nic.in/sites/default/files/notifications_document/2-Re-SO-2489%28E%29%20dated%204th%20June%2C%202025%28Guidelines%29-1.pdf",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Recognition and data-capture scope is grounded in MoRTH 2025 road-accident guidance and MHA ERSS-112 framework. Not validated as a licensed dispatch protocol."
+}

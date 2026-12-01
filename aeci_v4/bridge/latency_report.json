@@ -1,0 +1,96 @@
+{
+  "fake": false,
+  "no_qgen": false,
+  "model_load_s": 15.3,
+  "gpu_before_load_mib": 486,
+  "gpu_peak_mib": 5905,
+  "gpu_total_mib": 6144,
+  "turns": [
+    {
+      "turn": 1,
+      "seconds": 31.1,
+      "type": "personal_safety",
+      "severity": "high",
+      "services": [
+        "police"
+      ],
+      "IES": 40.0,
+      "model_calls": {
+        "asr": 0,
+        "extraction": 1,
+        "service": 1,
+        "conversation_llm": 1,
+        "implicit_stage2": 0,
+        "ser": 0,
+        "self_state": 1,
+        "question_generator": 1
+      },
+      "errors": []
+    },
+    {
+      "turn": 2,
+      "seconds": 31.1,
+      "type": "personal_safety",
+      "severity": "high",
+      "services": [
+        "police"
+      ],
+      "IES": 40.0,
+      "model_calls": {
+        "asr": 0,
+        "extraction": 2,
+        "service": 2,
+        "conversation_llm": 2,
+        "implicit_stage2": 0,
+        "ser": 0,
+        "self_state": 2,
+        "question_generator": 2
+      },
+      "errors": []
+    },
+    {
+      "turn": 3,
+      "seconds": 34.7,
+      "type": "personal_safety",
+      "severity": "high",
+      "services": [
+        "police"
+      ],
+      "IES": 40.0,
+      "model_calls": {
+        "asr": 0,
+        "extraction": 3,
+        "service": 3,
+        "conversation_llm": 3,
+        "implicit_stage2": 0,
+        "ser": 0,
+        "self_state": 3,
+        "question_generator": 3
+      },
+      "errors": []
+    },
+    {
+      "turn": 4,
+      "seconds": 39.0,
+      "type": "personal_safety",
+      "severity": "high",
+      "services": [
+        "police"
+      ],
+      "IES": 40.0,
+      "model_calls": {
+        "asr": 0,
+        "extraction": 4,
+        "service": 4,
+        "conversation_llm": 4,
+        "implicit_stage2": 0,
+        "ser": 0,
+        "self_state": 4,
+        "question_generator": 4
+      },
+      "errors": []
+    }
+  ],
+  "mean_turn_s": 34.0,
+  "max_turn_s": 39.0
+}

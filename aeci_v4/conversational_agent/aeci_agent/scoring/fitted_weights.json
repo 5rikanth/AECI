@@ -1,0 +1,32 @@
+{
+ "basis": "logistic regression fitted on SYNTHETIC labelled data (ih_train_v4 dialogues for credibility, all_emergencies_v2 transcripts for urgency); sound/voice-distress weights are expert priors. Not validated on real emergency calls.",
+ "credibility": {
+  "intercept": 1.0218,
+  "coef": {
+   "incident": 1.1795,
+   "help_request": 1.3956,
+   "severe": 0.9794,
+   "urgent_words": 0.9638,
+   "address_given": 0.852,
+   "ordinary_request": 0.4671,
+   "apology_wrong_number": -2.6718,
+   "prank_or_test": -1.566,
+   "info_question": -2.403,
+   "denial_fine": -1.3445,
+   "cant_talk": 0.7278,
+   "relative_pretext": 0.7266,
+   "probe_concerning_answer": 1.9627,
+   "probe_evaded": 0.4157,
+   "reassert_after_correction": 0.5809,
+   "retract_after_incident": 0.7665,
+   "very_short_call": 0.0419
+  },
+  "base_rate": 0.708,
+  "metrics_headline": "held-out AUC 0.947, accuracy 0.907 (synthetic dialogues)"
+ },
+ "urgency": {
+  "fitted": false,
+  "reason": "fitted accuracy 0.496 vs always-'high' 0.496: the dataset's severity labels are not learnable from the text (identical sentences carry medium, high AND critical labels), so the urgency score keeps expert points instead of fitted ones.",
+  "metrics_headline": "fit attempted: held-out accuracy 0.496 vs majority 0.496"
+ }
+}

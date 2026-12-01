@@ -1,0 +1,71 @@
+{
+  "category": "medical",
+  "subtype": "cardiac_arrest",
+  "protocol_id": "MED-CA-01",
+  "title": "Suspected Out-of-Hospital Cardiac Arrest",
+  "summary": "Recognize possible cardiac arrest as early as possible in the call and move directly to telephone-guided compression-only CPR, ahead of routine history-taking.",
+  "trigger_keywords": [
+    "not breathing", "unresponsive", "collapsed", "won't wake up",
+    "gasping", "turning blue", "no pulse", "unconscious", "cardiac arrest"
+  ],
+  "recognition_criteria": [
+    {
+      "cue": "Patient is unresponsive and not breathing normally, or breathing status cannot be confirmed.",
+      "notes": "This is treated as a maximal-response, life-threat call immediately, before further interrogation.",
+      "source_ref": "S1"
+    },
+    {
+      "cue": "Caller describes irregular, snoring, or gasping breaths after a collapse.",
+      "notes": "Dispatch guidance flags that callers frequently mistake agonal gasping for normal breathing, which can delay recognition of arrest and delay CPR instructions; the call-taker should probe specifically for normal vs. abnormal breathing rather than accepting 'they're breathing' at face value.",
+      "source_ref": "S2"
+    },
+    {
+      "cue": "A brief, generalized seizure-like episode can be the first visible sign of cardiac arrest.",
+      "notes": "Seizure activity should not automatically rule out arrest as a possibility.",
+      "source_ref": "S2"
+    }
+  ],
+  "dispatcher_actions": [
+    "Dispatch a maximal emergency medical response immediately once unresponsive + abnormal/absent breathing is reported, before completing a full history.",
+    "Stay on the line and tell the caller not to hang up.",
+    "Confirm the patient is on a firm, flat surface.",
+    "Give telephone-CPR (T-CPR) instructions: compression-only CPR for adult bystander callers, guiding hand placement (center of chest), rate, and depth verbally in short, simple steps.",
+    "Reassess breathing status through the call rather than only at the start, since presentation can be ambiguous."
+  ],
+  "caveats": [
+    "In roughly half of calls where dispatchers give CPR pre-arrival instructions, the patient turns out not to be in cardiac arrest; other conditions such as seizure, hypoglycemia, or intoxication can present similarly.",
+    "This entry reflects general T-CPR guidance; exact wording and step sequencing should follow the certified Emergency Medical Dispatch (EMD) protocol set actually licensed for deployment, not this summary."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "EMS Dispatch CPR Prearrival Instructions to Improve Survival From Out-of-Hospital Cardiac Arrest (AHA Scientific Statement)",
+      "publisher": "American Heart Association / Circulation",
+      "url": "https://www.ahajournals.org/doi/10.1161/cir.0b013e31823ee5fc",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S2",
+      "title": "2015 AHA ECC Guidelines Update, Part 2 — Dispatcher recognition of cardiac arrest and CPR instructions",
+      "publisher": "American Heart Association (summarized via ACLS Medical Training)",
+      "url": "https://www.aclsmedicaltraining.com/blog/2015-aha-ecc-guidelines-part-2",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S3",
+      "title": "Dispatcher instructions for bystander CPR and neurologically intact survival after witnessed OHCA (nationwide Japanese Utstein study)",
+      "publisher": "PMC / International Liaison Committee on Resuscitation (ILCOR) recommendation basis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8627004/",
+      "accessed": "2026-08-31"
+    },
+    {
+      "ref": "S4",
+      "title": "Telecommunicator CPR (T-CPR) Resources",
+      "publisher": "American Heart Association",
+      "url": "https://cpr.heart.org/en/resuscitation-science/telecommunicator-cpr",
+      "accessed": "2026-08-31"
+    }
+  ],
+  "verification_status": "Sourced from AHA scientific statements and peer-reviewed T-CPR outcome studies; not yet reviewed by a certified EMD instructor or the project's clinical advisor."
+}

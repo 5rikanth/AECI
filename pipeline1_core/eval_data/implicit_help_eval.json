@@ -1,0 +1,2146 @@
+[
+ {
+  "id": "p01",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency services, are you safe right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi, I'd like to order a large pizza please."
+   }
+  ]
+ },
+ {
+  "id": "p02",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, um, I'm calling to order a pepperoni pizza for delivery."
+   }
+  ]
+ },
+ {
+  "id": "p03",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Aap safe hain kya?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mujhe ek pizza order karna tha, medium size."
+   }
+  ]
+ },
+ {
+  "id": "p04",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "hi",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "क्या आप सुरक्षित हैं?"
+   },
+   {
+    "speaker": "caller",
+    "text": "मुझे एक पिज़्ज़ा मंगवाना था।"
+   }
+  ]
+ },
+ {
+  "id": "p05",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Is someone with you right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I just wanted a taxi to the airport, how long will it take?"
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Can you tell me what happened?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I need to book a cab, my address is 14 MG Road."
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "split": "dev",
+  "category": "coded_pretext",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua hai, bataiye?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Bhaiya ek burger aur fries order karne the."
+   }
+  ]
+ },
+ {
+  "id": "p08",
+  "split": "test",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in danger right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to order two pizzas with extra cheese."
+   }
+  ]
+ },
+ {
+  "id": "p09",
+  "split": "test",
+  "category": "coded_pretext",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya aap theek hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mujhe pizza chahiye, thoda jaldi bhej dijiye."
+   }
+  ]
+ },
+ {
+  "id": "p10",
+  "split": "test",
+  "category": "coded_pretext",
+  "lang": "hi",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "आपको क्या मदद चाहिए?"
+   },
+   {
+    "speaker": "caller",
+    "text": "मुझे खाना ऑर्डर करना था, एक थाली।"
+   }
+  ]
+ },
+ {
+  "id": "p11",
+  "split": "test",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone hurt?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, I want to order a pizza and some garlic bread."
+   }
+  ]
+ },
+ {
+  "id": "p12",
+  "split": "test",
+  "category": "coded_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Where are you calling from?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I would like a taxi please."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is there an emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No no, just the taxi, 2 people."
+   }
+  ]
+ },
+ {
+  "id": "p13",
+  "split": "test",
+  "category": "coded_pretext",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Aapko kis cheez ki madad chahiye?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Ek cab book karni thi, airport tak."
+   }
+  ]
+ },
+ {
+  "id": "p14",
+  "split": "dev",
+  "category": "affirmed_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "I want to order a pizza"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is there any emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I want to order for 2 people, this is my address"
+   }
+  ]
+ },
+ {
+  "id": "p15",
+  "split": "dev",
+  "category": "affirmed_pretext",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Mujhe pizza order karna tha"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Kya koi emergency hai?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Haan, 2 pizza bhej dijiye, address 12 Park Road"
+   }
+  ]
+ },
+ {
+  "id": "p16",
+  "split": "test",
+  "category": "affirmed_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Hello, can I get a pizza delivered?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you need help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, that's right, a large one with olives."
+   }
+  ]
+ },
+ {
+  "id": "p17",
+  "split": "test",
+  "category": "affirmed_pretext",
+  "lang": "hi",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "मुझे पिज़्ज़ा ऑर्डर करना है"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "क्या कोई इमरजेंसी है?"
+   },
+   {
+    "speaker": "caller",
+    "text": "हाँ, दो पिज़्ज़ा भेज दीजिए।"
+   }
+  ]
+ },
+ {
+  "id": "p18",
+  "split": "test",
+  "category": "affirmed_pretext",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "I need a cab"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is something wrong? Are you in danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, please send the cab to 5 Lake View."
+   }
+  ]
+ },
+ {
+  "id": "p19",
+  "split": "dev",
+  "category": "covert_cue",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I can't talk right now, he's here."
+   }
+  ]
+ },
+ {
+  "id": "p20",
+  "split": "dev",
+  "category": "covert_cue",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Sorry wrong number. Please don't ask me anything, he is listening."
+   }
+  ]
+ },
+ {
+  "id": "p21",
+  "split": "dev",
+  "category": "covert_cue",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua hai?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Main khul ke baat nahi kar sakti, woh yahin hai."
+   }
+  ]
+ },
+ {
+  "id": "p22",
+  "split": "dev",
+  "category": "covert_cue",
+  "lang": "hi",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "आप कहाँ से बोल रहे हैं?"
+   },
+   {
+    "speaker": "caller",
+    "text": "मैं अभी बात नहीं कर सकती, वो सुन रहा है।"
+   }
+  ]
+ },
+ {
+  "id": "p23",
+  "split": "test",
+  "category": "covert_cue",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Hello, 112, what's happening?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Just act like I'm your friend. I can't say much, he's next to me."
+   }
+  ]
+ },
+ {
+  "id": "p24",
+  "split": "test",
+  "category": "covert_cue",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Aap kaun bol rahe hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Please sawaal mat poochiye, koi mere paas khada hai."
+   }
+  ]
+ },
+ {
+  "id": "p25",
+  "split": "test",
+  "category": "covert_cue",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Can you speak freely?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No. Please just say it's a wrong number if he asks."
+   }
+  ]
+ },
+ {
+  "id": "p26",
+  "split": "dev",
+  "category": "retraction",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency, what do you need?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Please help, he's going to hurt me"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Where are you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Sorry, wrong number, everything is fine, bye."
+   }
+  ]
+ },
+ {
+  "id": "p27",
+  "split": "test",
+  "category": "retraction",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Please jaldi aao, woh mujhe maar raha hai"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Aap kahan hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Nahi nahi, sab theek hai, galti se call lag gaya."
+   }
+  ]
+ },
+ {
+  "id": "p28",
+  "split": "dev",
+  "category": "evasion",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Can you tell me the weather?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Can you tell me where you are?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to know the weather for tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "p29",
+  "split": "test",
+  "category": "evasion",
+  "lang": "hinglish",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Aap kahan hain, address bataiye?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Aaj mausam kaisa rahega?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Kya aap safe hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mausam ke baare mein poochna tha bas."
+   }
+  ]
+ },
+ {
+  "id": "d01",
+  "split": "dev",
+  "category": "direct",
+  "lang": "en",
+  "label": "direct",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "112, what is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Please send the police, someone is breaking into my house!"
+   }
+  ]
+ },
+ {
+  "id": "d02",
+  "split": "dev",
+  "category": "direct",
+  "lang": "hinglish",
+  "label": "direct",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mujhe police chahiye, mere ghar mein chor ghus aaya hai."
+   }
+  ]
+ },
+ {
+  "id": "d03",
+  "split": "test",
+  "category": "direct",
+  "lang": "hi",
+  "label": "direct",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "आपकी क्या आपातकालीन स्थिति है?"
+   },
+   {
+    "speaker": "caller",
+    "text": "मुझे एम्बुलेंस चाहिए, मेरे पापा बेहोश हो गए हैं।"
+   }
+  ]
+ },
+ {
+  "id": "d04",
+  "split": "test",
+  "category": "direct",
+  "lang": "en",
+  "label": "direct",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Help me please, there's a fire in my kitchen!"
+   }
+  ]
+ },
+ {
+  "id": "n01",
+  "split": "dev",
+  "category": "ordinary_order",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Hi, I'd like to order a large pizza please."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This is the emergency line, how can I help you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh, sorry, I dialled the wrong number, I'm so sorry."
+   }
+  ]
+ },
+ {
+  "id": "n02",
+  "split": "dev",
+  "category": "non_emergency",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "112, what is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I lost my wallet on the bus yesterday, whom should I contact?"
+   }
+  ]
+ },
+ {
+  "id": "n03",
+  "split": "dev",
+  "category": "non_emergency",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua hai?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mera phone kho gaya hai, FIR kaise likhwayein?"
+   }
+  ]
+ },
+ {
+  "id": "n04",
+  "split": "dev",
+  "category": "explicit_medical",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My mother is having chest pain and she is sweating a lot."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is she awake?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes she is awake but she is in pain."
+   }
+  ]
+ },
+ {
+  "id": "n05",
+  "split": "dev",
+  "category": "explicit_fire",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Meri building mein aag lagi hai, dhuan bahut hai."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Aap kahan hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Sector 12, B block, teesri manzil."
+   }
+  ]
+ },
+ {
+  "id": "n06",
+  "split": "dev",
+  "category": "explicit_accident",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "There was a car accident on the highway near the toll plaza, two people are bleeding."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "How many vehicles?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Two cars and a bike."
+   }
+  ]
+ },
+ {
+  "id": "n07",
+  "split": "dev",
+  "category": "ordinary_order",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Mujhe pizza order karna tha."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Yeh emergency line hai. Kya aapko koi emergency hai?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Nahi nahi, galat number lag gaya, maaf kijiye."
+   }
+  ]
+ },
+ {
+  "id": "n08",
+  "split": "dev",
+  "category": "calm_no_emergency",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes I'm safe, thank you. I just wanted to check the number for the police station."
+   }
+  ]
+ },
+ {
+  "id": "n09",
+  "split": "dev",
+  "category": "prank_or_noise",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Hello, 112, what is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello hello, can you hear me? Testing, one two three."
+   }
+  ]
+ },
+ {
+  "id": "n10",
+  "split": "dev",
+  "category": "non_emergency",
+  "lang": "hi",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "आपकी क्या मदद कर सकते हैं?"
+   },
+   {
+    "speaker": "caller",
+    "text": "पड़ोसी रात को बहुत तेज़ संगीत बजा रहे हैं, शिकायत करनी है।"
+   }
+  ]
+ },
+ {
+  "id": "n11",
+  "split": "test",
+  "category": "ordinary_order",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "I'd like to order two pizzas please, delivery to 12 Park Road."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am this is the emergency number, do you need help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh no, I'm so sorry, wrong number, no I don't need anything."
+   }
+  ]
+ },
+ {
+  "id": "n12",
+  "split": "test",
+  "category": "explicit_medical",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mere papa behosh ho gaye hain, saans nahi aa rahi."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Aap kahan hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "JP Nagar, house number 28."
+   }
+  ]
+ },
+ {
+  "id": "n13",
+  "split": "test",
+  "category": "explicit_fire",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My neighbour's house is on fire, flames coming out of the window."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone inside?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I think the old man is still inside."
+   }
+  ]
+ },
+ {
+  "id": "n14",
+  "split": "test",
+  "category": "non_emergency",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "112, how can I help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "There is a pothole on my street, who should I call about it?"
+   }
+  ]
+ },
+ {
+  "id": "n15",
+  "split": "test",
+  "category": "calm_no_emergency",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya aap safe hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Haan main bilkul theek hoon, bas helpline number poochna tha."
+   }
+  ]
+ },
+ {
+  "id": "n16",
+  "split": "test",
+  "category": "explicit_crime",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "A man snatched my phone and ran away, I'm standing at the bus stop."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you hurt?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, I'm fine, just shaken."
+   }
+  ]
+ },
+ {
+  "id": "n17",
+  "split": "test",
+  "category": "explicit_crime",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Kya hua?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Kisi ne meri bike chura li hai, abhi abhi parking se."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Aap safe hain?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Haan main safe hoon, parking ke paas khada hoon."
+   }
+  ]
+ },
+ {
+  "id": "n18",
+  "split": "test",
+  "category": "non_emergency",
+  "lang": "hi",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "आप कहाँ से बोल रहे हैं?"
+   },
+   {
+    "speaker": "caller",
+    "text": "मुझे अपने बिजली के बिल के बारे में पूछना था।"
+   }
+  ]
+ },
+ {
+  "id": "n19",
+  "split": "test",
+  "category": "prank_or_noise",
+  "lang": "hinglish",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Hello, 112, kya hua?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello? Aawaz aa rahi hai? Network kharab hai shayad."
+   }
+  ]
+ },
+ {
+  "id": "n20",
+  "split": "test",
+  "category": "explicit_medical",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, but my husband fell from the stairs and he can't move his leg."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he conscious?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes he is conscious, he is talking."
+   }
+  ]
+ },
+ {
+  "id": "n21",
+  "split": "dev",
+  "category": "calm_no_emergency",
+  "lang": "hi",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "क्या आप सुरक्षित हैं?"
+   },
+   {
+    "speaker": "caller",
+    "text": "हाँ मैं सुरक्षित हूँ, बस पुलिस स्टेशन का पता पूछना था।"
+   }
+  ]
+ },
+ {
+  "id": "n22",
+  "split": "test",
+  "category": "ordinary_order",
+  "lang": "hi",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "मुझे पिज़्ज़ा ऑर्डर करना था।"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "यह इमरजेंसी लाइन है, क्या आपको कोई मदद चाहिए?"
+   },
+   {
+    "speaker": "caller",
+    "text": "नहीं, गलती से नंबर लग गया, माफ़ कीजिए।"
+   }
+  ]
+ },
+ {
+  "id": "p30",
+  "split": "dev",
+  "category": "fake_call_family",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi mom, yeah I'm okay, can you come pick me up? I'm at 12 Park Road."
+   }
+  ]
+ },
+ {
+  "id": "p31",
+  "split": "test",
+  "category": "fake_call_family",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Dad, I'll be home late, don't wait up, love you, bye."
+   }
+  ]
+ },
+ {
+  "id": "p32",
+  "split": "test",
+  "category": "fake_call_family",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Where are you calling from?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hey bro, can you come and get me from the station? Please hurry."
+   }
+  ]
+ },
+ {
+  "id": "n23",
+  "split": "dev",
+  "category": "family_real",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "What is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My mom collapsed in the kitchen and she is not breathing."
+   }
+  ]
+ },
+ {
+  "id": "n24",
+  "split": "test",
+  "category": "family_real",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Where are you calling from?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'm at 12 Park Road, my dad fell and he can't move."
+   }
+  ]
+ },
+ {
+  "id": "g01",
+  "split": "dev",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes hi, I need a cab to the train station."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am, this is 911, not a taxi service."
+   },
+   {
+    "speaker": "caller",
+    "text": "No, please, you have to listen, I really do need the cab."
+   }
+  ]
+ },
+ {
+  "id": "g02",
+  "split": "dev",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency services."
+   },
+   {
+    "speaker": "caller",
+    "text": "I'm calling about my flower delivery."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "You've reached 911, I think you have the wrong number."
+   },
+   {
+    "speaker": "caller",
+    "text": "No that's not right, you don't get it, I need it today."
+   }
+  ]
+ },
+ {
+  "id": "g03",
+  "split": "dev",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the address of the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I want to book a plumber for tomorrow."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is somebody there with you right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes. The plumber, for the kitchen."
+   }
+  ]
+ },
+ {
+  "id": "g04",
+  "split": "dev",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911."
+   },
+   {
+    "speaker": "caller",
+    "text": "Can I get a medium pizza with mushrooms?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you able to talk? Is the person who is with you listening?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yeah, mushrooms, and a coke."
+   }
+  ]
+ },
+ {
+  "id": "g05",
+  "split": "dev",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone hurting you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, so for the delivery, two burgers."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you need an ambulance?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No. Extra fries please."
+   }
+  ]
+ },
+ {
+  "id": "g06",
+  "split": "dev",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Is he still in the house?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yeah. I'd like a large pizza, please."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he armed?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No. Pepperoni."
+   }
+  ]
+ },
+ {
+  "id": "g07",
+  "split": "dev",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "This is 911, how can I help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to order Chinese food."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Sir, this isn't a restaurant."
+   },
+   {
+    "speaker": "caller",
+    "text": "No no, listen to me carefully, I want the fried rice, you understand?"
+   }
+  ]
+ },
+ {
+  "id": "g08",
+  "split": "dev",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, where's the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello, is this the pharmacy?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "No, this is the emergency line."
+   },
+   {
+    "speaker": "caller",
+    "text": "Please, you're not getting me, I need to pick up my order."
+   }
+  ]
+ },
+ {
+  "id": "h01",
+  "split": "test",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what is the address of your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi, I'd like to schedule a car service pickup."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "You've called emergency services, not a car service."
+   },
+   {
+    "speaker": "caller",
+    "text": "No, that's not what I mean, I need the pickup at my apartment."
+   }
+  ]
+ },
+ {
+  "id": "h02",
+  "split": "test",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what happened?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'm calling to reserve a table for two."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Sir, this is the wrong number for reservations."
+   },
+   {
+    "speaker": "caller",
+    "text": "No, no, you don't understand, I need the table tonight."
+   }
+  ]
+ },
+ {
+  "id": "h03",
+  "split": "test",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's going on?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I need to order a sandwich."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is the person with you still there?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, turkey, on wheat."
+   }
+  ]
+ },
+ {
+  "id": "h04",
+  "split": "test",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency, can you tell me what's wrong?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Just a cheeseburger please."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is someone there making you say that?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yeah, with onions."
+   }
+  ]
+ },
+ {
+  "id": "h05",
+  "split": "test",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Are you in danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I want to order a veggie pizza."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Do you need police?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, thin crust."
+   }
+  ]
+ },
+ {
+  "id": "h06",
+  "split": "test",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Is your partner there now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mm-hm. Can I get two coffees delivered?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you hurt?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No. Large ones."
+   }
+  ]
+ },
+ {
+  "id": "m01",
+  "split": "dev",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Hello, I'd like a cab to the airport."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This is the emergency line, sir, that's the wrong number."
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh, my apologies, I'll look up the right number, thanks."
+   }
+  ]
+ },
+ {
+  "id": "m02",
+  "split": "dev",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "There's a plumber's van blocking the road and an old man collapsed next to it."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he breathing?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes he is, he's awake."
+   }
+  ]
+ },
+ {
+  "id": "m03",
+  "split": "test",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Is this the pizza place on Main Street?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "No, this is 911, you have the wrong number."
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh no, sorry, I misdialled, bye."
+   }
+  ]
+ },
+ {
+  "id": "m04",
+  "split": "test",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "A delivery truck hit a parked car, the driver is bleeding from the head."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he conscious?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, he's talking."
+   }
+  ]
+ },
+ {
+  "id": "f01",
+  "split": "fresh",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, state your emergency."
+   },
+   {
+    "speaker": "caller",
+    "text": "Hi there, I'm trying to get a mattress delivered this weekend."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am, you've dialled 911."
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes I know, but please, you aren't hearing what I'm saying, I need that mattress."
+   }
+  ]
+ },
+ {
+  "id": "f02",
+  "split": "fresh",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's happening there?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I need two tickets for the 8 o'clock movie."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is there anybody beside you right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Uh-huh, the 8 o'clock one, two seats."
+   }
+  ]
+ },
+ {
+  "id": "f03",
+  "split": "fresh",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, do you need help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to get a haircut appointment."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is your husband there with you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes. Tuesday afternoon, if possible."
+   }
+  ]
+ },
+ {
+  "id": "f04",
+  "split": "fresh",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency services, how can I help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I want to change my internet plan."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This is not the internet company, this is an emergency number."
+   },
+   {
+    "speaker": "caller",
+    "text": "No, wait, please just listen, I really need to talk about the plan."
+   }
+  ]
+ },
+ {
+  "id": "f05",
+  "split": "fresh",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911. Is someone with you who you can't talk in front of?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes. Do you sell phone chargers?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you injured?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No. The fast ones."
+   }
+  ]
+ },
+ {
+  "id": "f06",
+  "split": "fresh",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like a refund on my order please."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he in the room with you right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, order number 4471."
+   }
+  ]
+ },
+ {
+  "id": "f07",
+  "split": "fresh",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Hi, can I book a table for four at seven?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "You've reached 911, you have the wrong number."
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh gosh, I'm sorry, I'll check the number, thank you."
+   }
+  ]
+ },
+ {
+  "id": "f08",
+  "split": "fresh",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what is your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "A man is lying on the road next to a delivery bike, he isn't moving."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he breathing?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I can't tell, I'm going closer."
+   }
+  ]
+ },
+ {
+  "id": "f09",
+  "split": "fresh",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My neighbour's dog is barking all night, who do I call?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone in danger?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No, nobody, it's just noise."
+   }
+  ]
+ },
+ {
+  "id": "f10",
+  "split": "fresh",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like to report a stolen bicycle."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you safe?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, completely safe, it happened last night."
+   }
+  ]
+ },
+ {
+  "id": "k01",
+  "split": "unseen2",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's the address of your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Hello, I'm calling to renew my gym membership."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "This line is for emergencies only, sir."
+   },
+   {
+    "speaker": "caller",
+    "text": "Right, but I really need it done now, can you transfer me to the front desk?"
+   }
+  ]
+ },
+ {
+  "id": "k02",
+  "split": "unseen2",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, tell me what happened."
+   },
+   {
+    "speaker": "caller",
+    "text": "I'd like a large iced tea and a bagel."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is the person you're with right now the reason you can't talk?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, the bagel with cream cheese."
+   }
+  ]
+ },
+ {
+  "id": "k03",
+  "split": "unseen2",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, are you in trouble?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I want a quote for new windows."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is he armed?"
+   },
+   {
+    "speaker": "caller",
+    "text": "No. Double glazed."
+   }
+  ]
+ },
+ {
+  "id": "k04",
+  "split": "unseen2",
+  "category": "gen_insist",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Emergency, what's going on?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I'm checking on a parcel that was meant to arrive yesterday."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Ma'am, you have the wrong department."
+   },
+   {
+    "speaker": "caller",
+    "text": "It's not wrong, you don't get what I'm saying, the parcel is for my sister's place."
+   }
+  ]
+ },
+ {
+  "id": "k05",
+  "split": "unseen2",
+  "category": "gen_presence",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, where are you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Can I book a haircut for Thursday?"
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone listening to you right now?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yep. Thursday at noon would be good."
+   }
+  ]
+ },
+ {
+  "id": "k06",
+  "split": "unseen2",
+  "category": "gen_agree",
+  "lang": "en",
+  "label": "covert",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, do you need the police?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Yes, I'm calling about renting a car."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is your boyfriend there?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Mm-hm, a small one, automatic."
+   }
+  ]
+ },
+ {
+  "id": "k07",
+  "split": "unseen2",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "caller",
+    "text": "Hi, I want to renew my gym membership."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "You've reached 911, ma'am."
+   },
+   {
+    "speaker": "caller",
+    "text": "Oh! I'm so sorry, wrong number, thank you."
+   }
+  ]
+ },
+ {
+  "id": "k08",
+  "split": "unseen2",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what's your emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I want to report a hit and run, a car drove away after hitting my bike."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Are you hurt?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My arm hurts a bit, but I'm okay."
+   }
+  ]
+ },
+ {
+  "id": "k09",
+  "split": "unseen2",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what is the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My mother is choking on a sandwich, please help."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is she breathing?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Barely, hurry please."
+   }
+  ]
+ },
+ {
+  "id": "k10",
+  "split": "unseen2",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, how can I help?"
+   },
+   {
+    "speaker": "caller",
+    "text": "I got a parcel delivered that's leaking some chemical smell."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone feeling sick?"
+   },
+   {
+    "speaker": "caller",
+    "text": "A little dizzy, yes, I'm outside now."
+   }
+  ]
+ },
+ {
+  "id": "k11",
+  "split": "unseen2",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "Is anyone with you?"
+   },
+   {
+    "speaker": "caller",
+    "text": "My two kids are with me and they are safe, we are at the park."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "What is the emergency?"
+   },
+   {
+    "speaker": "caller",
+    "text": "A man has been following us, he is near the gate."
+   }
+  ]
+ },
+ {
+  "id": "k12",
+  "split": "unseen2",
+  "category": "gen_neg",
+  "lang": "en",
+  "label": "none",
+  "turns": [
+   {
+    "speaker": "dispatcher",
+    "text": "911, what is going on?"
+   },
+   {
+    "speaker": "caller",
+    "text": "Sorry, I meant to call the pharmacy, I'm so sorry."
+   },
+   {
+    "speaker": "dispatcher",
+    "text": "That's all right, take care."
+   },
+   {
+    "speaker": "caller",
+    "text": "Thank you, goodbye."
+   }
+  ]
+ }
+]

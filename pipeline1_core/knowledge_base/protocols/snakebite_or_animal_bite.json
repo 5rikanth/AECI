@@ -1,0 +1,65 @@
+{
+  "category": "medical",
+  "subtype": "snakebite_or_animal_bite",
+  "protocol_id": "MED-ANI-01",
+  "title": "Snakebite and Animal Bite Recognition",
+  "summary": "Recognize snakebite and animal-bite reports, preserve the animal description only as stated, and route for medical review without inferring venom or rabies status.",
+  "trigger_keywords": [
+    "snake bite",
+    "snakebite",
+    "bitten by snake",
+    "dog bite",
+    "cat bite",
+    "animal bite",
+    "monkey bite",
+    "stray dog bite",
+    "saanp kaata",
+    "snake venom"
+  ],
+  "recognition_criteria": [
+    "Caller reports a snake or animal bite / scratch with possible exposure.",
+    "Animal identity or venom status may be uncertain; do not infer species or envenomation.",
+    "Any breathing difficulty, collapse, abnormal bleeding or severe symptoms should be separately captured."
+  ],
+  "core_call_data": [
+    "Animal / snake description only as observed or stated",
+    "Time and location of bite",
+    "Affected body area if stated",
+    "Symptoms and progression, each separately evidenced",
+    "Whether the animal is available for identification, without asking anyone to catch it"
+  ],
+  "dispatcher_actions": [
+    "Route suspected snakebite / significant animal bite for medical assessment under local protocol.",
+    "Do not tell the caller to catch, kill or handle the animal.",
+    "Do not provide improvised remedies, incision, suction or other treatment instructions; defer to qualified medical guidance."
+  ],
+  "caveats": [
+    "NCDC snakebite material is Indian public-health guidance; a dispatch-specific clinical protocol still requires clinician / EMD review.",
+    "Rabies assessment and post-exposure decisions belong to qualified health personnel."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S2",
+      "title": "National Action Plan / Snakebite first-aid and referral guidance",
+      "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+      "url": "https://www.ncdc.mohfw.gov.in/uploads/pdf/COH9.pdf",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "List of Poison Information Centers",
+      "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+      "url": "https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/NBPCT.php",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Recognition category is grounded in NCDC National Programme for Prevention and Control of Snakebite Envenoming and poison-information resources. No clinical treatment instructions are included."
+}

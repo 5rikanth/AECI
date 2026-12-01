@@ -1,0 +1,1920 @@
+{
+  "call_id": "bf855487",
+  "timestamp": "2026-11-10T14:40:16",
+  "incident": true,
+  "input": {
+    "typed_transcript": true
+  },
+  "input_label": "conversational_agent",
+  "stages": {
+    "asr": {
+      "status": "skipped",
+      "message": "typed text, no ASR",
+      "data": null
+    },
+    "acoustic": {
+      "status": "skipped",
+      "message": "no audio",
+      "data": null
+    },
+    "extraction": {
+      "status": "ok",
+      "data": {
+        "emergency_type": "personal_safety",
+        "severity": "high",
+        "required_service": "unknown",
+        "location": "House/building number 28; third main road; first cross; Anjanapura",
+        "injuries": null,
+        "people_involved": "someone; the caller (the caller)",
+        "additional_information": null,
+        "affected_people": [
+          {
+            "id": "P1",
+            "role": "other",
+            "description": "someone",
+            "age_group": null,
+            "evidence": "someone is trying to break out",
+            "evidence_verified": true,
+            "source_turn": 2,
+            "source_text": "Someone is trying to break out and I need help.",
+            "is_caller": false,
+            "conditions": [],
+            "medical_condition": "unknown",
+            "possibly_trapped": null,
+            "entrapment_status": "not_reported",
+            "visible_injury": {
+              "evidence": "nobody is injured no",
+              "evidence_verified": true,
+              "source_turn": 11,
+              "status": "none_reported"
+            },
+            "identity_key": "other:someone"
+          },
+          {
+            "id": "P2",
+            "role": "caller",
+            "description": "the caller",
+            "age_group": null,
+            "evidence": "I have to post",
+            "evidence_verified": true,
+            "source_turn": 4,
+            "source_text": "I have to post.",
+            "is_caller": true,
+            "conditions": [],
+            "medical_condition": "unknown",
+            "possibly_trapped": null,
+            "entrapment_status": "not_reported",
+            "identity_key": "caller"
+          }
+        ],
+        "required_services": [],
+        "caller_self_trapped": [],
+        "vehicle_details": [],
+        "unverified_claims": [],
+        "assessment_prompts": [],
+        "services_to_assess": [],
+        "hazard_status": {
+          "fire_status": "none",
+          "smoke": false,
+          "flame_observed": null,
+          "evidence": null,
+          "source_turn": null,
+          "summary": null,
+          "setting": "both",
+          "fire_status_detail": "none"
+        },
+        "occupant_count": null,
+        "location_details": {
+          "incident_location": {
+            "components": [
+              {
+                "type": "house_number",
+                "value": "28",
+                "label": "House/building number 28",
+                "raw_text": "house number 28",
+                "raw_context": "I live at house number 28, third main road, first",
+                "relation": null,
+                "asr_uncertain": false,
+                "confidence": "high",
+                "source_turn": 8,
+                "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+                "status": "current"
+              },
+              {
+                "type": "main",
+                "value": "third",
+                "label": "third main road",
+                "raw_text": "third main",
+                "raw_context": "ive at house number 28, third main road, first cross Anjan",
+                "relation": null,
+                "asr_uncertain": false,
+                "confidence": "high",
+                "source_turn": 8,
+                "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+                "status": "current"
+              },
+              {
+                "type": "cross",
+                "value": "first",
+                "label": "first cross",
+                "raw_text": "first cross",
+                "raw_context": "er 28, third main road, first cross Anjanapura.",
+                "relation": null,
+                "asr_uncertain": false,
+                "confidence": "high",
+                "source_turn": 8,
+                "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+                "status": "current"
+              },
+              {
+                "type": "named_place",
+                "value": "Anjanapura",
+                "label": "Anjanapura",
+                "raw_text": "Anjanapura",
+                "raw_context": "irst cross Anjanapura.",
+                "relation": null,
+                "asr_uncertain": false,
+                "confidence": "high",
+                "source_turn": 8,
+                "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+                "status": "current"
+              }
+            ],
+            "summary": "House/building number 28; third main road; first cross; Anjanapura",
+            "uncertain_components": []
+          },
+          "caller_position": {
+            "relation": "unknown",
+            "evidence": null,
+            "source_turn": null
+          },
+          "note": "Components are quoted from caller turns; ASR-heard proper nouns are preserved verbatim, never corrected."
+        },
+        "incident_established": true,
+        "emergency_validation": {
+          "status": "supported",
+          "model_emergency_type": "personal_safety",
+          "model_severity": "high",
+          "grounded_evidence": {
+            "medical": [],
+            "crash": [],
+            "hazard": [],
+            "other": []
+          },
+          "reason": null,
+          "note": "The extractor's label is accepted only when the caller's own words support it."
+        },
+        "symptoms": null,
+        "model_additional_information": "The caller is safe and no injuries were reported.",
+        "caller_role": {
+          "role": "unknown",
+          "evidence": null,
+          "source_turn": null
+        },
+        "confirmed_by_answer": []
+      },
+      "elapsed_s": 13.298,
+      "stage": "extraction"
+    },
+    "service": {
+      "status": "ok",
+      "data": {
+        "source_category": "personal_safety",
+        "used_fallback_kb_search": false,
+        "adapter_used": true,
+        "adapter_path": "D:\\Final_year_project\\claude_finetune\\files\\service_recommender_v2_lora",
+        "recommended_service": "police",
+        "recommended_services": [
+          "police"
+        ],
+        "service_details": [
+          {
+            "service": "police",
+            "sources": [
+              "service_adapter"
+            ],
+            "reason": null,
+            "evidence": null,
+            "evidence_verified": null,
+            "inferred_from_scores_only": false
+          }
+        ],
+        "multiple_unresolved": false,
+        "service_notes": [],
+        "adapter_agreement": {
+          "status": "ok",
+          "consistent": true,
+          "label": "police",
+          "label_score": 0.9563858853565489,
+          "top_by_score": "police",
+          "top_score": 0.9564,
+          "note": null
+        },
+        "adapter_label": "police",
+        "severity_adjustment": "high",
+        "reasoning": "The caller mentions being followed and threatened, indicating a severe personal safety concern.",
+        "service_scores": {
+          "ambulance": 0.0026862911225156174,
+          "police": 0.9563858853565489,
+          "fire_brigade": 0.0006583039510541463,
+          "rescue": 0.00011802739474311729,
+          "multiple": 0.002484413156611795,
+          "unknown": 0.03766707901852627
+        }
+      },
+      "elapsed_s": 11.485,
+      "stage": "service"
+    },
+    "conversation": {
+      "status": "ok",
+      "data": {
+        "deterministic": {
+          "caller_word_count": 42,
+          "speech_duration_s": null,
+          "words_per_speech_second": null,
+          "multi_turn": true,
+          "conversation_cues": [],
+          "implicit_cues": [
+            {
+              "cue": "safety_question_avoided",
+              "component": "implicit_help",
+              "strength": 30,
+              "evidence": [
+                "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+              ],
+              "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+              "tier": "context_only"
+            }
+          ],
+          "ordinary_incident_report": false,
+          "contextual_help": {
+            "implicit_help_score": 30,
+            "level": "weak",
+            "signals": [
+              "safety_question_avoided"
+            ],
+            "evidence": [
+              "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+            ],
+            "suppressed": [],
+            "direct_help_affirmation": {
+              "present": false,
+              "evidence": [],
+              "note": "The caller said yes to a dispatcher's 'do you need help?'. This is preserved as conversational evidence; it does not describe an incident."
+            },
+            "ambiguous_help_pattern": false,
+            "direct_service_affirmation": {
+              "present": false,
+              "evidence": [],
+              "note": "The caller said yes when asked whether a service is needed, or said the other person has a weapon. Kept as evidence for the dispatcher to assess; it is not an incident description and dispatches nothing."
+            }
+          },
+          "suppressed_coded_requests": [],
+          "question_answer": {
+            "status": "ok",
+            "data": {
+              "n_questions": 4,
+              "n_non_answers": 0,
+              "n_minimal_answers": 0,
+              "repeated_questions": []
+            }
+          }
+        },
+        "llm": {
+          "status": "ok",
+          "data": {
+            "raw": {
+              "implicit_help_seeking": false,
+              "implicit_quotes": [],
+              "implicit_reason": null,
+              "contradiction": false,
+              "contradiction_quotes": [],
+              "context_change": false,
+              "context_change_quotes": []
+            },
+            "implicit_help_seeking": {
+              "flagged": false,
+              "supported": false,
+              "quotes": [],
+              "unverified_quotes": []
+            },
+            "contradiction": {
+              "flagged": false,
+              "supported": false,
+              "quotes": [],
+              "unverified_quotes": []
+            },
+            "context_change": {
+              "flagged": false,
+              "supported": false,
+              "quotes": [],
+              "unverified_quotes": []
+            },
+            "implicit_reason": null
+          }
+        },
+        "conversation_cues": [],
+        "implicit_cues": [
+          {
+            "cue": "safety_question_avoided",
+            "component": "implicit_help",
+            "strength": 30,
+            "evidence": [
+              "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+            ],
+            "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+            "tier": "context_only"
+          }
+        ],
+        "suppressed_cues": []
+      },
+      "elapsed_s": 5.606,
+      "stage": "conversation"
+    },
+    "protocol": {
+      "status": "ok",
+      "data": {
+        "matches": [
+          {
+            "protocol_id": "VIO-DV-01",
+            "title": "Domestic Violence / Active Violence Call Handling",
+            "category": "violence",
+            "priority": "critical",
+            "match_type": "category",
+            "match_strength": 0.7,
+            "matched_keywords": [],
+            "summary": "Prioritize caller and victim safety over evidence-gathering, treat every domestic call as carrying weapon risk until confirmed otherwise, and switch to indirect questioning if the caller cannot speak freely.",
+            "dispatcher_actions": [
+              "Give the responding officers all available information before they arrive, in order of importance: weapons, suspect location/description, children present, injuries.",
+              "Assign backup/priority dispatch to domestic calls at the same level as any other in-progress emergency.",
+              "If it is safe for the caller to act: advise separating from the suspect, locking doors and windows, and not letting the suspect back in.",
+              "Avoid leading or judgmental questions; maintain a calm, non-blaming tone throughout."
+            ],
+            "n_sources": 5,
+            "verification_status": "Sourced from US law-enforcement and dispatch-training protocols; not yet reviewed against Indian legal procedure or the project's ethics/domain advisor. Flagged as the highest-sensitivity category in the knowledge base.",
+            "file": "violence_emergency.json",
+            "retrieval_reason": "Default protocol for the incident category (no more specific keyword matched).",
+            "retrieval_only": true
+          }
+        ],
+        "signals_used": [],
+        "signal_audit": [
+          "not enough alone to retrieve SIL-01/VIO-DV-01: ['safety_question_avoided']"
+        ],
+        "context_audit": []
+      },
+      "elapsed_s": 0.003,
+      "stage": "protocol"
+    }
+  },
+  "timings": {
+    "text_agents_s": 31.87,
+    "total_s": 41.1
+  },
+  "risk": {
+    "components": {
+      "text": {
+        "status": "ok",
+        "score": 75.0,
+        "coverage": 1.0,
+        "explanation": "max 75",
+        "subscores": [
+          {
+            "name": "severity",
+            "score": 75,
+            "detail": "stated severity 'high' (extractor)"
+          }
+        ],
+        "message": null
+      },
+      "acoustic": {
+        "status": "unavailable",
+        "score": null,
+        "coverage": 0.0,
+        "explanation": "",
+        "subscores": [],
+        "message": "Acoustic agent did not run."
+      },
+      "conversation": {
+        "status": "ok",
+        "score": 0.0,
+        "coverage": 1.0,
+        "explanation": "no cues detected",
+        "subscores": [],
+        "message": null
+      },
+      "implicit_help": {
+        "status": "ok",
+        "score": 30.0,
+        "coverage": 1.0,
+        "explanation": "max 30",
+        "subscores": [
+          {
+            "name": "safety_question_avoided",
+            "score": 30.0,
+            "detail": "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer) -- deterministic dispatcher-turn context; no standalone keyword trigger"
+          }
+        ],
+        "message": null
+      },
+      "asr": {
+        "status": "skipped",
+        "score": null,
+        "coverage": 0.0,
+        "explanation": "",
+        "subscores": [],
+        "message": "typed text, no ASR"
+      },
+      "protocol": {
+        "status": "ok",
+        "score": 70.0,
+        "coverage": 1.0,
+        "explanation": "priority points x match strength of best-matching protocol",
+        "subscores": [
+          {
+            "name": "VIO-DV-01",
+            "score": 70.0,
+            "detail": "Domestic Violence / Active Violence Call Handling [critical, category]"
+          }
+        ],
+        "message": null
+      }
+    },
+    "composite": {
+      "name": "Incident Evidence Strength",
+      "version": 2,
+      "score": 49.0,
+      "band": "Weak",
+      "evidence_coverage": 100.0,
+      "measurement_coverage": 100.0,
+      "coverage_note": "share of the applicable measurement channels that could be run; it says nothing about how strong the evidence is",
+      "low_coverage": false,
+      "rows": [
+        {
+          "component": "text",
+          "label": "Caller-stated facts (grounded)",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "contributing",
+          "effective_weight": 0.7586,
+          "score": 40.0,
+          "contribution": 37.17,
+          "coverage": 1.0,
+          "explanation": "1 ledger entry: personal_safety reported by caller (standalone channel score 40.0; contribution = this channel's share of the overall IES)",
+          "message": null
+        },
+        {
+          "component": "acoustic",
+          "label": "Acoustic corroboration",
+          "weight": 0.0,
+          "status": "not_applicable",
+          "outcome": "not_applicable",
+          "effective_weight": 0,
+          "score": null,
+          "contribution": 0,
+          "coverage": 0.0,
+          "explanation": "not applicable (excluded, neutral)",
+          "message": "No audio for this call (typed text)."
+        },
+        {
+          "component": "conversation",
+          "label": "Conversational cues",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "measured_zero",
+          "effective_weight": 0,
+          "score": 0.0,
+          "contribution": 0,
+          "coverage": 1.0,
+          "explanation": "measured, nothing detected (neutral: not evidence against the incident)",
+          "message": null
+        },
+        {
+          "component": "implicit_help",
+          "label": "Implicit help-seeking cues",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "contributing",
+          "effective_weight": 0.2414,
+          "score": 15.0,
+          "contribution": 11.83,
+          "coverage": 1.0,
+          "explanation": "1 ledger entry: safety_question_avoided (standalone channel score 15.0; contribution = this channel's share of the overall IES)",
+          "message": null
+        },
+        {
+          "component": "asr",
+          "label": "ASR reliability",
+          "weight": 0.0,
+          "status": "metadata",
+          "effective_weight": 0.0,
+          "score": null,
+          "contribution": 0.0,
+          "coverage": 0.0,
+          "explanation": "Not emergency evidence. Used per fact in Extraction Confidence.",
+          "message": null
+        },
+        {
+          "component": "protocol",
+          "label": "Protocol / context",
+          "weight": 0.0,
+          "status": "metadata",
+          "effective_weight": 0.0,
+          "score": null,
+          "contribution": 0.0,
+          "coverage": 0.0,
+          "explanation": "Retrieval metadata derived from the same text; never independent evidence.",
+          "message": null
+        }
+      ],
+      "formula": "IES = 100 x (1 - prod_i(1 - s_i)) over the de-duplicated, grounded evidence ledger (noisy-OR; heuristic, not a probability)",
+      "band_basis": "Because IES = 1 - prod(1 - s): a bare incident report alone = 40 (Weak); a report plus one clearly stated injury (~0.35-0.45) = 61-67 (Moderate); a report plus an injury plus entrapment or a confirmed hazard >= 75 (Strong); below 25 there is no grounded emergency fact. Cut-offs 75/50/25 are quartile-style wording bands, not decision thresholds and not calibrated.",
+      "disclaimer": "Heuristic indicators, 0-100. Incident Evidence Strength is not a probability that an emergency is occurring; Extraction Confidence is not accuracy; neither is statistically calibrated; severity is separate. The dispatcher makes the decision.",
+      "renormalized": false,
+      "available_weight": 1.0,
+      "aggregation": "noisy_or_over_deduplicated_ledger",
+      "ledger": [
+        {
+          "channel": "text",
+          "kind": "incident_report",
+          "concept": "incident_report",
+          "subject": "incident",
+          "fact": "personal_safety reported by caller",
+          "strength": 0.4,
+          "hedged": false,
+          "turn": 8,
+          "evidence": "I live at house number 28, third main road, first cross Anjanapura.",
+          "source": "incident_facts (caller words) + extractor emergency_type",
+          "dedupe_key": "incident_report",
+          "detail": null,
+          "id": "E1",
+          "evidence_mass": 0.5108,
+          "effective_weight": 0.7586,
+          "attribution_points": 37.17,
+          "leave_one_out_drop": 34.0
+        },
+        {
+          "channel": "implicit_help",
+          "kind": "cue",
+          "concept": "safety_question_avoided",
+          "subject": "dialogue",
+          "fact": "safety_question_avoided",
+          "strength": 0.15,
+          "hedged": false,
+          "turn": null,
+          "evidence": "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)",
+          "source": "conversation agent (implicit_cues)",
+          "dedupe_key": "implicit_help|safety_question_avoided",
+          "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+          "id": "E2",
+          "evidence_mass": 0.1625,
+          "effective_weight": 0.2414,
+          "attribution_points": 11.83,
+          "leave_one_out_drop": 9.0
+        }
+      ],
+      "duplicates_removed": [],
+      "excluded_components": [
+        {
+          "component": "acoustic",
+          "status": "not_applicable",
+          "reason": "No audio for this call (typed text).",
+          "effect_on_IES": "none (excluded; neutral)"
+        },
+        {
+          "component": "asr",
+          "status": "metadata",
+          "reason": "reliability input to Extraction Confidence",
+          "effect_on_IES": "none"
+        },
+        {
+          "component": "protocol",
+          "status": "metadata",
+          "reason": "retrieval metadata, not independent evidence",
+          "effect_on_IES": "none"
+        }
+      ],
+      "non_evidence_cues": [],
+      "rejected_from_ledger": [],
+      "ies_audit": {
+        "ies": 49.0,
+        "recomputed_from_evidence_mass": 49.0,
+        "matches": true,
+        "sum_of_attribution_points": 49.0,
+        "n_ledger_entries": 2,
+        "note": "attribution points split the final IES in proportion to each fact's evidence mass -ln(1-s); they are a faithful decomposition of the noisy-OR, not additive weights of a weighted average"
+      },
+      "strongest_evidence": [
+        {
+          "id": "E1",
+          "fact": "personal_safety reported by caller",
+          "strength": 0.4,
+          "turn": 8,
+          "evidence": "I live at house number 28, third main road, first cross Anjanapura."
+        },
+        {
+          "id": "E2",
+          "fact": "safety_question_avoided",
+          "strength": 0.15,
+          "turn": null,
+          "evidence": "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+        }
+      ],
+      "conflicts_and_unsupported": [],
+      "legacy_weighted_score": 46.9,
+      "measurements": {
+        "incident_evidence_strength": {
+          "score": 49.0,
+          "band": "Weak",
+          "formula": "IES = 100 x (1 - prod_i(1 - s_i)) over the de-duplicated, grounded evidence ledger (noisy-OR; heuristic, not a probability)",
+          "measures": "how strongly grounded, de-duplicated evidence supports an incident"
+        },
+        "extraction_confidence": {
+          "score": 100.0,
+          "band": "High",
+          "components": [
+            {
+              "component": "fact_confidence",
+              "score": 100.0,
+              "base_weight": 0.4,
+              "effective_weight": 0.4,
+              "contribution": 40.0,
+              "explanation": "strength-weighted mean of per-fact confidence (grounding x that fact's own ASR reliability)"
+            },
+            {
+              "component": "claim_agreement",
+              "score": 100.0,
+              "base_weight": 0.2,
+              "effective_weight": 0.2,
+              "contribution": 20.0,
+              "explanation": "2 extracted claims survived grounding, 0 were rejected as unsupported"
+            },
+            {
+              "component": "identity_stability",
+              "score": 100.0,
+              "base_weight": 0.15,
+              "effective_weight": 0.15,
+              "contribution": 15.0,
+              "explanation": "2/2 people have a unique id and caller-quoted evidence"
+            },
+            {
+              "component": "location_confidence",
+              "score": 100.0,
+              "base_weight": 0.15,
+              "effective_weight": 0.15,
+              "contribution": 15.0,
+              "explanation": "4/4 location components were not flagged as ASR-uncertain (affects location only, never the injury facts)"
+            },
+            {
+              "component": "consistency",
+              "score": 100.0,
+              "base_weight": 0.1,
+              "effective_weight": 0.1,
+              "contribution": 10.0,
+              "explanation": "0 disclosed contradiction(s)/corrections"
+            }
+          ],
+          "excluded_components": [],
+          "per_fact": [
+            {
+              "entry": "E1",
+              "fact": "personal_safety reported by caller",
+              "turn": 8,
+              "grounding": 1.0,
+              "asr_reliability": 1.0,
+              "asr_basis": "typed text: no ASR",
+              "confidence": 1.0
+            }
+          ],
+          "formula": "EC = 100 x sum(w_k * c_k) / sum(w_k over applicable components); fact_confidence uses each fact's own source-turn ASR reliability",
+          "uncertainty_notes": [],
+          "measures": "how reliably AECI extracted and attributed the information"
+        },
+        "severity": {
+          "value": "high",
+          "label": "High",
+          "source": "rule_based (unchanged; independent of evidence strength and extraction confidence)"
+        }
+      },
+      "not_a_probability": true,
+      "calibrated": false,
+      "implicit_help_reconciliation": {
+        "crcs_component_score": 30.0,
+        "crcs_component_basis": [
+          {
+            "cue": "safety_question_avoided",
+            "strength": 30.0
+          }
+        ],
+        "detector_score": 30,
+        "detector_level": "weak",
+        "detector_signals": [
+          "safety_question_avoided"
+        ],
+        "detector_stage2": "skipped",
+        "ordinary_incident_report": false,
+        "explanation": "CRCS component and detector score are different aggregations of different evidence sets: the component uses only the auditable rule cues projected into CRCS (strength max + corroboration), the detector adds every signal it found (1-prod(1-w)) and, if it ran, an optional LLM Stage-2 judgement that never enters CRCS.",
+        "not_a_probability": true
+      }
+    },
+    "legacy_composite": {
+      "name": "Composite Risk Confidence Score",
+      "score": 46.9,
+      "band": "Moderate evidence",
+      "evidence_coverage": 65.0,
+      "low_coverage": false,
+      "score_if_missing_counted_as_zero": 30.5,
+      "renormalized": true,
+      "available_weight": 0.65,
+      "rows": [
+        {
+          "component": "text",
+          "label": "Textual / Emergency Intent",
+          "weight": 0.3,
+          "effective_weight": 0.4615,
+          "score": 75.0,
+          "status": "ok",
+          "coverage": 1.0,
+          "raw_contribution": 22.5,
+          "contribution": 34.62,
+          "explanation": "max 75",
+          "message": null
+        },
+        {
+          "component": "acoustic",
+          "label": "Acoustic Evidence",
+          "weight": 0.25,
+          "effective_weight": 0.0,
+          "score": null,
+          "status": "unavailable",
+          "coverage": 0.0,
+          "raw_contribution": null,
+          "contribution": null,
+          "explanation": "",
+          "message": "Acoustic agent did not run."
+        },
+        {
+          "component": "conversation",
+          "label": "Conversational Cues",
+          "weight": 0.15,
+          "effective_weight": 0.2308,
+          "score": 0.0,
+          "status": "ok",
+          "coverage": 1.0,
+          "raw_contribution": 0.0,
+          "contribution": 0.0,
+          "explanation": "no cues detected",
+          "message": null
+        },
+        {
+          "component": "implicit_help",
+          "label": "Implicit Help-Seeking",
+          "weight": 0.15,
+          "effective_weight": 0.2308,
+          "score": 30.0,
+          "status": "ok",
+          "coverage": 1.0,
+          "raw_contribution": 4.5,
+          "contribution": 6.92,
+          "explanation": "max 30",
+          "message": null
+        },
+        {
+          "component": "asr",
+          "label": "ASR Reliability",
+          "weight": 0.1,
+          "effective_weight": 0.0,
+          "score": null,
+          "status": "skipped",
+          "coverage": 0.0,
+          "raw_contribution": null,
+          "contribution": null,
+          "explanation": "",
+          "message": "typed text, no ASR"
+        },
+        {
+          "component": "protocol",
+          "label": "Protocol / Context",
+          "weight": 0.05,
+          "effective_weight": 0.0769,
+          "score": 70.0,
+          "status": "ok",
+          "coverage": 1.0,
+          "raw_contribution": 3.5,
+          "contribution": 5.38,
+          "explanation": "priority points x match strength of best-matching protocol",
+          "message": null
+        }
+      ],
+      "formula": "CRCS = sum(w_i * s_i) / sum(w_i over available components)",
+      "disclaimer": "Weighted strength of the evidence detected on this call, 0-100. Not a probability of an emergency and not statistically calibrated. The dispatcher makes the decision.",
+      "weights": {
+        "text": 0.3,
+        "acoustic": 0.25,
+        "conversation": 0.15,
+        "implicit_help": 0.15,
+        "asr": 0.1,
+        "protocol": 0.05
+      },
+      "aggregation": "max_plus_corroboration"
+    }
+  },
+  "final": {
+    "transcription": "D: Emergency assistance. I am listening. Tell me what is happening.\nC: Someone is trying to break out and I need help.\nD: Can you briefly tell me what is happening?\nC: I have to post.\nD: Are you in immediate danger?\nC: Yes, I think he might be armed.\nD: I am flagging this as urgent for a human operator. Can you safely tell me your location?\nC: I live at house number 28, third main road, first cross Anjanapura.\nD: Thank you. Is anyone injured?\nC: I'm still here. Nobody's injured.\nC: nobody is injured no",
+    "emergency_type": "personal_safety",
+    "severity": "high",
+    "location": "House/building number 28; third main road; first cross; Anjanapura",
+    "people_involved": "someone; the caller (the caller)",
+    "symptoms": null,
+    "injuries": null,
+    "additional_information": null,
+    "recommended_service": "police",
+    "agent_agreement": true,
+    "agent_agreement_detail": {
+      "extractor_vs_service_agent": true,
+      "adapter_label_vs_scores": true,
+      "service_agent_reasoning_consistent": true,
+      "overall": true,
+      "problems": [],
+      "note": "services are taken from caller-grounded evidence, never from the adapter label alone"
+    },
+    "agent_disagreement_summary": null,
+    "kb_source_category": "personal_safety",
+    "kb_fallback_search_used": false,
+    "service_adapter_used": true,
+    "acoustic_notes": [],
+    "acoustic_analysis": null,
+    "severity_source": "rule_based",
+    "severity_text_only": "high",
+    "severity_rule_based": "high",
+    "severity_trained_model": null,
+    "asr_language": null,
+    "service_agent_opinion": {
+      "reasoning": "The caller mentions being followed and threatened, indicating a severe personal safety concern.",
+      "suggested_severity": "high",
+      "unverified_model_text": true,
+      "label": "UNVERIFIED model-generated reasoning - not said by the caller, not caller-grounded",
+      "status": "secondary suggestion - not part of the canonical facts and not used to write them",
+      "consistent_with_caller_evidence": true,
+      "validation": {
+        "consistent": true,
+        "problems": []
+      }
+    },
+    "incident_established": true,
+    "emergency_validation": {
+      "status": "supported",
+      "model_emergency_type": "personal_safety",
+      "model_severity": "high",
+      "grounded_evidence": {
+        "medical": [],
+        "crash": [],
+        "hazard": [],
+        "other": []
+      },
+      "reason": null,
+      "note": "The extractor's label is accepted only when the caller's own words support it."
+    },
+    "emergency_classification": {
+      "emergency_type": "personal_safety",
+      "severity": "high",
+      "status": "established",
+      "note": null
+    },
+    "affected_people": [
+      {
+        "id": "P1",
+        "role": "other",
+        "description": "someone",
+        "age_group": null,
+        "evidence": "someone is trying to break out",
+        "evidence_verified": true,
+        "source_turn": 2,
+        "source_text": "Someone is trying to break out and I need help.",
+        "is_caller": false,
+        "conditions": [],
+        "medical_condition": "unknown",
+        "possibly_trapped": null,
+        "entrapment_status": "not_reported",
+        "visible_injury": {
+          "evidence": "nobody is injured no",
+          "evidence_verified": true,
+          "source_turn": 11,
+          "status": "none_reported"
+        },
+        "identity_key": "other:someone"
+      },
+      {
+        "id": "P2",
+        "role": "caller",
+        "description": "the caller",
+        "age_group": null,
+        "evidence": "I have to post",
+        "evidence_verified": true,
+        "source_turn": 4,
+        "source_text": "I have to post.",
+        "is_caller": true,
+        "conditions": [],
+        "medical_condition": "unknown",
+        "possibly_trapped": null,
+        "entrapment_status": "not_reported",
+        "identity_key": "caller"
+      }
+    ],
+    "required_services": [],
+    "vehicle_details": [],
+    "occupant_count": null,
+    "unverified_claims": [],
+    "assessment_prompts": [],
+    "services_to_assess": [],
+    "hazard_status": {
+      "fire_status": "none",
+      "smoke": false,
+      "flame_observed": null,
+      "evidence": null,
+      "source_turn": null,
+      "summary": null,
+      "setting": "both",
+      "fire_status_detail": "none"
+    },
+    "location_details": {
+      "incident_location": {
+        "components": [
+          {
+            "type": "house_number",
+            "value": "28",
+            "label": "House/building number 28",
+            "raw_text": "house number 28",
+            "raw_context": "I live at house number 28, third main road, first",
+            "relation": null,
+            "asr_uncertain": false,
+            "confidence": "high",
+            "source_turn": 8,
+            "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+            "status": "current"
+          },
+          {
+            "type": "main",
+            "value": "third",
+            "label": "third main road",
+            "raw_text": "third main",
+            "raw_context": "ive at house number 28, third main road, first cross Anjan",
+            "relation": null,
+            "asr_uncertain": false,
+            "confidence": "high",
+            "source_turn": 8,
+            "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+            "status": "current"
+          },
+          {
+            "type": "cross",
+            "value": "first",
+            "label": "first cross",
+            "raw_text": "first cross",
+            "raw_context": "er 28, third main road, first cross Anjanapura.",
+            "relation": null,
+            "asr_uncertain": false,
+            "confidence": "high",
+            "source_turn": 8,
+            "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+            "status": "current"
+          },
+          {
+            "type": "named_place",
+            "value": "Anjanapura",
+            "label": "Anjanapura",
+            "raw_text": "Anjanapura",
+            "raw_context": "irst cross Anjanapura.",
+            "relation": null,
+            "asr_uncertain": false,
+            "confidence": "high",
+            "source_turn": 8,
+            "source_text": "I live at house number 28, third main road, first cross Anjanapura.",
+            "status": "current"
+          }
+        ],
+        "summary": "House/building number 28; third main road; first cross; Anjanapura",
+        "uncertain_components": []
+      },
+      "caller_position": {
+        "relation": "unknown",
+        "evidence": null,
+        "source_turn": null
+      },
+      "note": "Components are quoted from caller turns; ASR-heard proper nouns are preserved verbatim, never corrected."
+    },
+    "caller_role": {
+      "role": "unknown",
+      "evidence": null,
+      "source_turn": null
+    },
+    "confirmed_by_answer": [],
+    "risk_confidence": {
+      "name": "Incident Evidence Strength",
+      "version": 2,
+      "score": 49.0,
+      "band": "Weak",
+      "evidence_coverage": 100.0,
+      "measurement_coverage": 100.0,
+      "coverage_note": "share of the applicable measurement channels that could be run; it says nothing about how strong the evidence is",
+      "low_coverage": false,
+      "rows": [
+        {
+          "component": "text",
+          "label": "Caller-stated facts (grounded)",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "contributing",
+          "effective_weight": 0.7586,
+          "score": 40.0,
+          "contribution": 37.17,
+          "coverage": 1.0,
+          "explanation": "1 ledger entry: personal_safety reported by caller (standalone channel score 40.0; contribution = this channel's share of the overall IES)",
+          "message": null
+        },
+        {
+          "component": "acoustic",
+          "label": "Acoustic corroboration",
+          "weight": 0.0,
+          "status": "not_applicable",
+          "outcome": "not_applicable",
+          "effective_weight": 0,
+          "score": null,
+          "contribution": 0,
+          "coverage": 0.0,
+          "explanation": "not applicable (excluded, neutral)",
+          "message": "No audio for this call (typed text)."
+        },
+        {
+          "component": "conversation",
+          "label": "Conversational cues",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "measured_zero",
+          "effective_weight": 0,
+          "score": 0.0,
+          "contribution": 0,
+          "coverage": 1.0,
+          "explanation": "measured, nothing detected (neutral: not evidence against the incident)",
+          "message": null
+        },
+        {
+          "component": "implicit_help",
+          "label": "Implicit help-seeking cues",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "contributing",
+          "effective_weight": 0.2414,
+          "score": 15.0,
+          "contribution": 11.83,
+          "coverage": 1.0,
+          "explanation": "1 ledger entry: safety_question_avoided (standalone channel score 15.0; contribution = this channel's share of the overall IES)",
+          "message": null
+        },
+        {
+          "component": "asr",
+          "label": "ASR reliability",
+          "weight": 0.0,
+          "status": "metadata",
+          "effective_weight": 0.0,
+          "score": null,
+          "contribution": 0.0,
+          "coverage": 0.0,
+          "explanation": "Not emergency evidence. Used per fact in Extraction Confidence.",
+          "message": null
+        },
+        {
+          "component": "protocol",
+          "label": "Protocol / context",
+          "weight": 0.0,
+          "status": "metadata",
+          "effective_weight": 0.0,
+          "score": null,
+          "contribution": 0.0,
+          "coverage": 0.0,
+          "explanation": "Retrieval metadata derived from the same text; never independent evidence.",
+          "message": null
+        }
+      ],
+      "formula": "IES = 100 x (1 - prod_i(1 - s_i)) over the de-duplicated, grounded evidence ledger (noisy-OR; heuristic, not a probability)",
+      "band_basis": "Because IES = 1 - prod(1 - s): a bare incident report alone = 40 (Weak); a report plus one clearly stated injury (~0.35-0.45) = 61-67 (Moderate); a report plus an injury plus entrapment or a confirmed hazard >= 75 (Strong); below 25 there is no grounded emergency fact. Cut-offs 75/50/25 are quartile-style wording bands, not decision thresholds and not calibrated.",
+      "disclaimer": "Heuristic indicators, 0-100. Incident Evidence Strength is not a probability that an emergency is occurring; Extraction Confidence is not accuracy; neither is statistically calibrated; severity is separate. The dispatcher makes the decision.",
+      "renormalized": false,
+      "available_weight": 1.0,
+      "aggregation": "noisy_or_over_deduplicated_ledger",
+      "ledger": [
+        {
+          "channel": "text",
+          "kind": "incident_report",
+          "concept": "incident_report",
+          "subject": "incident",
+          "fact": "personal_safety reported by caller",
+          "strength": 0.4,
+          "hedged": false,
+          "turn": 8,
+          "evidence": "I live at house number 28, third main road, first cross Anjanapura.",
+          "source": "incident_facts (caller words) + extractor emergency_type",
+          "dedupe_key": "incident_report",
+          "detail": null,
+          "id": "E1",
+          "evidence_mass": 0.5108,
+          "effective_weight": 0.7586,
+          "attribution_points": 37.17,
+          "leave_one_out_drop": 34.0
+        },
+        {
+          "channel": "implicit_help",
+          "kind": "cue",
+          "concept": "safety_question_avoided",
+          "subject": "dialogue",
+          "fact": "safety_question_avoided",
+          "strength": 0.15,
+          "hedged": false,
+          "turn": null,
+          "evidence": "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)",
+          "source": "conversation agent (implicit_cues)",
+          "dedupe_key": "implicit_help|safety_question_avoided",
+          "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+          "id": "E2",
+          "evidence_mass": 0.1625,
+          "effective_weight": 0.2414,
+          "attribution_points": 11.83,
+          "leave_one_out_drop": 9.0
+        }
+      ],
+      "duplicates_removed": [],
+      "excluded_components": [
+        {
+          "component": "acoustic",
+          "status": "not_applicable",
+          "reason": "No audio for this call (typed text).",
+          "effect_on_IES": "none (excluded; neutral)"
+        },
+        {
+          "component": "asr",
+          "status": "metadata",
+          "reason": "reliability input to Extraction Confidence",
+          "effect_on_IES": "none"
+        },
+        {
+          "component": "protocol",
+          "status": "metadata",
+          "reason": "retrieval metadata, not independent evidence",
+          "effect_on_IES": "none"
+        }
+      ],
+      "non_evidence_cues": [],
+      "rejected_from_ledger": [],
+      "ies_audit": {
+        "ies": 49.0,
+        "recomputed_from_evidence_mass": 49.0,
+        "matches": true,
+        "sum_of_attribution_points": 49.0,
+        "n_ledger_entries": 2,
+        "note": "attribution points split the final IES in proportion to each fact's evidence mass -ln(1-s); they are a faithful decomposition of the noisy-OR, not additive weights of a weighted average"
+      },
+      "strongest_evidence": [
+        {
+          "id": "E1",
+          "fact": "personal_safety reported by caller",
+          "strength": 0.4,
+          "turn": 8,
+          "evidence": "I live at house number 28, third main road, first cross Anjanapura."
+        },
+        {
+          "id": "E2",
+          "fact": "safety_question_avoided",
+          "strength": 0.15,
+          "turn": null,
+          "evidence": "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+        }
+      ],
+      "conflicts_and_unsupported": [],
+      "legacy_weighted_score": 46.9,
+      "measurements": {
+        "incident_evidence_strength": {
+          "score": 49.0,
+          "band": "Weak",
+          "formula": "IES = 100 x (1 - prod_i(1 - s_i)) over the de-duplicated, grounded evidence ledger (noisy-OR; heuristic, not a probability)",
+          "measures": "how strongly grounded, de-duplicated evidence supports an incident"
+        },
+        "extraction_confidence": {
+          "score": 100.0,
+          "band": "High",
+          "components": [
+            {
+              "component": "fact_confidence",
+              "score": 100.0,
+              "base_weight": 0.4,
+              "effective_weight": 0.4,
+              "contribution": 40.0,
+              "explanation": "strength-weighted mean of per-fact confidence (grounding x that fact's own ASR reliability)"
+            },
+            {
+              "component": "claim_agreement",
+              "score": 100.0,
+              "base_weight": 0.2,
+              "effective_weight": 0.2,
+              "contribution": 20.0,
+              "explanation": "2 extracted claims survived grounding, 0 were rejected as unsupported"
+            },
+            {
+              "component": "identity_stability",
+              "score": 100.0,
+              "base_weight": 0.15,
+              "effective_weight": 0.15,
+              "contribution": 15.0,
+              "explanation": "2/2 people have a unique id and caller-quoted evidence"
+            },
+            {
+              "component": "location_confidence",
+              "score": 100.0,
+              "base_weight": 0.15,
+              "effective_weight": 0.15,
+              "contribution": 15.0,
+              "explanation": "4/4 location components were not flagged as ASR-uncertain (affects location only, never the injury facts)"
+            },
+            {
+              "component": "consistency",
+              "score": 100.0,
+              "base_weight": 0.1,
+              "effective_weight": 0.1,
+              "contribution": 10.0,
+              "explanation": "0 disclosed contradiction(s)/corrections"
+            }
+          ],
+          "excluded_components": [],
+          "per_fact": [
+            {
+              "entry": "E1",
+              "fact": "personal_safety reported by caller",
+              "turn": 8,
+              "grounding": 1.0,
+              "asr_reliability": 1.0,
+              "asr_basis": "typed text: no ASR",
+              "confidence": 1.0
+            }
+          ],
+          "formula": "EC = 100 x sum(w_k * c_k) / sum(w_k over applicable components); fact_confidence uses each fact's own source-turn ASR reliability",
+          "uncertainty_notes": [],
+          "measures": "how reliably AECI extracted and attributed the information"
+        },
+        "severity": {
+          "value": "high",
+          "label": "High",
+          "source": "rule_based (unchanged; independent of evidence strength and extraction confidence)"
+        }
+      },
+      "not_a_probability": true,
+      "calibrated": false,
+      "implicit_help_reconciliation": {
+        "crcs_component_score": 30.0,
+        "crcs_component_basis": [
+          {
+            "cue": "safety_question_avoided",
+            "strength": 30.0
+          }
+        ],
+        "detector_score": 30,
+        "detector_level": "weak",
+        "detector_signals": [
+          "safety_question_avoided"
+        ],
+        "detector_stage2": "skipped",
+        "ordinary_incident_report": false,
+        "explanation": "CRCS component and detector score are different aggregations of different evidence sets: the component uses only the auditable rule cues projected into CRCS (strength max + corroboration), the detector adds every signal it found (1-prod(1-w)) and, if it ran, an optional LLM Stage-2 judgement that never enters CRCS.",
+        "not_a_probability": true
+      }
+    },
+    "risk_components": {
+      "text": {
+        "status": "ok",
+        "score": 75.0,
+        "coverage": 1.0,
+        "explanation": "max 75",
+        "subscores": [
+          {
+            "name": "severity",
+            "score": 75,
+            "detail": "stated severity 'high' (extractor)"
+          }
+        ],
+        "message": null
+      },
+      "acoustic": {
+        "status": "unavailable",
+        "score": null,
+        "coverage": 0.0,
+        "explanation": "",
+        "subscores": [],
+        "message": "Acoustic agent did not run."
+      },
+      "conversation": {
+        "status": "ok",
+        "score": 0.0,
+        "coverage": 1.0,
+        "explanation": "no cues detected",
+        "subscores": [],
+        "message": null
+      },
+      "implicit_help": {
+        "status": "ok",
+        "score": 30.0,
+        "coverage": 1.0,
+        "explanation": "max 30",
+        "subscores": [
+          {
+            "name": "safety_question_avoided",
+            "score": 30.0,
+            "detail": "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer) -- deterministic dispatcher-turn context; no standalone keyword trigger"
+          }
+        ],
+        "message": null
+      },
+      "asr": {
+        "status": "skipped",
+        "score": null,
+        "coverage": 0.0,
+        "explanation": "",
+        "subscores": [],
+        "message": "typed text, no ASR"
+      },
+      "protocol": {
+        "status": "ok",
+        "score": 70.0,
+        "coverage": 1.0,
+        "explanation": "priority points x match strength of best-matching protocol",
+        "subscores": [
+          {
+            "name": "VIO-DV-01",
+            "score": 70.0,
+            "detail": "Domestic Violence / Active Violence Call Handling [critical, category]"
+          }
+        ],
+        "message": null
+      }
+    },
+    "protocol_matches": [
+      {
+        "protocol_id": "VIO-DV-01",
+        "title": "Domestic Violence / Active Violence Call Handling",
+        "category": "violence",
+        "priority": "critical",
+        "match_type": "category",
+        "match_strength": 0.7,
+        "matched_keywords": [],
+        "summary": "Prioritize caller and victim safety over evidence-gathering, treat every domestic call as carrying weapon risk until confirmed otherwise, and switch to indirect questioning if the caller cannot speak freely.",
+        "dispatcher_actions": [
+          "Give the responding officers all available information before they arrive, in order of importance: weapons, suspect location/description, children present, injuries.",
+          "Assign backup/priority dispatch to domestic calls at the same level as any other in-progress emergency.",
+          "If it is safe for the caller to act: advise separating from the suspect, locking doors and windows, and not letting the suspect back in.",
+          "Avoid leading or judgmental questions; maintain a calm, non-blaming tone throughout."
+        ],
+        "n_sources": 5,
+        "verification_status": "Sourced from US law-enforcement and dispatch-training protocols; not yet reviewed against Indian legal procedure or the project's ethics/domain advisor. Flagged as the highest-sensitivity category in the knowledge base.",
+        "file": "violence_emergency.json",
+        "retrieval_reason": "Default protocol for the incident category (no more specific keyword matched).",
+        "retrieval_only": true
+      }
+    ],
+    "conversation_cues": [],
+    "implicit_cues": [
+      {
+        "cue": "safety_question_avoided",
+        "component": "implicit_help",
+        "strength": 30,
+        "evidence": [
+          "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+        ],
+        "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+        "tier": "context_only"
+      }
+    ],
+    "help_assessment": {
+      "classification": "confirmed_emergency_evidence",
+      "direct_help_affirmation": {
+        "present": false,
+        "evidence": []
+      },
+      "direct_service_affirmation": {
+        "present": false,
+        "evidence": []
+      },
+      "possible_indirect_help": {
+        "present": true,
+        "level": "weak",
+        "signals": [
+          "safety_question_avoided"
+        ],
+        "score": 30,
+        "suppressed": []
+      },
+      "confirmed_emergency_evidence": true,
+      "dispatcher_review_warranted": false,
+      "dispatcher_message": null,
+      "note": "Decision support only. A yes to 'do you need help?' or a benign errand is not a confirmed emergency and does not set an emergency type, severity or service; the human dispatcher clarifies."
+    },
+    "dispatcher_support": [
+      "Suggested service: POLICE",
+      "Incident Evidence Strength: 49/100 (Weak); evidence coverage 100%",
+      "Possible indirect request for help -- consider closed yes/no questions the caller can answer safely (e.g. 'Are you able to talk freely?'), per protocols SIL-01 / VIO-DV-01.",
+      "Protocol VIO-DV-01 (Domestic Violence / Active Violence Call Handling): Give the responding officers all available information before they arrive, in order of importance: weapons, suspect location/description, children present, injuries.",
+      "Decision: HUMAN DISPATCHER. AECI output is decision support only."
+    ],
+    "conversation_turns": [
+      {
+        "speaker": "dispatcher",
+        "text": "Emergency assistance. I am listening. Tell me what is happening.",
+        "meta_n": 1,
+        "turn": 1
+      },
+      {
+        "speaker": "caller",
+        "text": "Someone is trying to break out and I need help.",
+        "meta_n": 2,
+        "turn": 2
+      },
+      {
+        "speaker": "dispatcher",
+        "text": "Can you briefly tell me what is happening?",
+        "meta_n": 3,
+        "turn": 3
+      },
+      {
+        "speaker": "caller",
+        "text": "I have to post.",
+        "meta_n": 4,
+        "turn": 4
+      },
+      {
+        "speaker": "dispatcher",
+        "text": "Are you in immediate danger?",
+        "meta_n": 5,
+        "turn": 5
+      },
+      {
+        "speaker": "caller",
+        "text": "Yes, I think he might be armed.",
+        "meta_n": 6,
+        "turn": 6
+      },
+      {
+        "speaker": "dispatcher",
+        "text": "I am flagging this as urgent for a human operator. Can you safely tell me your location?",
+        "meta_n": 7,
+        "turn": 7
+      },
+      {
+        "speaker": "caller",
+        "text": "I live at house number 28, third main road, first cross Anjanapura.",
+        "meta_n": 8,
+        "turn": 8
+      },
+      {
+        "speaker": "dispatcher",
+        "text": "Thank you. Is anyone injured?",
+        "meta_n": 9,
+        "turn": 9
+      },
+      {
+        "speaker": "caller",
+        "text": "I'm still here. Nobody's injured.",
+        "meta_n": 10,
+        "turn": 10
+      },
+      {
+        "speaker": "caller",
+        "text": "nobody is injured no",
+        "meta_n": 11,
+        "turn": 11
+      }
+    ],
+    "implicit_help": {
+      "status": "ok",
+      "direct_service_affirmation": {
+        "present": false,
+        "evidence": [],
+        "note": "The caller said yes when asked whether a service is needed, or said the other person has a weapon. Kept as evidence for the dispatcher to assess; it is not an incident description and dispatches nothing."
+      },
+      "direct_help_affirmation": {
+        "present": false,
+        "evidence": [],
+        "note": "The caller said yes to a dispatcher's 'do you need help?'. This is preserved as conversational evidence; it does not describe an incident."
+      },
+      "ambiguous_help_pattern": false,
+      "implicit_help_score": 30,
+      "level": "weak",
+      "contextual": true,
+      "signals": [
+        "safety_question_avoided"
+      ],
+      "evidence": [
+        "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+      ],
+      "direct_help_cue": true,
+      "direct_cues": [
+        "I need help"
+      ],
+      "suppressed": [],
+      "stage2": {
+        "status": "skipped",
+        "reason": "no LLM supplied"
+      },
+      "learned": {
+        "probs": [
+          0.971,
+          0.014,
+          0.015
+        ],
+        "weight": null,
+        "label": "none",
+        "model": "implicit_clf_v5"
+      },
+      "learned_veto": false,
+      "ordinary_incident_report": false,
+      "turns_analyzed": 6,
+      "note": "Evidence-strength score from hand-set rule weights (1 - prod(1 - w)). Not a probability, not calibrated."
+    },
+    "followup": {
+      "level": "weak",
+      "urgent": false,
+      "headline": "Weak evidence: keep gathering context and check whether the caller can answer safely.",
+      "reason": "Detected because: a dispatcher safety/context question was not answered.",
+      "evidence": [
+        "Dispatcher asked (what_happened) \"Can you briefly tell me what is happening?\" -> Caller: \"I have to post.\" (no answer)"
+      ],
+      "actions": [
+        "Keep the call going and listen for hesitation, whispering, pauses or background voices.",
+        "Prefer neutral, ordinary intake questions; avoid wording that signals suspicion.",
+        "Notice whether the caller can answer freely before asking anything more sensitive."
+      ],
+      "options": [
+        {
+          "text": "Take your time. Is there anything else you would like me to know?",
+          "when": "Neutral intake wording; use only if it fits the conversation.",
+          "caution": null
+        },
+        {
+          "text": "Can you tell me where you are, even just a street name or a landmark?",
+          "when": "Neutral intake wording; use only if it fits the conversation.",
+          "caution": null
+        }
+      ],
+      "caveats": [
+        "Consider whether your side of the call could be overheard (e.g. speakerphone). A caller who is being monitored may be put at risk by any question."
+      ]
+    },
+    "next_questions": {
+      "status": "ok",
+      "scenario": "personal_safety",
+      "mode": "normal",
+      "next": [
+        {
+          "slot": "generated",
+          "text": "Are you awake and able to respond?",
+          "hinglish": null,
+          "why": "Generated for this call: The caller's condition is unknown.",
+          "closed": "Are you awake and able to respond?",
+          "origin": "model"
+        },
+        {
+          "slot": "generated",
+          "text": "Is the person threatening you armed?",
+          "hinglish": null,
+          "why": "Generated for this call: Weapon presence is unknown.",
+          "closed": "Is the person threatening you armed?",
+          "origin": "model"
+        },
+        {
+          "slot": "generated",
+          "text": "Is there any immediate danger?",
+          "hinglish": null,
+          "why": "Generated for this call: The caller's description suggests a threat.",
+          "closed": "Is there any immediate danger?",
+          "origin": "model"
+        }
+      ],
+      "later": [
+        {
+          "slot": "weapon",
+          "priority": 3,
+          "why": "Weapon presence is not established.",
+          "text": "Does the person have a weapon?",
+          "hinglish": "Kya uske paas koi hathiyar hai?",
+          "closed": "Does the person have a weapon? A yes or a no is fine."
+        },
+        {
+          "slot": "age",
+          "priority": 4,
+          "why": "Age group of the person is not known.",
+          "text": "About how old is the person?",
+          "hinglish": "Unki umar kitni hogi?",
+          "closed": null
+        },
+        {
+          "slot": "description",
+          "priority": 5,
+          "why": "No description of the person yet.",
+          "text": "Can you describe the person: height, clothing, anything you noticed?",
+          "hinglish": "Kya aap us vyakti ka hulia bata sakte hain: kad, kapde, jo bhi dikha?",
+          "closed": null
+        },
+        {
+          "slot": "callback",
+          "priority": 9,
+          "why": "No call-back number captured; needed if the line drops.",
+          "text": "What phone number are you calling from, in case we get disconnected?",
+          "hinglish": "Aap kis number se call kar rahe hain? Agar line kat jaye to hum wapas call kar sakein.",
+          "closed": null
+        }
+      ],
+      "known": [
+        "location: House/building number 28; third main road; first cross; Anjanapura"
+      ],
+      "notes": [
+        "Questions marked 'Generated for this call' were written by the language model from what the caller said and checked by rules (a question only, no advice, not already asked). The dispatcher decides what to ask."
+      ],
+      "reminder": "Draft question wording, not yet reviewed by a deploying agency. Suggestions for the dispatcher only; nothing is spoken to the caller automatically.",
+      "generated": true
+    },
+    "recommended_services": [
+      "police"
+    ],
+    "service_details": [
+      {
+        "service": "police",
+        "sources": [
+          "service_adapter"
+        ],
+        "reason": null,
+        "evidence": null,
+        "evidence_verified": null,
+        "inferred_from_scores_only": false
+      }
+    ],
+    "adapter_label": "police",
+    "adapter_path": "D:\\Final_year_project\\claude_finetune\\files\\service_recommender_v2_lora",
+    "multiple_unresolved": false,
+    "service_notes": [],
+    "service_scores": {
+      "ambulance": 0.0026862911225156174,
+      "police": 0.9563858853565489,
+      "fire_brigade": 0.0006583039510541463,
+      "rescue": 0.00011802739474311729,
+      "multiple": 0.002484413156611795,
+      "unknown": 0.03766707901852627
+    },
+    "adapter_agreement": {
+      "status": "ok",
+      "consistent": true,
+      "label": "police",
+      "label_score": 0.9563858853565489,
+      "top_by_score": "police",
+      "top_score": 0.9564,
+      "note": null
+    },
+    "ser_evidence": {
+      "status": "unavailable",
+      "message": "SER not run for this incident",
+      "data": null
+    },
+    "ser_by_turn": [],
+    "distress_evidence": {
+      "status": "unavailable",
+      "message": "No caller audio was assessed for distress cues in this incident.",
+      "data": null
+    },
+    "distress_by_turn": [],
+    "call_flow": {
+      "status": "ok",
+      "stages": [
+        {
+          "n": 2,
+          "key": "address",
+          "title": "Address and read-back",
+          "status": "next",
+          "suggest": "You said it is House/building number 28; third main road; first cross; Anjanapura. Can you repeat that for verification?",
+          "note": "Address is heard but has not been read back."
+        },
+        {
+          "n": 4,
+          "key": "what_happened",
+          "title": "What happened",
+          "status": "done",
+          "suggest": "Tell me exactly what happened.",
+          "note": null
+        },
+        {
+          "n": 5,
+          "key": "triage",
+          "title": "Triage questions",
+          "status": "pending",
+          "suggest": "Are you awake and able to respond?",
+          "note": "6 triage fact(s) still unknown."
+        },
+        {
+          "n": 6,
+          "key": "dispatch",
+          "title": "Dispatch announced, stay on the line",
+          "status": "pending",
+          "suggest": "Help is on the way. Stay on the line with me and I will tell you what to do.",
+          "note": "Say this once the dispatcher has decided to send help."
+        },
+        {
+          "n": 7,
+          "key": "pre_arrival",
+          "title": "Pre-arrival instructions (protocol cards)",
+          "status": "pending",
+          "suggest": null,
+          "note": "VIO-DV-01: Give the responding officers all available information before they arrive, in order of importance: weapons, suspect location/description, children present, injuries."
+        },
+        {
+          "n": 8,
+          "key": "scene_prep",
+          "title": "Scene preparation",
+          "status": "pending",
+          "suggest": "Is there someone who can watch for the crew and show them in?",
+          "note": "Not yet covered: meet crew, access, pets, medications, light"
+        },
+        {
+          "n": 9,
+          "key": "closure",
+          "title": "Closure",
+          "status": "pending",
+          "suggest": "If anything gets worse, call us back immediately.",
+          "note": null
+        }
+      ],
+      "disclaimer": "Draft call-stage checklist modelled on one public 911 call. Suggestions for the dispatcher only; nothing is spoken or sent automatically. Pre-arrival instructions come only from the retrieved protocol cards, not from AECI."
+    },
+    "incident_id": "bf855487",
+    "turn_count": 11
+  },
+  "turns": [
+    {
+      "n": 1,
+      "speaker": "dispatcher",
+      "text": "Emergency assistance. I am listening. Tell me what is happening.",
+      "source": "agent",
+      "timestamp": "2026-11-10T14:40:30"
+    },
+    {
+      "n": 2,
+      "speaker": "caller",
+      "text": "Someone is trying to break out and I need help.",
+      "label": "conversational_agent",
+      "audio": null,
+      "asr": {
+        "status": "skipped",
+        "message": "typed text, no ASR",
+        "data": null
+      },
+      "timestamp": "2026-11-10T14:40:30",
+      "no_transcript": false
+    },
+    {
+      "n": 3,
+      "speaker": "dispatcher",
+      "text": "Can you briefly tell me what is happening?",
+      "source": "agent",
+      "timestamp": "2026-11-10T14:41:20"
+    },
+    {
+      "n": 4,
+      "speaker": "caller",
+      "text": "I have to post.",
+      "label": "conversational_agent",
+      "audio": null,
+      "asr": {
+        "status": "skipped",
+        "message": "typed text, no ASR",
+        "data": null
+      },
+      "timestamp": "2026-11-10T14:41:20",
+      "no_transcript": false
+    },
+    {
+      "n": 5,
+      "speaker": "dispatcher",
+      "text": "Are you in immediate danger?",
+      "source": "agent",
+      "timestamp": "2026-11-10T14:41:57"
+    },
+    {
+      "n": 6,
+      "speaker": "caller",
+      "text": "Yes, I think he might be armed.",
+      "label": "conversational_agent",
+      "audio": null,
+      "asr": {
+        "status": "skipped",
+        "message": "typed text, no ASR",
+        "data": null
+      },
+      "timestamp": "2026-11-10T14:41:57",
+      "no_transcript": false
+    },
+    {
+      "n": 7,
+      "speaker": "dispatcher",
+      "text": "I am flagging this as urgent for a human operator. Can you safely tell me your location?",
+      "source": "agent",
+      "timestamp": "2026-11-10T14:42:35"
+    },
+    {
+      "n": 8,
+      "speaker": "caller",
+      "text": "I live at house number 28, third main road, first cross Anjanapura.",
+      "label": "conversational_agent",
+      "audio": null,
+      "asr": {
+        "status": "skipped",
+        "message": "typed text, no ASR",
+        "data": null
+      },
+      "timestamp": "2026-11-10T14:42:35",
+      "no_transcript": false
+    },
+    {
+      "n": 9,
+      "speaker": "dispatcher",
+      "text": "Thank you. Is anyone injured?",
+      "source": "agent",
+      "timestamp": "2026-11-10T14:43:09"
+    },
+    {
+      "n": 10,
+      "speaker": "caller",
+      "text": "I'm still here. Nobody's injured.",
+      "label": "conversational_agent",
+      "audio": null,
+      "asr": {
+        "status": "skipped",
+        "message": "typed text, no ASR",
+        "data": null
+      },
+      "timestamp": "2026-11-10T14:43:09",
+      "no_transcript": false
+    },
+    {
+      "n": 11,
+      "speaker": "caller",
+      "text": "nobody is injured no",
+      "label": "conversational_agent",
+      "audio": null,
+      "asr": {
+        "status": "skipped",
+        "message": "typed text, no ASR",
+        "data": null
+      },
+      "timestamp": "2026-11-10T14:43:50",
+      "no_transcript": false
+    }
+  ],
+  "dispatcher_events": [
+    {
+      "event": "question_marked_asked",
+      "turn": 1,
+      "source": "agent"
+    },
+    {
+      "event": "question_marked_asked",
+      "turn": 3,
+      "source": "agent"
+    },
+    {
+      "event": "question_marked_asked",
+      "turn": 5,
+      "source": "agent"
+    },
+    {
+      "event": "question_marked_asked",
+      "turn": 7,
+      "source": "agent"
+    },
+    {
+      "event": "question_marked_asked",
+      "turn": 9,
+      "source": "agent"
+    },
+    {
+      "event": "call_finished"
+    }
+  ],
+  "model_calls": {
+    "asr": 0,
+    "extraction": 6,
+    "service": 6,
+    "conversation_llm": 6,
+    "implicit_stage2": 0,
+    "ser": 0,
+    "self_state": 6,
+    "question_generator": 6
+  },
+  "errors": [],
+  "load_status": {
+    "llm": "ok",
+    "service": "ok"
+  },
+  "saved_to": "D:\\aeci_distress_vram\\aeci_fixed_merged\\recordings\\2026-11-10T144016_bf855487_incident.json"
+}

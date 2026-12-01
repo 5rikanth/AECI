@@ -1,0 +1,63 @@
+{
+  "category": "accident",
+  "subtype": "road_traffic_accident",
+  "protocol_id": "ACC-RT-01",
+  "title": "Road Traffic Collision, Hit-and-Run and Pedestrian Incident",
+  "summary": "Identify vehicle and pedestrian collision patterns and preserve the accident spot, victim count, injury type and ambulance requirement for 112-style call processing.",
+  "trigger_keywords": [
+    "road accident",
+    "traffic accident",
+    "vehicle collision",
+    "car crash",
+    "bike accident",
+    "motorcycle crash",
+    "hit and run",
+    "pedestrian struck",
+    "vehicle overturned",
+    "truck collision",
+    "bus accident",
+    "train collision",
+    "collision",
+    "vehicle crash"
+  ],
+  "recognition_criteria": [
+    "Two or more vehicles collide, a vehicle hits a pedestrian/cyclist, a vehicle overturns, or the caller reports a road crash.",
+    "A hit-and-run is a road accident plus a reported driver leaving the scene; do not infer hit-and-run from an absent driver.",
+    "A caller reporting an accident may be a Good Samaritan rather than a victim."
+  ],
+  "core_call_data": [
+    "Exact accident spot, road/highway, direction, nearby landmark and locality",
+    "Nature of collision and vehicle types/count, if stated",
+    "Likely number of victims, if known",
+    "Injury type and affected person details",
+    "Whether an ambulance is requested or appears necessary from stated injuries",
+    "Whether fire, smoke, entrapment or traffic obstruction is reported"
+  ],
+  "dispatcher_actions": [
+    "MoRTH 2025 guidance describes collecting accident location, nature, likely victim count and ambulance requirement through 112.",
+    "Retain the location and injury information separately so it can be forwarded to the relevant ambulance and police workflows under local procedure.",
+    "Do not tell callers to enter traffic, move an injured person, or confront a driver; defer safety instructions to approved local protocol."
+  ],
+  "caveats": [
+    "MoRTH guidance cited here is a road-accident victim treatment and response framework, not a complete state-specific call-taking script.",
+    "Do not infer ambulance, police or fire requirements from vehicle count alone; use stated injuries and hazards plus local dispatcher policy."
+  ],
+  "priority": "critical",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Guidelines for Cashless Treatment of Road Accident Victims Scheme, 2025",
+      "publisher": "Ministry of Road Transport and Highways, Government of India",
+      "url": "https://morth.nic.in/sites/default/files/notifications_document/2-Re-SO-2489%28E%29%20dated%204th%20June%2C%202025%28Guidelines%29-1.pdf",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Grounded in the Gazette of India MoRTH Guidelines for Cashless Treatment of Road Accident Victims Scheme, 2025, especially the sections describing 112 call intake, accident location, nature, likely victim count and ambulance request. Not reviewed by a state PSAP."
+}

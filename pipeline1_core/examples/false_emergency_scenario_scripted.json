@@ -1,0 +1,735 @@
+{
+  "_label": "SCRIPTED / MOCKED example: transcript from the task description, extractor + service agent output scripted to reproduce the reported wrong labels; everything else is the real grounding, scoring, protocol and fusion code. NOT a real-model result.",
+  "scripted_extractor_output": {
+    "emergency_type": "medical_emergency",
+    "severity": "high",
+    "required_service": "ambulance",
+    "location": "home",
+    "affected_people": [
+      {
+        "description": "two people",
+        "evidence": "दो लोगों",
+        "conditions": []
+      }
+    ],
+    "people_involved": "2",
+    "injuries": null,
+    "additional_information": "Caller needs help.",
+    "required_services": [
+      {
+        "service": "ambulance",
+        "reason": "caller needs help",
+        "evidence": "yes"
+      }
+    ]
+  },
+  "scripted_service_prose": "The patient has difficulty breathing and needs an ambulance.",
+  "transcript": "C: मैं अपने घर पे हुआ और मुझे एक pizza order करना था दो लोगों के लिए pizza order करना है\nD: Do you need help?\nC: yes हाँ हाँ हाँ जल्दी करो\nD: how many people are with you\nC: मुझे दो लोगों के लिए pizza चाहिए था",
+  "final": {
+    "transcription": "C: मैं अपने घर पे हुआ और मुझे एक pizza order करना था दो लोगों के लिए pizza order करना है\nD: Do you need help?\nC: yes हाँ हाँ हाँ जल्दी करो\nD: how many people are with you\nC: मुझे दो लोगों के लिए pizza चाहिए था",
+    "emergency_type": "unknown",
+    "severity": "unknown",
+    "location": null,
+    "people_involved": null,
+    "symptoms": null,
+    "injuries": null,
+    "additional_information": null,
+    "recommended_service": "unknown",
+    "agent_agreement": false,
+    "agent_agreement_detail": {
+      "extractor_vs_service_agent": true,
+      "adapter_label_vs_scores": null,
+      "service_agent_reasoning_consistent": false,
+      "overall": false,
+      "problems": [
+        "service-agent reasoning is not supported by the caller's words"
+      ],
+      "note": "services are taken from caller-grounded evidence, never from the adapter label alone"
+    },
+    "agent_disagreement_summary": "service-agent reasoning is not supported by the caller's words",
+    "kb_source_category": "unknown",
+    "kb_fallback_search_used": false,
+    "service_adapter_used": false,
+    "acoustic_notes": [],
+    "acoustic_analysis": null,
+    "severity_source": "rule_based",
+    "severity_text_only": "unknown",
+    "severity_rule_based": "unknown",
+    "severity_trained_model": null,
+    "asr_language": null,
+    "service_agent_opinion": {
+      "reasoning": "The patient has difficulty breathing and needs an ambulance.",
+      "suggested_severity": null,
+      "status": "AUDIT ONLY - no incident is established by the caller's words; this reasoning is not used for services, severity or the narrative (and it is INCONSISTENT with the caller-grounded facts)",
+      "consistent_with_caller_evidence": false,
+      "validation": {
+        "consistent": false,
+        "problems": [
+          "mentions breathing_difficulty which no caller statement supports"
+        ]
+      }
+    },
+    "service_suggestion": {
+      "service": "ambulance",
+      "status": "suggestion_requires_clarification",
+      "reason": "no incident is established by anything the caller said",
+      "basis": "service-agent label / adapter score (model opinion, not evidence)",
+      "adapter_scores": {
+        "ambulance": 0.9876,
+        "police": 0.01
+      },
+      "not_used_for": "recommended_service, severity, protocols, evidence strength"
+    },
+    "incident_established": false,
+    "emergency_validation": {
+      "status": "rejected",
+      "model_emergency_type": "medical_emergency",
+      "model_severity": "high",
+      "grounded_evidence": {
+        "medical": [],
+        "crash": [],
+        "hazard": [],
+        "other": []
+      },
+      "reason": "no symptom, injury, medical event or ambulance request was stated by the caller",
+      "note": "The extractor's label is accepted only when the caller's own words support it."
+    },
+    "model_proposal": {
+      "emergency_type": "medical_emergency",
+      "severity": "high",
+      "required_service": "unknown",
+      "status": "REJECTED - not supported by anything the caller said; kept for audit only"
+    },
+    "emergency_classification": {
+      "emergency_type": "unknown",
+      "severity": "unknown",
+      "status": "unestablished",
+      "note": "No incident is supported by the caller's statements; type / severity / service are left unknown and the model's proposal is kept in model_proposal for audit."
+    },
+    "affected_people": [],
+    "required_services": [],
+    "vehicle_details": [],
+    "occupant_count": null,
+    "unverified_claims": [
+      {
+        "scope": "service",
+        "service": "ambulance",
+        "evidence": "yes",
+        "reason": "evidence does not describe an injury or a medical symptom"
+      }
+    ],
+    "assessment_prompts": [],
+    "services_to_assess": [],
+    "hazard_status": {
+      "fire_status": "none",
+      "smoke": false,
+      "flame_observed": null,
+      "evidence": null,
+      "source_turn": null,
+      "summary": null,
+      "setting": "structure",
+      "fire_status_detail": "none"
+    },
+    "location_details": {
+      "incident_location": {
+        "components": [],
+        "summary": null,
+        "uncertain_components": []
+      },
+      "caller_position": {
+        "relation": "unknown",
+        "evidence": null,
+        "source_turn": null
+      },
+      "model_location_unverified": {
+        "value": "home",
+        "note": "proposed by the extraction model but not found in any caller turn; NOT used as the location"
+      },
+      "note": "Components are quoted from caller turns; ASR-heard proper nouns are preserved verbatim, never corrected."
+    },
+    "caller_role": {
+      "role": "unknown",
+      "evidence": null,
+      "source_turn": null
+    },
+    "risk_confidence": {
+      "name": "Incident Evidence Strength",
+      "version": 2,
+      "score": 0.0,
+      "band": "Insufficient",
+      "evidence_coverage": 100.0,
+      "measurement_coverage": 100.0,
+      "coverage_note": "share of the applicable measurement channels that could be run; it says nothing about how strong the evidence is",
+      "low_coverage": false,
+      "rows": [
+        {
+          "component": "text",
+          "label": "Caller-stated facts (grounded)",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "measured_zero",
+          "effective_weight": 0,
+          "score": 0.0,
+          "contribution": 0,
+          "coverage": 1.0,
+          "explanation": "measured, nothing detected (neutral: not evidence against the incident)",
+          "message": null
+        },
+        {
+          "component": "acoustic",
+          "label": "Acoustic corroboration",
+          "weight": 0.0,
+          "status": "not_applicable",
+          "outcome": "not_applicable",
+          "effective_weight": 0,
+          "score": null,
+          "contribution": 0,
+          "coverage": 0.0,
+          "explanation": "not applicable (excluded, neutral)",
+          "message": "No audio for this call (typed text)."
+        },
+        {
+          "component": "conversation",
+          "label": "Conversational cues",
+          "weight": 0.0,
+          "status": "ok",
+          "outcome": "measured_zero",
+          "effective_weight": 0,
+          "score": 0.0,
+          "contribution": 0,
+          "coverage": 1.0,
+          "explanation": "measured, nothing detected (neutral: not evidence against the incident)",
+          "message": null
+        },
+        {
+          "component": "implicit_help",
+          "label": "Implicit help-seeking cues",
+          "weight": 0.0,
+          "status": "not_applicable",
+          "outcome": "not_applicable",
+          "effective_weight": 0,
+          "score": null,
+          "contribution": 0,
+          "coverage": 0.0,
+          "explanation": "not applicable (excluded, neutral)",
+          "message": "No covert-help indicators; absence is not evidence against an ordinary emergency."
+        },
+        {
+          "component": "asr",
+          "label": "ASR reliability",
+          "weight": 0.0,
+          "status": "metadata",
+          "effective_weight": 0.0,
+          "score": null,
+          "contribution": 0.0,
+          "coverage": 0.0,
+          "explanation": "Not emergency evidence. Used per fact in Extraction Confidence.",
+          "message": null
+        },
+        {
+          "component": "protocol",
+          "label": "Protocol / context",
+          "weight": 0.0,
+          "status": "metadata",
+          "effective_weight": 0.0,
+          "score": null,
+          "contribution": 0.0,
+          "coverage": 0.0,
+          "explanation": "Retrieval metadata derived from the same text; never independent evidence.",
+          "message": null
+        }
+      ],
+      "formula": "IES = 100 x (1 - prod_i(1 - s_i)) over the de-duplicated, grounded evidence ledger (noisy-OR; heuristic, not a probability)",
+      "band_basis": "Because IES = 1 - prod(1 - s): a bare incident report alone = 40 (Weak); a report plus one clearly stated injury (~0.35-0.45) = 61-67 (Moderate); a report plus an injury plus entrapment or a confirmed hazard >= 75 (Strong); below 25 there is no grounded emergency fact. Cut-offs 75/50/25 are quartile-style wording bands, not decision thresholds and not calibrated.",
+      "disclaimer": "Heuristic indicators, 0-100. Incident Evidence Strength is not a probability that an emergency is occurring; Extraction Confidence is not accuracy; neither is statistically calibrated; severity is separate. The dispatcher makes the decision.",
+      "renormalized": false,
+      "available_weight": 1.0,
+      "aggregation": "noisy_or_over_deduplicated_ledger",
+      "ledger": [],
+      "duplicates_removed": [],
+      "excluded_components": [
+        {
+          "component": "acoustic",
+          "status": "not_applicable",
+          "reason": "No audio for this call (typed text).",
+          "effect_on_IES": "none (excluded; neutral)"
+        },
+        {
+          "component": "implicit_help",
+          "status": "not_applicable",
+          "reason": "No covert-help indicators; absence is not evidence against an ordinary emergency.",
+          "effect_on_IES": "none (excluded; neutral)"
+        },
+        {
+          "component": "asr",
+          "status": "metadata",
+          "reason": "reliability input to Extraction Confidence",
+          "effect_on_IES": "none"
+        },
+        {
+          "component": "protocol",
+          "status": "metadata",
+          "reason": "retrieval metadata, not independent evidence",
+          "effect_on_IES": "none"
+        }
+      ],
+      "non_evidence_cues": [
+        {
+          "cue": "safety_question_avoided",
+          "channel": "implicit_help",
+          "evidence": [
+            "Dispatcher asked (presence) \"how many people are with you\" -> Caller: \"मुझे दो लोगों के लिए pizza चाहिए था\" (no answer)",
+            "Benign request \"pizza\" appears alongside suspicious context"
+          ],
+          "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+          "reason": "dispatcher-context cue with no caller-grounded incident to corroborate; reported in help_assessment for the dispatcher, not counted as incident evidence",
+          "effect_on_IES": "none"
+        },
+        {
+          "cue": "coded_request",
+          "channel": "implicit_help",
+          "evidence": "pizza",
+          "detail": "benign request after a dispatcher question was not answered (contextual only; strength follows the detector)",
+          "reason": "dispatcher-context cue with no caller-grounded incident to corroborate; reported in help_assessment for the dispatcher, not counted as incident evidence",
+          "effect_on_IES": "none"
+        }
+      ],
+      "rejected_from_ledger": [],
+      "ies_audit": {
+        "ies": 0.0,
+        "recomputed_from_evidence_mass": 0.0,
+        "matches": true,
+        "sum_of_attribution_points": 0,
+        "n_ledger_entries": 0,
+        "note": "attribution points split the final IES in proportion to each fact's evidence mass -ln(1-s); they are a faithful decomposition of the noisy-OR, not additive weights of a weighted average"
+      },
+      "strongest_evidence": [],
+      "conflicts_and_unsupported": [
+        "unsupported claim rejected: None (evidence does not describe an injury or a medical symptom)"
+      ],
+      "legacy_weighted_score": 46.2,
+      "measurements": {
+        "incident_evidence_strength": {
+          "score": 0.0,
+          "band": "Insufficient",
+          "formula": "IES = 100 x (1 - prod_i(1 - s_i)) over the de-duplicated, grounded evidence ledger (noisy-OR; heuristic, not a probability)",
+          "measures": "how strongly grounded, de-duplicated evidence supports an incident"
+        },
+        "extraction_confidence": {
+          "score": 33.3,
+          "band": "Low",
+          "components": [
+            {
+              "component": "claim_agreement",
+              "score": 0.0,
+              "base_weight": 0.2,
+              "effective_weight": 0.6667,
+              "contribution": 0.0,
+              "explanation": "0 extracted claims survived grounding, 1 were rejected as unsupported"
+            },
+            {
+              "component": "consistency",
+              "score": 100.0,
+              "base_weight": 0.1,
+              "effective_weight": 0.3333,
+              "contribution": 33.33,
+              "explanation": "0 disclosed contradiction(s)/corrections"
+            }
+          ],
+          "excluded_components": [
+            {
+              "component": "fact_confidence",
+              "reason": "no grounded facts to assess"
+            },
+            {
+              "component": "identity_stability",
+              "reason": "no people extracted"
+            },
+            {
+              "component": "location_confidence",
+              "reason": "no location components"
+            }
+          ],
+          "per_fact": [],
+          "formula": "EC = 100 x sum(w_k * c_k) / sum(w_k over applicable components); fact_confidence uses each fact's own source-turn ASR reliability",
+          "uncertainty_notes": [],
+          "measures": "how reliably AECI extracted and attributed the information"
+        },
+        "severity": {
+          "value": "unknown",
+          "label": "Unknown",
+          "source": "rule_based (unchanged; independent of evidence strength and extraction confidence)"
+        }
+      },
+      "not_a_probability": true,
+      "calibrated": false,
+      "implicit_help_reconciliation": {
+        "crcs_component_score": 35.0,
+        "crcs_component_basis": [
+          {
+            "cue": "safety_question_avoided",
+            "strength": 30.0
+          },
+          {
+            "cue": "coded_request",
+            "strength": 25.0
+          }
+        ],
+        "detector_score": 48,
+        "detector_level": "moderate",
+        "detector_signals": [
+          "safety_question_avoided",
+          "benign_pretext_request"
+        ],
+        "detector_stage2": "skipped",
+        "ordinary_incident_report": false,
+        "explanation": "CRCS component and detector score are different aggregations of different evidence sets: the component uses only the auditable rule cues projected into CRCS (strength max + corroboration), the detector adds every signal it found (1-prod(1-w)) and, if it ran, an optional LLM Stage-2 judgement that never enters CRCS. Here: CRCS component 35.0 vs detector 48.",
+        "not_a_probability": true
+      }
+    },
+    "risk_components": {
+      "text": {
+        "status": "ok",
+        "score": 75.0,
+        "coverage": 1.0,
+        "explanation": "max 75",
+        "subscores": [
+          {
+            "name": "severity",
+            "score": 75,
+            "detail": "stated severity 'high' (service-agent correction)"
+          }
+        ],
+        "message": null
+      },
+      "acoustic": {
+        "status": "unavailable",
+        "score": null,
+        "coverage": 0.0,
+        "explanation": "",
+        "subscores": [],
+        "message": "Acoustic agent did not run."
+      },
+      "conversation": {
+        "status": "ok",
+        "score": 0.0,
+        "coverage": 1.0,
+        "explanation": "no cues detected",
+        "subscores": [],
+        "message": null
+      },
+      "implicit_help": {
+        "status": "ok",
+        "score": 35.0,
+        "coverage": 1.0,
+        "explanation": "max 30 + corroboration 5.0",
+        "subscores": [
+          {
+            "name": "safety_question_avoided",
+            "score": 30.0,
+            "detail": "Dispatcher asked (presence) \"how many people are with you\" -> Caller: \"मुझे दो लोगों के लिए pizza चाहिए था\" (no answer); Benign request \"pizza\" appears alongside suspicious context -- deterministic dispatcher-turn context; no standalone keyword trigger"
+          },
+          {
+            "name": "coded_request",
+            "score": 25.0,
+            "detail": "pizza -- benign request after a dispatcher question was not answered (contextual only; strength follows the detector)"
+          }
+        ],
+        "message": null
+      },
+      "asr": {
+        "status": "skipped",
+        "score": null,
+        "coverage": 0.0,
+        "explanation": "",
+        "subscores": [],
+        "message": "typed text, no ASR"
+      },
+      "protocol": {
+        "status": "ok",
+        "score": 45.0,
+        "coverage": 1.0,
+        "explanation": "priority points x match strength of best-matching protocol",
+        "subscores": [
+          {
+            "name": "SIL-01",
+            "score": 45.0,
+            "detail": "Silent, Whispered, or Indirect Emergency Call [high, signal]"
+          }
+        ],
+        "message": null
+      }
+    },
+    "protocol_matches": [
+      {
+        "protocol_id": "SIL-01",
+        "title": "Silent, Whispered, or Indirect Emergency Call",
+        "category": "silent_caller",
+        "priority": "high",
+        "match_type": "signal",
+        "match_strength": 0.6,
+        "matched_keywords": [],
+        "summary": "A caller who cannot speak freely is not necessarily a hoax or misdial. Filter genuine emergencies from accidental calls by listening for non-verbal signals and shifting to yes/no questioning, rather than disconnecting on silence.",
+        "dispatcher_actions": [
+          "Do not disconnect immediately on silence — actively listen for breathing, background sound, taps, or partial words before deciding the call is accidental.",
+          "Switch to closed yes/no questions the caller can answer non-verbally (tap once for yes, twice for no; or say only 'yes'/'no').",
+          "If a landline, note that accidental silent calls are less common and background noise alone can be enough to justify keeping the call open or escalating.",
+          "Keep the line open as long as any ambiguous signal continues; treat prolonged unexplained silence combined with an open line as a risk signal rather than terminating by default."
+        ],
+        "n_sources": 4,
+        "verification_status": "Silent Solution mechanics sourced directly from UK police force pages; academic basis matches the paper already cited in the AECI deck's own literature review. Not yet reviewed against ERSS-112's actual silent-call handling procedure, which was not publicly documented in this search and should be obtained directly from the state PSAP/C-DAC if available. This expansion adds testable contextual patterns for dispatcher-question evasion and apparent third-party conversation; they remain hypotheses for evaluation, not validated automatic indicators.",
+        "file": "silent_caller.json",
+        "retrieval_reason": "Retrieved from a dialogue signal (silence / indirect-help cues); not from the incident description.",
+        "retrieval_only": true
+      }
+    ],
+    "conversation_cues": [],
+    "implicit_cues": [
+      {
+        "cue": "safety_question_avoided",
+        "component": "implicit_help",
+        "strength": 30,
+        "evidence": [
+          "Dispatcher asked (presence) \"how many people are with you\" -> Caller: \"मुझे दो लोगों के लिए pizza चाहिए था\" (no answer)",
+          "Benign request \"pizza\" appears alongside suspicious context"
+        ],
+        "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+        "tier": "context_only"
+      },
+      {
+        "cue": "coded_request",
+        "component": "implicit_help",
+        "strength": 25,
+        "evidence": "pizza",
+        "detail": "benign request after a dispatcher question was not answered (contextual only; strength follows the detector)",
+        "tier": "context_only"
+      }
+    ],
+    "help_assessment": {
+      "classification": "possible_ambiguous_request",
+      "direct_help_affirmation": {
+        "present": true,
+        "evidence": [
+          {
+            "turn_index": 2,
+            "question": "Do you need help?",
+            "answer": "yes हाँ हाँ हाँ जल्दी करो",
+            "urgent": true
+          }
+        ]
+      },
+      "possible_indirect_help": {
+        "present": true,
+        "level": "moderate",
+        "signals": [
+          "safety_question_avoided",
+          "benign_pretext_request"
+        ],
+        "score": 48,
+        "suppressed": []
+      },
+      "confirmed_emergency_evidence": false,
+      "dispatcher_review_warranted": true,
+      "dispatcher_message": "Possible ambiguous request for assistance — dispatcher clarification required.",
+      "note": "Decision support only. A yes to 'do you need help?' or a benign errand is not a confirmed emergency and does not set an emergency type, severity or service; the human dispatcher clarifies."
+    },
+    "dispatcher_support": [
+      "Possible ambiguous request for assistance — dispatcher clarification required.",
+      "Suggested service: UNKNOWN (service-agent reasoning is not supported by the caller's words)",
+      "No incident is established by the caller's own words: emergency type, severity and service are left unknown. Ask what the caller needs help with.",
+      "Service SUGGESTION only (ambulance) - no incident is established by anything the caller said; clarify before any dispatch.",
+      "Incident Evidence Strength: 0/100 (Insufficient); evidence coverage 100%",
+      "Possible indirect request for help -- consider closed yes/no questions the caller can answer safely (e.g. 'Are you able to talk freely?'), per protocols SIL-01 / VIO-DV-01.",
+      "Protocol SIL-01 (Silent, Whispered, or Indirect Emergency Call): Do not disconnect immediately on silence — actively listen for breathing, background sound, taps, or partial words before deciding the call is accidental.",
+      "Decision: HUMAN DISPATCHER. AECI output is decision support only."
+    ],
+    "conversation_turns": [
+      {
+        "speaker": "caller",
+        "text": "मैं अपने घर पे हुआ और मुझे एक pizza order करना था दो लोगों के लिए pizza order करना है"
+      },
+      {
+        "speaker": "dispatcher",
+        "text": "Do you need help?"
+      },
+      {
+        "speaker": "caller",
+        "text": "yes हाँ हाँ हाँ जल्दी करो"
+      },
+      {
+        "speaker": "dispatcher",
+        "text": "how many people are with you"
+      },
+      {
+        "speaker": "caller",
+        "text": "मुझे दो लोगों के लिए pizza चाहिए था"
+      }
+    ],
+    "implicit_help": {
+      "status": "ok",
+      "direct_help_affirmation": {
+        "present": true,
+        "evidence": [
+          {
+            "turn_index": 2,
+            "question": "Do you need help?",
+            "answer": "yes हाँ हाँ हाँ जल्दी करो",
+            "urgent": true
+          }
+        ],
+        "note": "The caller said yes to a dispatcher's 'do you need help?'. This is preserved as conversational evidence; it does not describe an incident."
+      },
+      "ambiguous_help_pattern": true,
+      "implicit_help_score": 48,
+      "level": "moderate",
+      "contextual": true,
+      "signals": [
+        "safety_question_avoided",
+        "benign_pretext_request"
+      ],
+      "evidence": [
+        "Dispatcher asked (presence) \"how many people are with you\" -> Caller: \"मुझे दो लोगों के लिए pizza चाहिए था\" (no answer)",
+        "Benign request \"pizza\" appears alongside suspicious context"
+      ],
+      "direct_help_cue": false,
+      "direct_cues": [],
+      "suppressed": [],
+      "stage2": {
+        "status": "skipped",
+        "reason": "no LLM supplied"
+      },
+      "ordinary_incident_report": false,
+      "turns_analyzed": 3,
+      "note": "Evidence-strength score from hand-set rule weights (1 - prod(1 - w)). Not a probability, not calibrated."
+    },
+    "followup": {
+      "level": "moderate",
+      "urgent": false,
+      "headline": "Moderate evidence: consider one closed-ended safety question the caller can answer with a word or sound.",
+      "reason": "Detected because: a dispatcher safety/context question was not answered; an ordinary-sounding request appeared alongside the signals above.",
+      "evidence": [
+        "Dispatcher asked (presence) \"how many people are with you\" -> Caller: \"मुझे दो लोगों के लिए pizza चाहिए था\" (no answer)",
+        "Benign request \"pizza\" appears alongside suspicious context"
+      ],
+      "actions": [
+        "Choose a wording only if you judge it appropriate for this caller and this moment.",
+        "Ask one short question at a time; do not ask the caller to explain or repeat sensitive details.",
+        "Do not disconnect while the signals continue."
+      ],
+      "options": [
+        {
+          "text": "Would it be easier if I only ask short yes-or-no questions? A yes or a no is fine.",
+          "when": "Your earlier 'presence' question was not answered; this re-asks it in a closed form.",
+          "caution": null
+        },
+        {
+          "text": "Is it all right to keep talking right now? A yes or a no is enough.",
+          "when": "General closed question that does not name any danger.",
+          "caution": null
+        },
+        {
+          "text": "Would you like me to stay on the line with you? A yes or a no is fine.",
+          "when": "General closed question that does not name any danger.",
+          "caution": null
+        }
+      ],
+      "caveats": [
+        "Consider whether your side of the call could be overheard (e.g. speakerphone). A caller who is being monitored may be put at risk by any question."
+      ]
+    },
+    "_merge_notes": [
+      "head-count 2 not used as people involved: no caller-stated incident, injury, hazard or vehicle (a quantity such as 'for two people' is not an occupant count)"
+    ],
+    "service_agent_audit": {
+      "service_scores": {
+        "ambulance": 0.9876,
+        "police": 0.01
+      },
+      "status": "NOT a recommendation: no caller-grounded support (see service_suggestion)"
+    },
+    "recommended_services": [],
+    "service_details": [],
+    "ser_evidence": {
+      "status": "unavailable",
+      "message": "SER not run for this incident",
+      "data": null
+    },
+    "ser_by_turn": [],
+    "incident_id": "7737d57d",
+    "turn_count": 5
+  },
+  "risk_composite": {
+    "score": 0.0,
+    "band": "Insufficient",
+    "ledger": [],
+    "non_evidence_cues": [
+      {
+        "cue": "safety_question_avoided",
+        "channel": "implicit_help",
+        "evidence": [
+          "Dispatcher asked (presence) \"how many people are with you\" -> Caller: \"मुझे दो लोगों के लिए pizza चाहिए था\" (no answer)",
+          "Benign request \"pizza\" appears alongside suspicious context"
+        ],
+        "detail": "deterministic dispatcher-turn context; no standalone keyword trigger",
+        "reason": "dispatcher-context cue with no caller-grounded incident to corroborate; reported in help_assessment for the dispatcher, not counted as incident evidence",
+        "effect_on_IES": "none"
+      },
+      {
+        "cue": "coded_request",
+        "channel": "implicit_help",
+        "evidence": "pizza",
+        "detail": "benign request after a dispatcher question was not answered (contextual only; strength follows the detector)",
+        "reason": "dispatcher-context cue with no caller-grounded incident to corroborate; reported in help_assessment for the dispatcher, not counted as incident evidence",
+        "effect_on_IES": "none"
+      }
+    ],
+    "ies_audit": {
+      "ies": 0.0,
+      "recomputed_from_evidence_mass": 0.0,
+      "matches": true,
+      "sum_of_attribution_points": 0,
+      "n_ledger_entries": 0,
+      "note": "attribution points split the final IES in proportion to each fact's evidence mass -ln(1-s); they are a faithful decomposition of the noisy-OR, not additive weights of a weighted average"
+    }
+  },
+  "extraction_confidence": {
+    "score": 33.3,
+    "band": "Low",
+    "components": [
+      {
+        "component": "claim_agreement",
+        "score": 0.0,
+        "base_weight": 0.2,
+        "effective_weight": 0.6667,
+        "contribution": 0.0,
+        "explanation": "0 extracted claims survived grounding, 1 were rejected as unsupported"
+      },
+      {
+        "component": "consistency",
+        "score": 100.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.3333,
+        "contribution": 33.33,
+        "explanation": "0 disclosed contradiction(s)/corrections"
+      }
+    ],
+    "excluded_components": [
+      {
+        "component": "fact_confidence",
+        "reason": "no grounded facts to assess"
+      },
+      {
+        "component": "identity_stability",
+        "reason": "no people extracted"
+      },
+      {
+        "component": "location_confidence",
+        "reason": "no location components"
+      }
+    ],
+    "per_fact": [],
+    "formula": "EC = 100 x sum(w_k * c_k) / sum(w_k over applicable components); fact_confidence uses each fact's own source-turn ASR reliability",
+    "uncertainty_notes": [],
+    "measures": "how reliably AECI extracted and attributed the information"
+  }
+}

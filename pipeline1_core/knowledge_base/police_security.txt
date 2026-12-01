@@ -1,0 +1,45 @@
+POLICE / SECURITY RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+Primary service: Police, for theft, robbery, burglary, break-ins,
+vandalism, public fights/violence, and any incident involving a weapon.
+
+Ambulance should be added ("multiple") if any injury from violence is
+mentioned.
+
+Severity indicators:
+- CRITICAL: weapon involved, break-in in progress, active violent
+  assault happening now.
+- HIGH: robbery/burglary in progress, aggressive confrontation ongoing.
+- MEDIUM: theft/burglary discovered after the fact (perpetrator gone),
+  minor public disturbance.
+- LOW: minor property dispute, no immediate danger described.
+- UNKNOWN: no severity cue at all.
+
+Notes: Distinguish police_security (property crime, public
+violence/disputes between strangers/acquaintances) from personal_safety
+(being personally followed/stalked/threatened) and from
+domestic_emergency (violence within the caller's own household) — these
+route to the same primary service (police) but the category should match
+what the transcript actually describes.
+
+
+ADDITIONAL POLICE / PUBLIC-SECURITY RECOGNITION
+
+Recognize theft, snatching, robbery, burglary / break-in, trespassing,
+assault, public fight, weapon sighting, threats, vandalism, suspicious forced
+entry, crowd violence, and an active disturbance. Separate a completed
+property offence from an incident that is currently in progress. Preserve
+whether a weapon is explicitly seen / reported; never infer a weapon from a
+threatening tone alone.
+
+Hindi / Hinglish variants:
+- "ghar mein chori ho gayi", "koi ghar mein ghus aaya", "chain snatching",
+  "mobile chheen liya", "bandook dikhayi", "chaku lekar khada hai",
+  "do log lad rahe hain", "maar-peet ho rahi hai", "dukaan ka tala toda".
+
+Capture exact location, whether suspect(s) are still present, direction of
+travel if volunteered, description / vehicle only if stated, weapon type only
+if identified, injuries, and whether medical assistance is also needed.
+Do not ask the caller to approach, follow, or confront a suspect. Local
+police jurisdiction and reporting procedures vary; do not invent local
+helpline numbers.

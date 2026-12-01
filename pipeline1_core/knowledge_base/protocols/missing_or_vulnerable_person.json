@@ -1,0 +1,69 @@
+{
+  "category": "missing_person",
+  "subtype": "missing_or_vulnerable_person",
+  "protocol_id": "MIS-01",
+  "title": "Missing Person and Vulnerable Child / Adult Report",
+  "summary": "Structure a missing-person report around the person description, last-known location/time, vulnerability and risk context. Child-specific references are distinguished from adult local procedures.",
+  "trigger_keywords": [
+    "missing person",
+    "missing child",
+    "missing boy",
+    "missing girl",
+    "child missing",
+    "not returned",
+    "not come home",
+    "cannot find him",
+    "cannot find her",
+    "disappeared",
+    "abducted",
+    "kidnapped",
+    "lost child",
+    "separated from family"
+  ],
+  "recognition_criteria": [
+    "A child is lost, separated, missing from home/school/public transport, or has not been located by their caregiver.",
+    "An older or vulnerable adult is missing in circumstances that raise a safety concern.",
+    "A caller cannot locate a relative or friend but provides no indication of an emergency; retain uncertainty and gather context."
+  ],
+  "core_call_data": [
+    "Person name and approximate age, if volunteered",
+    "Clothing, distinguishing features and communication / medical needs",
+    "Last-seen time, exact place and direction of travel",
+    "Who last saw the person and caller relationship",
+    "Any immediate danger, suspected abduction, injury, disability, cognitive issue or other vulnerability stated"
+  ],
+  "dispatcher_actions": [
+    "For a missing child, follow the applicable child-protection and police procedure; the WCD/TrackChild SOP is child-specific.",
+    "Do not invent a waiting period or advise a caller to wait before reporting a missing child.",
+    "Preserve last-seen information and vulnerability factors distinctly; do not infer abduction without evidence."
+  ],
+  "caveats": [
+    "The cited WCD SOP is specific to missing children and must not be presented as the adult missing-person procedure.",
+    "The system does not determine legal classification, jurisdiction or investigative action; those remain with police / child-protection authorities."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S1",
+      "title": "Standard Operating Procedure for Cases of Missing Children (2017)",
+      "publisher": "Ministry of Women and Child Development / TrackChild",
+      "url": "https://www.trackthemissingchild.gov.in/trackchild/readwrite/publications/FinalSOPMissingChild24042017.pdf",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S2",
+      "title": "Child Helpline 1098 and Child Tracking System",
+      "publisher": "Ministry of Women and Child Development, Government of India",
+      "url": "https://www.wcd.gov.in/child/child-helpline",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "Child-related scope is grounded in the Government of India missing-child SOP and WCD Child Helpline / Child Tracking System material. Adult missing-person handling must be checked against local police SOPs."
+}

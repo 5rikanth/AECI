@@ -1,0 +1,54 @@
+DOMESTIC EMERGENCY RESPONSE PROTOCOL (Reference Knowledge Base — academic prototype)
+
+This category covers emergencies occurring within the caller's own
+household: domestic violence, serious family disputes turning physical,
+child/elder abuse at home, and home-specific hazards (gas leak, electric
+shock, kitchen fire) that are domestic in nature rather than a generic
+fire/accident report.
+
+Primary service: Police, for violence, abuse, or a dangerous dispute
+between household members.
+
+Ambulance should be used instead of (or alongside, as "multiple") police
+when the transcript's primary content is a medical symptom (e.g. "saans
+lene mein takleef" — breathing difficulty) even if it happens to occur at
+home and the caller mentions being alone — a lone person having a medical
+symptom at home is a MEDICAL EMERGENCY, not domestic violence, unless
+another person's actions are described as the cause.
+
+Fire Brigade / multiple should be used for gas leaks, electric shocks, or
+kitchen fires at home.
+
+Severity indicators:
+- CRITICAL: active violence happening now, weapon involved, victim unable
+  to move/breathe, electric shock with unconsciousness.
+- HIGH: threat of imminent violence, gas leak actively smelled, injury
+  from earlier violence reported.
+- MEDIUM: verbal dispute escalating but not yet physical.
+- LOW: dispute described as calming down / already resolved.
+- UNKNOWN: no detail on what specifically is happening.
+
+Notes: Do not classify a lone person's medical symptom (breathing
+difficulty, chest pain, etc.) as domestic_emergency purely because they
+mention being alone at home — check whether another person's action
+caused the situation. If not, this is medical_emergency instead.
+
+
+ADDITIONAL HOUSEHOLD / CO-PRESENT PERSON RECOGNITION
+
+Look for domestic violence, coercive control, threats, forced confinement,
+child or elder abuse, family assault, and a caller who signals that another
+household member is within hearing distance. Also retain home hazards such as
+LPG leak, electrical shock, kitchen fire, poisoning, or a medical emergency;
+the fact that an event happened at home does not make it domestic violence.
+
+Hindi / Hinglish variants:
+- "woh mere saath ghar mein hai", "main uske saamne nahi bol sakti",
+  "woh sun raha hai", "ghar se bahar nahi jaane deta", "mujhe band kar diya",
+  "bachche ko maara", "ghar mein maar-peet ho rahi hai".
+
+A caller may use ordinary talk or indirect requests when another person may
+be co-present. Do not demand explicit disclosure. Prefer neutral, safe,
+non-leading questions; avoid escalating risk by asking a caller to confront
+or accuse another person. Do not classify ordinary household disagreements
+as violence without evidence of threat, coercion, injury, or danger.

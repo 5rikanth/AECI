@@ -1,0 +1,68 @@
+{
+  "category": "rescue",
+  "subtype": "trapped_person_or_technical_rescue",
+  "protocol_id": "RES-01",
+  "title": "Trapped Person, Entrapment and Technical Rescue",
+  "summary": "Identify when a person cannot self-exit due to lift failure, vehicle entrapment, debris, collapse, machinery, flood water or a confined space.",
+  "trigger_keywords": [
+    "trapped",
+    "stuck in lift",
+    "stuck in elevator",
+    "trapped in car",
+    "pinned under",
+    "buried under rubble",
+    "building collapse",
+    "confined space",
+    "jammed door",
+    "cannot get out",
+    "cannot escape",
+    "machinery entrapment",
+    "trapped in flood water"
+  ],
+  "recognition_criteria": [
+    "A person is physically unable to leave a location or is pinned / blocked by an object, vehicle, structure, water or machinery.",
+    "A stalled elevator without other hazards is still an entrapment report, but not automatically a fire or medical emergency.",
+    "Fire, smoke, structural instability, water, electrical hazard or injury may create additional service needs."
+  ],
+  "core_call_data": [
+    "Exact location, floor, room, lift/elevator or vehicle details",
+    "Number of trapped people",
+    "What blocks exit and whether the structure / vehicle is unstable",
+    "Breathing difficulty, injury, unconsciousness or other symptoms stated",
+    "Fire, smoke, water, electricity, gas or machinery hazards"
+  ],
+  "dispatcher_actions": [
+    "Preserve the rescue location and the exact entrapment mechanism.",
+    "Add ambulance or fire response when symptoms or hazards are stated and supported by local dispatch rules.",
+    "Do not ask the caller to enter unstable structures, operate machinery or attempt an unsafe self-rescue."
+  ],
+  "caveats": [
+    "NDRF / Civil Defence rescue-service information identifies the response domain but does not specify all state/local technical rescue procedures.",
+    "This knowledge file does not replace fire-service, confined-space or technical-rescue protocols."
+  ],
+  "priority": "high",
+  "sources": [
+    {
+      "ref": "S2",
+      "title": "Civil Defence Services — Rescue Services",
+      "publisher": "National Disaster Response Force, Government of India",
+      "url": "https://ndrf.mha.gov.in/en/civil-defence-services.html",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "SACHET National Disaster Alert Portal — About and Multi-Hazard Alerts",
+      "publisher": "National Disaster Management Authority, Government of India",
+      "url": "https://sachet.ndma.gov.in/About",
+      "accessed": "2026-11-02"
+    },
+    {
+      "ref": "S1",
+      "title": "Dial 112 Emergency Response Support System (ERSS)",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.mha.gov.in/scheme/dial-112-emergency-response-support-system-erss",
+      "accessed": "2026-11-02"
+    }
+  ],
+  "verification_status": "High-level rescue classification grounded in Government of India NDRF Civil Defence rescue services and NDMA disaster response framework. Local rescue dispatch policy not verified."
+}
